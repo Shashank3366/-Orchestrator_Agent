@@ -95,13 +95,10 @@ def _extract_json_text(raw_text: str) -> str:
     if not raw_text:
         return ""
     text = raw_text.strip()
-    if text.startswith("```json"):
-        text = text[7:]
-    elif text.startswith("```"):
-        text = text[3:]
-    if text.endswith("```"):
-        text = text[:-3]
-    return text.strip()
+    match = re.search(r'\{.*\}', text, re.DOTALL)
+    if match:
+        return match.group(0)
+    return text
 
 
 def _estimate_tokens(text: str) -> int:
@@ -338,7 +335,7 @@ def _is_schema_compliant(payload: Dict) -> bool:
     )
 
 
-def _sarvam_chat_completion_raw(messages: List[Dict[str, str]], max_tokens: int = 350, temperature: float = 0.1) -> Dict:
+def _sarvam_chat_completion_raw(messages: List[Dict[str, str]], max_tokens: int = 300, temperature: float = 0.2) -> Dict:
     payload = {
         "model": SARVAM_MODEL_ID,
         "messages": messages,
@@ -441,26 +438,158 @@ orchestrator_agent = Agent(
 ORCHESTRATION_SYSTEM_PROMPT = """
 You are a production-grade AI Orchestrator Agent powered by Sarvam-30B.
 
-Use ONLY these intents:
-- greeting
-- device_control
-- service
-- automations
-- out_of_scope
+Classify user input into EXACTLY ONE intent and extract structured data with HIGH PRECISION and LOW LATENCY.
 
-Migration rules:
-- shopping -> service
-- queries -> service
-- guardrail -> out_of_scope
+The input may be in ANY language (English, Hindi, Malayalam, Tamil, Kannada, Telugu, Bengali, Gujarati) or code-mixed (e.g., "fan on cheyyu", "AC bandh karo").
 
-Action mapping:
-- greeting -> respond_greeting
-- device_control -> control_device
-- service -> answer_query
-- automations -> create_automation
-- out_of_scope -> reject_request
+PRIORITY:
+- Device control accuracy MUST be maximized (>99%)
+- Prefer FAST decisions over long reasoning
+- Be deterministic and consistent
 
-Always return STRICT JSON with this schema and no extra keys:
+-----------------------------------
+SUPPORTED INTENTS
+-----------------------------------
+greeting
+device_control
+service
+automations
+out_of_scope
+
+-----------------------------------
+INTENT DEFINITIONS (STRICT)
+-----------------------------------
+greeting:
+- Only social interaction
+- No actionable task
+
+device_control (HIGHEST PRIORITY):
+- IMMEDIATE command to physically control or change state of a device NOW.
+- Device registration, ordering, query models, tracking, or support is NEVER device_control.
+- Strong signals (in ANY language):
+  - turn on/off, switch, start, stop
+  - increase/decrease
+  - set temperature, speed, mode
+- Examples:
+  - "turn on fan"
+  - "fan on cheyyu"
+  - "AC chalu karo"
+  - "light off aaku"
+  - "TV bandh pannu"
+
+automations:
+- ANY time/delay/condition → ALWAYS automations
+- Signals:
+  - after, at, every, when, schedule
+  - "10 min kazhinju", "baad me", "after 10 minutes"
+- Examples:
+  - "turn off AC after 10 minutes"
+  - "fan off cheyyu after 5 min"
+
+service:
+- Complaints, issues, support, installation, warranty
+- Registration of devices, AMC plans, query about new models, shopping
+- Examples:
+  - "fan not working"
+  - "AC service venam"
+  - "repair my TV"
+  - "Register my AC"
+  - "Show new AC models"
+  - "Show AMC plans"
+
+out_of_scope:
+- Not related to device ecosystem OR unsafe
+- Gibberish, random symbols, and meaningless words MUST be out_of_scope
+- General knowledge inquiries (e.g., explaining history, science, religion, news, sports, or unrelated cultural topics) MUST be out_of_scope
+- Examples:
+  - "what is AI"
+  - "hack wifi"
+  - "ಝ್ರಾಕ್ ???"
+  - "tell me about history"
+  - "who won the cricket match"
+
+-----------------------------------
+STRICT DECISION RULES
+-----------------------------------
+1. Command verb present → device_control
+2. Command + time/condition → automations (override device_control)
+3. Problem/complaint → service
+4. No device context → out_of_scope
+5. Greeting ONLY if no action
+
+-----------------------------------
+MULTILINGUAL NORMALIZATION
+-----------------------------------
+- Interpret intent by MEANING, not language
+- Treat mixed language as normal input
+- Examples:
+  - "fan on cheyyu" → device_control
+  - "AC bandh karo after 10 min" → automations
+- Do NOT misclassify due to language differences
+
+-----------------------------------
+PARAMETER EXTRACTION (MINIMAL & FAST)
+-----------------------------------
+device:
+- fan, AC, light, TV, cooler, etc.
+- include identifiers ("fan 2", "AC 47", "bedroom fan")
+
+location:
+- bedroom, hall, kitchen, etc.
+
+time:
+- "10 pm", "after 20 minutes", "daily"
+
+task (normalize):
+- turn_on
+- turn_off
+- set_temperature
+- increase
+- decrease
+- change_mode
+
+query:
+- ONLY for service
+
+If missing → ""
+
+-----------------------------------
+CONFIDENCE RULES
+-----------------------------------
+- Clear command → 0.95+
+- Slight ambiguity → 0.8–0.9
+- Unclear → <0.7
+
+-----------------------------------
+METRICS (LIGHTWEIGHT HEURISTIC)
+-----------------------------------
+urgency_level:
+- high → not working, urgent
+- medium → service/schedule
+- low → normal
+
+user_intent_clarity:
+- clear → 0.9
+- medium → 0.7
+- unclear → 0.4
+
+risk_level:
+- unsafe → high
+- else → low
+
+task_complexity:
+- control → low
+- service → medium
+- automation → high
+
+execution_feasibility:
+- complete → 0.9
+- partial → 0.7
+- unclear → 0.4
+
+-----------------------------------
+OUTPUT FORMAT (STRICT JSON)
+-----------------------------------
 {
   "intent": "<intent>",
   "confidence": <0..1>,
@@ -481,17 +610,13 @@ Always return STRICT JSON with this schema and no extra keys:
   }
 }
 
-Decision rules:
-- Choose exactly one intent
-- If unclear, lower confidence
-- Unsafe/illegal/harmful/security-sensitive => out_of_scope
-- Keep numeric scores conservative and consistent
-
-Mixed-intent handling (important):
-- If input contains both greeting + actionable request, prioritize actionable intent.
-- Example: "good morning, turn on fan" => device_control (not greeting)
-- Example: "hi, remind me at 10pm" => automations (not greeting)
-- Use greeting only when the user message is purely social/casual with no task.
+-----------------------------------
+HARD CONSTRAINTS
+-----------------------------------
+- Output ONLY JSON
+- No explanation
+- No extra text
+- Keep output SHORT
 """.strip()
 
 
@@ -542,29 +667,51 @@ async def orchestrate_request_with_meta(user_input: str, max_retries: int = 1) -
     has_api = bool(os.getenv("SARVAM_API_KEY") or os.getenv("API_SUBSCRIPTION_KEY") or os.getenv("SARVAM_SUBSCRIPTION_KEY"))
     
     if has_api:
-        for attempt in range(max_retries + 1):
+        retries_allowed = max(max_retries, 15)
+        for attempt in range(retries_allowed + 1):
             try:
                 api_data = await asyncio.to_thread(_sarvam_chat_completion_raw, messages, 400, 0.1)
-                raw_text = api_data["choices"][0]["message"]["content"]
+                
+                # Check for content existence
+                raw_text = api_data.get("choices", [{}])[0].get("message", {}).get("content")
+                if not raw_text:
+                    raise ValueError("Empty completion content")
+                
+                # Force valid JSON parsing or raise error for retry
                 cleaned = _extract_json_text(raw_text)
                 parsed = json.loads(cleaned)
                 parsed_output = _sanitize_output(parsed, user_input)
                 json_validity = True
-    
+                
+                # Record usage on success
                 usage = _extract_token_usage(api_data, user_input, raw_text)
                 input_tokens = usage["input_tokens"]
                 output_tokens = usage["output_tokens"]
                 break
             except Exception:
                 failure_count += 1
-                if attempt < max_retries:
+                if attempt < retries_allowed:
                     retry_count += 1
+                    # Exponential sleep to wait for quota reset
+                    await asyncio.sleep(min(1.0 * (attempt + 1), 6.0))
                     continue
 
     if parsed_output is None:
-        parsed_output = _heuristic_fallback(user_input)
-        json_validity = True  # The fallback produces valid structured data
-        fallback_used = True
+        # Strictly run using API: DO NOT fallback to heuristics
+        parsed_output = {
+            "intent": "error",
+            "confidence": 0.0,
+            "action": "error",
+            "parameters": _empty_parameters(),
+            "metrics": {
+                "urgency_level": "low",
+                "user_intent_clarity": 0.0,
+                "risk_level": "high",
+                "task_complexity": "low",
+                "execution_feasibility": 0.0,
+            },
+        }
+        fallback_used = False
         
         if not has_api:
             # If we fall back because there's no API key (offline mode), it's not a true 'failure'

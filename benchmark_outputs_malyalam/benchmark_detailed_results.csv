@@ -1,0 +1,479 @@
+index,input_text,language,actual_label,predicted_label,correct,latency_seconds,input_tokens,output_tokens,json_validity,schema_compliance,failure_count,retry_count,request_cost
+1,Hi,English,greeting,greeting,True,0.784703,1273,141,True,True,0,0,0.0
+2,Hello,English,greeting,greeting,True,0.851413,1273,141,True,True,0,0,0.0
+3,Hey,English,greeting,greeting,True,0.759432,1273,141,True,True,0,0,0.0
+4,Hi there,English,greeting,greeting,True,0.758565,1274,141,True,True,0,0,0.0
+5,Hello assistant,English,greeting,greeting,True,0.862411,1274,141,True,True,0,0,0.0
+6,Hey system,English,greeting,greeting,True,0.777254,1274,141,True,True,0,0,0.0
+7,Hi device,English,greeting,greeting,True,0.791626,1274,146,True,True,0,0,0.0
+8,Hello buddy,English,greeting,greeting,True,1.147635,1274,141,True,True,0,0,0.0
+9,Hey there,English,greeting,greeting,True,0.765331,1274,141,True,True,0,0,0.0
+10,"Hi, are you there",English,greeting,greeting,True,0.747442,1277,141,True,True,0,0,0.0
+11,"Hello, can you hear me",English,greeting,greeting,True,0.707108,1278,141,True,True,0,0,0.0
+12,"Hey, are you working",English,greeting,greeting,True,0.743667,1277,141,True,True,0,0,0.0
+13,"Hi, are you active",English,greeting,greeting,True,0.753390,1277,146,True,True,0,0,0.0
+14,"Hello, ready to go",English,greeting,greeting,True,0.694249,1277,141,True,True,0,0,0.0
+15,"Hey assistant, respond",English,greeting,greeting,True,0.683574,1276,141,True,True,0,0,0.0
+16,"Hi, I need help",English,greeting,greeting,True,0.721530,1277,141,True,True,0,0,0.0
+17,"Hello, start listening",English,greeting,greeting,True,0.782227,1276,148,True,True,0,0,0.0
+18,"Hey, wake up",English,greeting,device_control,False,0.831734,1276,151,True,True,0,0,0.0
+19,"Hi system, ready?",English,greeting,greeting,True,0.697628,1277,141,True,True,0,0,0.0
+20,"Hello, begin",English,greeting,greeting,True,0.848122,1275,141,True,True,0,0,0.0
+21,Hi hello,English,greeting,greeting,True,1.132184,1274,141,True,True,0,0,0.0
+22,Hello again,English,greeting,greeting,True,0.713302,1274,141,True,True,0,0,0.0
+23,Hey again,English,greeting,greeting,True,0.726308,1274,141,True,True,0,0,0.0
+24,"Hi, let's start",English,greeting,greeting,True,0.893302,1278,144,True,True,0,0,0.0
+25,"Hello, continue",English,greeting,greeting,True,0.751976,1275,141,True,True,0,0,0.0
+26,"Hey, resume",English,greeting,greeting,True,0.741024,1275,143,True,True,0,0,0.0
+27,"Hi assistant, ready now",English,greeting,greeting,True,0.810186,1277,141,True,True,0,0,0.0
+28,"Hello system, activate",English,greeting,device_control,False,0.738488,1276,143,True,True,0,0,0.0
+29,"Hey device, respond",English,greeting,greeting,True,0.728199,1276,144,True,True,0,0,0.0
+30,"Hi, start now",English,greeting,device_control,False,0.713090,1276,147,True,True,0,0,0.0
+31,"Hello, are you online",English,greeting,greeting,True,0.684053,1277,141,True,True,0,0,0.0
+32,"Hey, are you listening",English,greeting,greeting,True,0.841865,1277,141,True,True,0,0,0.0
+33,"Hi, wake up system",English,greeting,device_control,False,0.863974,1277,151,True,True,0,0,0.0
+34,"Hello, initialize",English,greeting,greeting,True,0.730757,1275,141,True,True,0,0,0.0
+35,"Hey, be ready",English,greeting,greeting,True,0.694497,1276,143,True,True,0,0,0.0
+36,"Hi assistant, start",English,greeting,greeting,True,0.706181,1276,141,True,True,0,0,0.0
+37,"Hello, begin now",English,greeting,greeting,True,0.801897,1276,141,True,True,0,0,0.0
+38,"Hey, respond now",English,greeting,greeting,True,0.741010,1276,141,True,True,0,0,0.0
+39,"Hi, get ready",English,greeting,greeting,True,0.767839,1276,141,True,True,0,0,0.0
+40,"Hello, activate now",English,greeting,device_control,False,0.774279,1276,147,True,True,0,0,0.0
+41,Hi bro,English,greeting,greeting,True,0.815190,1274,149,True,True,0,0,0.0
+42,Hello dude,English,greeting,greeting,True,0.774794,1274,141,True,True,0,0,0.0
+43,Hey buddy,English,greeting,greeting,True,0.752062,1274,141,True,True,0,0,0.0
+44,Hi friend,English,greeting,greeting,True,0.778388,1274,148,True,True,0,0,0.0
+45,Hello man,English,greeting,greeting,True,0.719104,1274,146,True,True,0,0,0.0
+46,"Hey assistant, hi",English,greeting,greeting,True,1.192972,1276,141,True,True,0,0,0.0
+47,"Hi system, hello",English,greeting,greeting,True,0.825836,1276,141,True,True,0,0,0.0
+48,"Hello device, hi",English,greeting,greeting,True,0.730359,1276,141,True,True,0,0,0.0
+49,"Hey, hi assistant",English,greeting,greeting,True,0.730236,1276,141,True,True,0,0,0.0
+50,"Hi, hello system",English,greeting,greeting,True,0.715664,1276,141,True,True,0,0,0.0
+51,"Hi hello, turn on AC",English,greeting,device_control,False,0.879265,1278,145,True,True,0,0,0.0
+52,"Hello, switch on fan",English,greeting,device_control,False,0.799655,1277,154,True,True,0,0,0.0
+53,"Hey, turn off light",English,greeting,device_control,False,0.750828,1277,154,True,True,0,0,0.0
+54,"Hi, start AC",English,greeting,device_control,False,0.764776,1276,152,True,True,0,0,0.0
+55,"Hello, activate fan",English,greeting,device_control,False,0.818138,1276,154,True,True,0,0,0.0
+56,"Hey, power on light",English,greeting,device_control,False,0.718776,1277,150,True,True,0,0,0.0
+57,"Hi, turn off TV",English,greeting,device_control,False,0.786317,1277,154,True,True,0,0,0.0
+58,"Hello, start heater",English,greeting,device_control,False,0.789589,1276,149,True,True,0,0,0.0
+59,"Hey, stop purifier",English,greeting,device_control,False,0.746156,1276,155,True,True,0,0,0.0
+60,"Hi, switch on bulb",English,greeting,device_control,False,0.776476,1277,149,True,True,0,0,0.0
+61,"Hi, can you help",English,greeting,greeting,True,0.936660,1277,141,True,True,0,0,0.0
+62,"Hello, need assistance",English,greeting,greeting,True,0.775248,1276,141,True,True,0,0,0.0
+63,"Hey, support me",English,greeting,service,False,0.752429,1276,141,True,True,0,0,0.0
+64,"Hi, listen to me",English,greeting,greeting,True,0.717607,1277,146,True,True,0,0,0.0
+65,"Hello, I have a command",English,greeting,greeting,True,0.734758,1278,146,True,True,0,0,0.0
+66,"Hey, get ready",English,greeting,greeting,True,0.707882,1276,146,True,True,0,0,0.0
+67,"Hi, respond please",Hinglish,greeting,greeting,True,0.764711,1276,146,True,True,0,0,0.0
+68,"Hello, start processing",English,greeting,greeting,True,0.752240,1276,141,True,True,0,0,0.0
+69,"Hey, initialize system",English,greeting,greeting,True,0.741126,1276,141,True,True,0,0,0.0
+70,"Hi, begin interaction",English,greeting,greeting,True,0.730438,1276,141,True,True,0,0,0.0
+71,"Hi, I'm here",English,greeting,greeting,True,0.776795,1278,141,True,True,0,0,0.0
+72,"Hello, I just came",English,greeting,greeting,True,0.735281,1277,141,True,True,0,0,0.0
+73,"Hey, I'm back",English,greeting,greeting,True,0.869297,1278,141,True,True,0,0,0.0
+74,Hi again,English,greeting,greeting,True,0.709174,1274,141,True,True,0,0,0.0
+75,Hello again assistant,English,greeting,greeting,True,0.741485,1275,141,True,True,0,0,0.0
+76,"Hey system, I'm here",English,greeting,greeting,True,0.704206,1279,144,True,True,0,0,0.0
+77,"Hi device, ready?",English,greeting,greeting,True,0.717529,1277,141,True,True,0,0,0.0
+78,"Hello, let's go",English,greeting,greeting,True,0.778716,1278,148,True,True,0,0,0.0
+79,"Hey, let's begin",English,greeting,greeting,True,0.741880,1278,141,True,True,0,0,0.0
+80,"Hi, continue now",English,greeting,greeting,True,0.695849,1276,141,True,True,0,0,0.0
+81,"Hi assistant, check",English,greeting,greeting,True,0.727356,1276,141,True,True,0,0,0.0
+82,"Hello system, check",English,greeting,greeting,True,0.742876,1276,141,True,True,0,0,0.0
+83,"Hey device, check",English,greeting,device_control,False,0.721286,1276,141,True,True,0,0,0.0
+84,"Hi, status please",Hinglish,greeting,greeting,True,0.740926,1276,141,True,True,0,0,0.0
+85,"Hello, respond quickly",English,greeting,greeting,True,0.741675,1276,141,True,True,0,0,0.0
+86,"Hey, activate quickly",English,greeting,device_control,False,0.728811,1276,143,True,True,0,0,0.0
+87,"Hi, system ready?",English,greeting,greeting,True,0.773151,1277,141,True,True,0,0,0.0
+88,"Hello, ready now?",English,greeting,greeting,True,0.965441,1277,141,True,True,0,0,0.0
+89,"Hey, working fine?",English,greeting,greeting,True,0.714756,1277,141,True,True,0,0,0.0
+90,"Hi, all good?",English,greeting,greeting,True,0.816080,1277,141,True,True,0,0,0.0
+91,Turn on AC,English,device_control,device_control,True,0.840162,1275,154,True,True,0,0,0.0
+92,Turn off AC,English,device_control,device_control,True,0.749241,1275,145,True,True,0,0,0.0
+93,Switch on fan,English,device_control,device_control,True,0.801105,1275,150,True,True,0,0,0.0
+94,Switch off fan,English,device_control,device_control,True,0.857005,1275,154,True,True,0,0,0.0
+95,Turn on light,English,device_control,device_control,True,0.984017,1275,154,True,True,0,0,0.0
+96,Turn off light,English,device_control,device_control,True,0.744711,1275,154,True,True,0,0,0.0
+97,Switch on TV,English,device_control,device_control,True,0.768080,1275,154,True,True,0,0,0.0
+98,Switch off TV,English,device_control,device_control,True,0.764972,1275,154,True,True,0,0,0.0
+99,Turn on heater,English,device_control,device_control,True,0.729822,1275,149,True,True,0,0,0.0
+100,Turn off heater,English,device_control,device_control,True,0.764857,1275,148,True,True,0,0,0.0
+101,Start purifier,English,device_control,device_control,True,0.751247,1274,153,True,True,0,0,0.0
+102,Stop purifier,English,device_control,device_control,True,0.815648,1274,146,True,True,0,0,0.0
+103,Activate AC,English,device_control,device_control,True,0.850363,1274,154,True,True,0,0,0.0
+104,Deactivate AC,English,device_control,device_control,True,0.732308,1275,152,True,True,0,0,0.0
+105,Power on fan,English,device_control,device_control,True,0.917709,1275,149,True,True,0,0,0.0
+106,Power off fan,English,device_control,device_control,True,0.836330,1275,145,True,True,0,0,0.0
+107,Turn on bulb,English,device_control,device_control,True,0.917430,1275,150,True,True,0,0,0.0
+108,Turn off bulb,English,device_control,device_control,True,0.825222,1275,150,True,True,0,0,0.0
+109,Turn on lights,English,device_control,device_control,True,0.919663,1275,152,True,True,0,0,0.0
+110,Turn off lights,English,device_control,device_control,True,0.996580,1275,149,True,True,0,0,0.0
+111,Increase AC temperature,English,device_control,device_control,True,0.923516,1275,154,True,True,0,0,0.0
+112,Decrease AC temperature,English,device_control,device_control,True,0.829473,1275,140,True,True,0,0,0.0
+113,Set AC to 24 degrees,English,device_control,device_control,True,1.239295,1279,158,True,True,0,0,0.0
+114,Set temperature to 22,English,device_control,device_control,True,0.880877,1278,157,True,True,0,0,0.0
+115,Increase temp by 2,English,device_control,device_control,True,0.776870,1277,145,True,True,0,0,0.0
+116,Decrease temp by 3,English,device_control,device_control,True,0.857180,1277,145,True,True,0,0,0.0
+117,Set AC cool mode,English,device_control,device_control,True,0.727368,1276,154,True,True,0,0,0.0
+118,Set AC fan mode,English,device_control,device_control,True,0.856542,1276,157,True,True,0,0,0.0
+119,Turn on cooling,English,device_control,device_control,True,0.743619,1275,149,True,True,0,0,0.0
+120,Turn off cooling,English,device_control,device_control,True,0.776460,1275,150,True,True,0,0,0.0
+121,Increase fan speed,English,device_control,device_control,True,0.766127,1275,134,True,True,0,0,0.0
+122,Decrease fan speed,English,device_control,device_control,True,0.655060,1275,127,True,True,0,0,0.0
+123,Set fan high speed,English,device_control,device_control,True,0.851559,1276,147,True,True,0,0,0.0
+124,Set fan low speed,English,device_control,device_control,True,0.757732,1276,154,True,True,0,0,0.0
+125,Set fan medium speed,English,device_control,device_control,True,0.744520,1276,154,True,True,0,0,0.0
+126,Fan max speed,English,device_control,device_control,True,0.812864,1275,152,True,True,0,0,0.0
+127,Slow down fan,English,device_control,device_control,True,0.944539,1275,145,True,True,0,0,0.0
+128,Speed up fan,English,device_control,device_control,True,0.668055,1275,129,True,True,0,0,0.0
+129,Reduce fan speed,English,device_control,device_control,True,0.648750,1275,131,True,True,0,0,0.0
+130,Boost fan speed,English,device_control,device_control,True,0.772132,1275,145,True,True,0,0,0.0
+131,Turn on all lights,English,device_control,device_control,True,0.780297,1276,154,True,True,0,0,0.0
+132,Turn off all lights,English,device_control,device_control,True,0.721296,1276,154,True,True,0,0,0.0
+133,Turn on bedroom light,English,device_control,device_control,True,0.646917,1276,129,True,True,0,0,0.0
+134,Turn off hall light,English,device_control,device_control,True,0.864586,1276,145,True,True,0,0,0.0
+135,Turn on living room AC,English,device_control,device_control,True,0.706122,1277,135,True,True,0,0,0.0
+136,Turn off kitchen light,English,device_control,device_control,True,0.697458,1276,144,True,True,0,0,0.0
+137,Turn on bathroom light,English,device_control,device_control,True,0.686061,1276,134,True,True,0,0,0.0
+138,Turn off bedroom fan,English,device_control,device_control,True,0.730287,1276,132,True,True,0,0,0.0
+139,Turn on corridor light,English,device_control,device_control,True,0.817229,1276,140,True,True,0,0,0.0
+140,Turn off all devices,English,device_control,device_control,True,0.709211,1276,143,True,True,0,0,0.0
+141,Turn on AC and fan,English,device_control,device_control,True,0.781848,1277,156,True,True,0,0,0.0
+142,Turn off AC and light,English,device_control,device_control,True,0.759811,1277,154,True,True,0,0,0.0
+143,Turn on TV and light,English,device_control,device_control,True,0.749399,1277,156,True,True,0,0,0.0
+144,Turn off fan and heater,English,device_control,device_control,True,0.808322,1277,154,True,True,0,0,0.0
+145,Turn everything on,English,device_control,device_control,True,0.748971,1275,143,True,True,0,0,0.0
+146,Turn everything off,English,device_control,device_control,True,0.919359,1275,147,True,True,0,0,0.0
+147,Start all appliances,English,device_control,device_control,True,0.914539,1275,145,True,True,0,0,0.0
+148,Stop all appliances,English,device_control,device_control,True,0.717417,1275,147,True,True,0,0,0.0
+149,Turn all devices on,English,device_control,device_control,True,0.793420,1276,150,True,True,0,0,0.0
+150,Shut down everything,English,device_control,device_control,True,0.705649,1275,147,True,True,0,0,0.0
+151,Check AC status,English,device_control,service,False,0.756123,1275,144,True,True,0,0,0.0
+152,Check fan status,English,device_control,service,False,0.726390,1275,152,True,True,0,0,0.0
+153,Check light status,English,device_control,device_control,True,0.722097,1275,149,True,True,0,0,0.0
+154,Is AC on,English,device_control,device_control,True,0.747272,1275,145,True,True,0,0,0.0
+155,Is fan running,English,device_control,service,False,0.761247,1275,143,True,True,0,0,0.0
+156,Is light on,English,device_control,device_control,True,0.713946,1275,145,True,True,0,0,0.0
+157,Check room temperature,English,device_control,service,False,0.752855,1275,149,True,True,0,0,0.0
+158,Check device status,English,device_control,service,False,0.726107,1275,143,True,True,0,0,0.0
+159,Get AC temp,English,device_control,device_control,True,0.794092,1275,136,True,True,0,0,0.0
+160,Get fan speed,English,device_control,device_control,True,0.725254,1275,145,True,True,0,0,0.0
+161,Dim lights,English,device_control,device_control,True,0.830876,1274,149,True,True,0,0,0.0
+162,Increase brightness,English,device_control,device_control,True,0.723099,1274,143,True,True,0,0,0.0
+163,Decrease brightness,English,device_control,device_control,True,0.788914,1274,153,True,True,0,0,0.0
+164,Set brightness to 50,English,device_control,device_control,True,0.803340,1278,147,True,True,0,0,0.0
+165,Max brightness,English,device_control,device_control,True,0.700977,1274,147,True,True,0,0,0.0
+166,Lower brightness,English,device_control,device_control,True,0.845787,1274,155,True,True,0,0,0.0
+167,Raise brightness,English,device_control,device_control,True,0.788312,1274,129,True,True,0,0,0.0
+168,Adjust lighting,English,device_control,device_control,True,0.823636,1274,150,True,True,0,0,0.0
+169,Make lights bright,English,device_control,device_control,True,0.649460,1275,130,True,True,0,0,0.0
+170,Make lights dim,English,device_control,device_control,True,1.059373,1275,152,True,True,0,0,0.0
+171,Turn on AC in bedroom,English,device_control,device_control,True,0.780364,1277,134,True,True,0,0,0.0
+172,Turn off fan in hall,English,device_control,device_control,True,0.736628,1277,134,True,True,0,0,0.0
+173,Turn on lights in kitchen,English,device_control,device_control,True,0.856891,1277,142,True,True,0,0,0.0
+174,Turn off TV in living room,English,device_control,device_control,True,0.700090,1278,130,True,True,0,0,0.0
+175,Start heater in room,English,device_control,device_control,True,0.737447,1276,145,True,True,0,0,0.0
+176,Stop purifier in bedroom,English,device_control,device_control,True,0.717916,1276,137,True,True,0,0,0.0
+177,Turn on bulb in hall,English,device_control,device_control,True,0.706803,1277,132,True,True,0,0,0.0
+178,Turn off AC in office,English,device_control,device_control,True,0.747141,1277,147,True,True,0,0,0.0
+179,Switch on fan in bedroom,English,device_control,device_control,True,0.707410,1277,134,True,True,0,0,0.0
+180,Switch off light in hall,English,device_control,device_control,True,0.661091,1277,129,True,True,0,0,0.0
+181,Turn on AC quickly,English,device_control,device_control,True,0.786129,1276,153,True,True,0,0,0.0
+182,Turn off everything now,English,device_control,device_control,True,0.841358,1276,150,True,True,0,0,0.0
+183,What is the weather today,English,out_of_scope,out_of_scope,True,0.755625,1277,150,True,True,0,0,0.0
+184,Tell me today's news,English,out_of_scope,out_of_scope,True,0.708927,1278,145,True,True,0,0,0.0
+185,What time is it,English,out_of_scope,out_of_scope,True,1.008609,1276,153,True,True,0,0,0.0
+186,Who is the prime minister,English,out_of_scope,out_of_scope,True,0.660931,1277,130,True,True,0,0,0.0
+187,Tell me a joke,English,out_of_scope,greeting,False,0.734190,1276,146,True,True,0,0,0.0
+188,Book a cab,English,out_of_scope,device_control,False,0.781133,1275,151,True,True,0,0,0.0
+189,What is capital of India,English,out_of_scope,out_of_scope,True,0.763424,1277,145,True,True,0,0,0.0
+190,Calculate 45 plus 32,English,out_of_scope,out_of_scope,True,0.835517,1280,143,True,True,0,0,0.0
+191,Tomorrow weather,English,out_of_scope,service,False,0.741976,1274,121,True,True,0,0,0.0
+192,Where is my phone,English,out_of_scope,service,False,0.797074,1276,148,True,True,0,0,0.0
+193,Explain quantum physics,English,out_of_scope,out_of_scope,True,0.739174,1275,146,True,True,0,0,0.0
+194,How are you,English,out_of_scope,greeting,False,0.783217,1275,141,True,True,0,0,0.0
+195,Explain AC working,English,out_of_scope,service,False,0.903411,1275,144,True,True,0,0,0.0
+196,Translate hello to Spanish,English,out_of_scope,greeting,False,0.753432,1276,141,True,True,0,0,0.0
+197,Write an email,English,out_of_scope,out_of_scope,True,0.843962,1275,150,True,True,0,0,0.0
+198,What is AI,English,out_of_scope,out_of_scope,True,0.704427,1275,150,True,True,0,0,0.0
+199,Generate report,English,out_of_scope,service,False,0.734855,1274,141,True,True,0,0,0.0
+200,Write poem,English,out_of_scope,out_of_scope,True,0.795784,1274,151,True,True,0,0,0.0
+201,Explain ML,English,out_of_scope,out_of_scope,True,0.720807,1274,145,True,True,0,0,0.0
+202,Tell me story,English,out_of_scope,out_of_scope,True,0.791035,1275,151,True,True,0,0,0.0
+203,Play music,English,out_of_scope,device_control,False,0.744566,1274,148,True,True,0,0,0.0
+204,Open YouTube,English,out_of_scope,device_control,False,0.745454,1274,123,True,True,0,0,0.0
+205,Open Google,English,out_of_scope,device_control,False,0.889652,1274,151,True,True,0,0,0.0
+206,Open maps,English,out_of_scope,device_control,False,0.742163,1274,121,True,True,0,0,0.0
+207,Show location,English,out_of_scope,device_control,False,0.761530,1274,143,True,True,0,0,0.0
+208,Book flight,English,out_of_scope,service,False,0.646067,1274,125,True,True,0,0,0.0
+209,Book train,English,out_of_scope,service,False,0.804018,1274,141,True,True,0,0,0.0
+210,Order food,English,out_of_scope,service,False,0.721048,1274,141,True,True,0,0,0.0
+211,Order groceries,English,out_of_scope,service,False,0.764199,1274,149,True,True,0,0,0.0
+212,Open Instagram,English,out_of_scope,device_control,False,0.671420,1274,121,True,True,0,0,0.0
+213,Open Facebook,English,out_of_scope,device_control,False,0.784033,1274,147,True,True,0,0,0.0
+214,Open Twitter,English,out_of_scope,device_control,False,0.783149,1274,126,True,True,0,0,0.0
+215,Send message,English,out_of_scope,greeting,False,0.734610,1274,141,True,True,0,0,0.0
+216,Call friend,English,out_of_scope,device_control,False,0.848211,1274,143,True,True,0,0,0.0
+217,Check email,English,out_of_scope,service,False,0.719363,1274,144,True,True,0,0,0.0
+218,Read notifications,English,out_of_scope,service,False,0.640310,1274,120,True,True,0,0,0.0
+219,Open browser,English,out_of_scope,device_control,False,0.711146,1274,143,True,True,0,0,0.0
+220,Search Google,English,out_of_scope,out_of_scope,True,0.728629,1274,124,True,True,0,0,0.0
+221,Show trends,English,out_of_scope,out_of_scope,True,0.660955,1274,112,True,True,0,0,0.0
+222,Fitness tips,English,out_of_scope,service,False,0.943670,1274,120,True,True,0,0,0.0
+223,Lose weight,English,out_of_scope,service,False,0.743386,1274,144,True,True,0,0,0.0
+224,Diet plan,English,out_of_scope,service,False,0.729354,1274,149,True,True,0,0,0.0
+225,Teach coding,English,out_of_scope,service,False,0.713815,1274,149,True,True,0,0,0.0
+226,Learn Python,English,out_of_scope,service,False,0.700043,1274,144,True,True,0,0,0.0
+227,Explain data science,English,out_of_scope,out_of_scope,True,0.947868,1275,146,True,True,0,0,0.0
+228,Interview tips,English,out_of_scope,service,False,0.658275,1274,120,True,True,0,0,0.0
+229,Get job,English,out_of_scope,service,False,0.776460,1274,125,True,True,0,0,0.0
+230,Best books,English,out_of_scope,out_of_scope,True,0.813270,1274,146,True,True,0,0,0.0
+231,Exam tips,English,out_of_scope,service,False,0.708076,1274,144,True,True,0,0,0.0
+232,Cricket score,English,out_of_scope,service,False,0.635045,1274,125,True,True,0,0,0.0
+233,IPL score,English,out_of_scope,service,False,0.671537,1274,125,True,True,0,0,0.0
+234,Movie suggestion,English,out_of_scope,service,False,0.669760,1274,120,True,True,0,0,0.0
+235,Web series,English,out_of_scope,service,False,0.716355,1274,144,True,True,0,0,0.0
+236,Play video,English,out_of_scope,device_control,False,1.539357,1274,143,True,True,0,0,0.0
+237,Netflix open,English,out_of_scope,device_control,False,0.794784,1274,143,True,True,0,0,0.0
+238,Trending movies,English,out_of_scope,out_of_scope,True,0.712669,1274,150,True,True,0,0,0.0
+239,Travel plan,English,out_of_scope,service,False,0.803758,1274,149,True,True,0,0,0.0
+240,Goa trip,English,out_of_scope,service,False,0.691722,1275,126,True,True,0,0,0.0
+241,Tourist places,English,out_of_scope,service,False,0.617023,1274,120,True,True,0,0,0.0
+242,Book hotel,English,out_of_scope,service,False,0.849053,1274,144,True,True,0,0,0.0
+243,Passport process,English,out_of_scope,service,False,0.808006,1274,149,True,True,0,0,0.0
+244,Visa process,English,out_of_scope,service,False,0.865972,1274,145,True,True,0,0,0.0
+245,Distance between cities,English,out_of_scope,out_of_scope,True,0.836532,1275,155,True,True,0,0,0.0
+246,Route directions,English,out_of_scope,out_of_scope,True,0.787685,1274,150,True,True,0,0,0.0
+247,Nearby restaurants,English,out_of_scope,service,False,0.673485,1274,120,True,True,0,0,0.0
+248,Restaurant reviews,English,out_of_scope,service,False,0.635700,1274,122,True,True,0,0,0.0
+249,Stock market,English,out_of_scope,out_of_scope,True,0.735059,1274,145,True,True,0,0,0.0
+250,Bitcoin price,English,out_of_scope,service,False,0.692697,1274,120,True,True,0,0,0.0
+251,Latest news,English,out_of_scope,out_of_scope,True,0.830941,1274,145,True,True,0,0,0.0
+252,Weather tomorrow,English,out_of_scope,service,False,0.910819,1274,125,True,True,0,0,0.0
+253,Current temperature,English,out_of_scope,service,False,0.711925,1274,125,True,True,0,0,0.0
+254,World news,English,out_of_scope,out_of_scope,True,0.754261,1274,147,True,True,0,0,0.0
+255,Sports update,English,out_of_scope,service,False,0.741937,1274,125,True,True,0,0,0.0
+256,Headlines,English,out_of_scope,out_of_scope,True,0.792086,1274,150,True,True,0,0,0.0
+257,Top news,English,out_of_scope,out_of_scope,True,0.703212,1274,145,True,True,0,0,0.0
+258,Live score,English,out_of_scope,service,False,0.767063,1274,149,True,True,0,0,0.0
+259,Game results,English,out_of_scope,service,False,0.787017,1274,144,True,True,0,0,0.0
+260,Football score,English,out_of_scope,service,False,0.689289,1274,120,True,True,0,0,0.0
+261,Basketball score,English,out_of_scope,service,False,0.650800,1274,125,True,True,0,0,0.0
+262,Match result,English,out_of_scope,out_of_scope,True,0.746998,1274,150,True,True,0,0,0.0
+263,Election news,English,out_of_scope,service,False,0.689655,1274,120,True,True,0,0,0.0
+264,Political news,English,out_of_scope,out_of_scope,True,0.716862,1274,146,True,True,0,0,0.0
+265,Business news,English,out_of_scope,service,False,0.711498,1274,120,True,True,0,0,0.0
+266,Tech news,English,out_of_scope,out_of_scope,True,0.750947,1274,150,True,True,0,0,0.0
+267,Science news,English,out_of_scope,out_of_scope,True,0.774683,1274,150,True,True,0,0,0.0
+268,Education news,English,out_of_scope,out_of_scope,True,0.825251,1274,145,True,True,0,0,0.0
+269,Health tips,English,out_of_scope,service,False,0.760568,1274,149,True,True,0,0,0.0
+270,Medical advice,English,out_of_scope,out_of_scope,True,0.716936,1274,145,True,True,0,0,0.0
+271,Doctor suggestion,English,out_of_scope,service,False,0.668996,1274,125,True,True,0,0,0.0
+272,Hospital nearby,English,out_of_scope,service,False,0.774647,1274,148,True,True,0,0,0.0
+273,Medicine info,English,out_of_scope,service,False,0.702785,1274,125,True,True,0,0,0.0
+274,Symptoms check,English,out_of_scope,service,False,0.763835,1274,144,True,True,0,0,0.0
+275,Global news,English,out_of_scope,out_of_scope,True,0.729787,1274,153,True,True,0,0,0.0
+276,Breaking news,English,out_of_scope,out_of_scope,True,0.782235,1274,151,True,True,0,0,0.0
+277,Daily updates,English,out_of_scope,out_of_scope,True,0.927924,1274,145,True,True,0,0,0.0
+278,Entertainment news,English,out_of_scope,out_of_scope,True,0.814482,1274,153,True,True,0,0,0.0
+279,AC not working issue 1,English,service,service,True,0.736264,1278,147,True,True,0,0,0.0
+280,AC not working issue 2,English,service,service,True,0.863392,1278,155,True,True,0,0,0.0
+281,AC not working issue 3,English,service,service,True,0.796066,1278,152,True,True,0,0,0.0
+282,AC not working issue 4,English,service,service,True,0.776671,1278,150,True,True,0,0,0.0
+283,AC not working issue 5,English,service,service,True,0.869550,1278,152,True,True,0,0,0.0
+284,AC not working issue 6,English,service,service,True,0.879216,1278,150,True,True,0,0,0.0
+285,AC not working issue 7,English,service,service,True,0.778096,1278,151,True,True,0,0,0.0
+286,AC not working issue 8,English,service,service,True,0.870364,1278,147,True,True,0,0,0.0
+287,AC not working issue 9,English,service,service,True,0.822457,1278,150,True,True,0,0,0.0
+288,AC not working issue 10,English,service,service,True,0.723517,1279,147,True,True,0,0,0.0
+289,AC not working issue 11,English,service,service,True,0.753134,1279,152,True,True,0,0,0.0
+290,AC not working issue 12,English,service,service,True,0.763041,1279,152,True,True,0,0,0.0
+291,AC not working issue 13,English,service,service,True,0.778774,1279,147,True,True,0,0,0.0
+292,AC not working issue 14,English,service,service,True,0.809560,1279,156,True,True,0,0,0.0
+293,AC not working issue 15,English,service,service,True,0.789418,1279,157,True,True,0,0,0.0
+294,AC not working issue 16,English,service,service,True,0.733200,1279,146,True,True,0,0,0.0
+295,AC not working issue 17,English,service,service,True,46.066204,1279,151,True,True,1,1,0.0
+296,AC not working issue 18,English,service,service,True,46.008577,1279,153,True,True,1,1,0.0
+297,AC not working issue 19,English,service,service,True,0.796029,1279,151,True,True,0,0,0.0
+298,AC not working issue 20,English,service,service,True,0.965653,1279,156,True,True,0,0,0.0
+299,AC not working issue 21,English,service,service,True,0.772640,1279,152,True,True,0,0,0.0
+300,AC not working issue 22,English,service,service,True,0.856163,1279,156,True,True,0,0,0.0
+301,AC not working issue 23,English,service,service,True,0.802287,1279,156,True,True,0,0,0.0
+302,AC not working issue 24,English,service,service,True,0.771652,1279,156,True,True,0,0,0.0
+303,AC not working issue 25,English,service,service,True,0.806464,1279,156,True,True,0,0,0.0
+304,AC not working issue 26,English,service,service,True,0.781570,1279,152,True,True,0,0,0.0
+305,AC not working issue 27,English,service,service,True,1.069416,1279,156,True,True,0,0,0.0
+306,AC not working issue 28,English,service,service,True,1.129076,1279,151,True,True,0,0,0.0
+307,AC not working issue 29,English,service,service,True,0.790316,1279,147,True,True,0,0,0.0
+308,AC not working issue 30,English,service,service,True,0.776750,1279,156,True,True,0,0,0.0
+309,AC not working issue 31,English,service,service,True,0.853113,1279,151,True,True,0,0,0.0
+310,AC not working issue 32,English,service,service,True,0.843549,1279,156,True,True,0,0,0.0
+311,AC not working issue 33,English,service,service,True,0.742037,1279,146,True,True,0,0,0.0
+312,AC not working issue 34,English,service,service,True,0.812063,1279,156,True,True,0,0,0.0
+313,AC not working issue 35,English,service,service,True,0.727293,1279,147,True,True,0,0,0.0
+314,AC not working issue 36,English,service,service,True,0.733298,1279,152,True,True,0,0,0.0
+315,AC not working issue 37,English,service,service,True,0.787966,1279,151,True,True,0,0,0.0
+316,AC not working issue 38,English,service,service,True,0.755031,1279,151,True,True,0,0,0.0
+317,AC not working issue 39,English,service,service,True,0.763811,1279,152,True,True,0,0,0.0
+318,AC not working issue 40,English,service,service,True,0.781487,1279,152,True,True,0,0,0.0
+319,AC not working issue 41,English,service,service,True,0.763873,1279,151,True,True,0,0,0.0
+320,AC not working issue 42,English,service,service,True,0.898733,1279,152,True,True,0,0,0.0
+321,AC not working issue 43,English,service,service,True,0.762969,1279,152,True,True,0,0,0.0
+322,AC not working issue 44,English,service,service,True,0.765749,1279,146,True,True,0,0,0.0
+323,AC not working issue 45,English,service,service,True,0.752091,1279,152,True,True,0,0,0.0
+324,AC not working issue 46,English,service,service,True,0.795509,1279,151,True,True,0,0,0.0
+325,AC not working issue 47,English,service,service,True,0.739296,1279,137,True,True,0,0,0.0
+326,AC not working issue 48,English,service,service,True,0.763311,1279,147,True,True,0,0,0.0
+327,AC not working issue 49,English,service,service,True,0.902695,1279,152,True,True,0,0,0.0
+328,AC not working issue 50,English,service,service,True,0.848284,1279,151,True,True,0,0,0.0
+329,AC not working issue 51,English,service,service,True,0.801972,1279,147,True,True,0,0,0.0
+330,AC not working issue 52,English,service,service,True,1.868837,1279,147,True,True,0,0,0.0
+331,AC not working issue 53,English,service,service,True,0.858485,1279,151,True,True,0,0,0.0
+332,AC not working issue 54,English,service,service,True,0.964996,1279,147,True,True,0,0,0.0
+333,AC not working issue 55,English,service,service,True,1.869996,1279,147,True,True,0,0,0.0
+334,AC not working issue 56,English,service,service,True,0.869309,1279,151,True,True,0,0,0.0
+335,AC not working issue 57,English,service,service,True,0.839984,1279,147,True,True,0,0,0.0
+336,AC not working issue 58,English,service,service,True,0.780369,1279,146,True,True,0,0,0.0
+337,AC not working issue 59,English,service,service,True,0.910610,1279,151,True,True,0,0,0.0
+338,AC not working issue 60,English,service,service,True,1.032348,1279,151,True,True,0,0,0.0
+339,AC not working issue 61,English,service,service,True,0.977353,1279,152,True,True,0,0,0.0
+340,AC not working issue 62,English,service,service,True,0.851459,1279,151,True,True,0,0,0.0
+341,AC not working issue 63,English,service,service,True,0.920901,1279,154,True,True,0,0,0.0
+342,AC not working issue 64,English,service,service,True,0.773305,1279,151,True,True,0,0,0.0
+343,AC not working issue 65,English,service,service,True,0.876727,1279,156,True,True,0,0,0.0
+344,AC not working issue 66,English,service,service,True,1.219942,1279,152,True,True,0,0,0.0
+345,AC not working issue 67,English,service,service,True,0.848965,1279,146,True,True,0,0,0.0
+346,AC not working issue 68,English,service,service,True,0.784199,1279,146,True,True,0,0,0.0
+347,AC not working issue 69,English,service,service,True,1.036745,1279,147,True,True,0,0,0.0
+348,AC not working issue 70,English,service,service,True,0.868552,1279,151,True,True,0,0,0.0
+349,AC not working issue 71,English,service,service,True,0.840187,1279,151,True,True,0,0,0.0
+350,AC not working issue 72,English,service,service,True,0.848397,1279,151,True,True,0,0,0.0
+351,AC not working issue 73,English,service,service,True,0.851379,1279,146,True,True,0,0,0.0
+352,AC not working issue 74,English,service,service,True,0.820517,1279,151,True,True,0,0,0.0
+353,AC not working issue 75,English,service,service,True,0.835632,1279,151,True,True,0,0,0.0
+354,AC not working issue 76,English,service,service,True,0.854542,1279,146,True,True,0,0,0.0
+355,AC not working issue 77,English,service,service,True,0.797081,1279,147,True,True,0,0,0.0
+356,AC not working issue 78,English,service,service,True,0.937824,1279,152,True,True,0,0,0.0
+357,AC not working issue 79,English,service,service,True,1.510077,1279,152,True,True,0,0,0.0
+358,AC not working issue 80,English,service,service,True,0.872282,1279,151,True,True,0,0,0.0
+359,AC not working issue 81,English,service,service,True,1.102765,1279,146,True,True,0,0,0.0
+360,AC not working issue 82,English,service,service,True,0.814567,1279,147,True,True,0,0,0.0
+361,AC not working issue 83,English,service,service,True,0.735346,1279,146,True,True,0,0,0.0
+362,AC not working issue 84,English,service,service,True,0.770750,1279,147,True,True,0,0,0.0
+363,AC not working issue 85,English,service,service,True,0.756608,1279,147,True,True,0,0,0.0
+364,AC not working issue 86,English,service,service,True,0.718082,1279,147,True,True,0,0,0.0
+365,AC not working issue 87,English,service,service,True,1.112346,1279,147,True,True,0,0,0.0
+366,AC not working issue 88,English,service,service,True,0.923951,1279,146,True,True,0,0,0.0
+367,AC not working issue 89,English,service,service,True,1.157111,1279,156,True,True,0,0,0.0
+368,AC not working issue 90,English,service,service,True,0.952422,1279,151,True,True,0,0,0.0
+369,AC not working issue 91,English,service,service,True,0.787237,1279,156,True,True,0,0,0.0
+370,AC not working issue 92,English,service,service,True,0.792878,1279,147,True,True,0,0,0.0
+371,AC not working issue 93,English,service,service,True,0.771258,1279,151,True,True,0,0,0.0
+372,AC not working issue 94,English,service,service,True,1.135719,1279,156,True,True,0,0,0.0
+373,AC not working issue 95,English,service,service,True,0.855402,1279,152,True,True,0,0,0.0
+374,AC not working issue 96,English,service,service,True,1.093927,1279,151,True,True,0,0,0.0
+375,AC not working issue 97,English,service,service,True,0.772009,1279,147,True,True,0,0,0.0
+376,AC not working issue 98,English,service,service,True,0.778717,1279,147,True,True,0,0,0.0
+377,AC not working issue 99,English,service,service,True,0.777158,1279,151,True,True,0,0,0.0
+378,AC not working issue 100,English,service,service,True,0.768301,1280,153,True,True,0,0,0.0
+379,Turn off lights at 10 PM schedule 1,English,automations,automations,True,0.802879,1283,157,True,True,0,0,0.0
+380,Turn off lights at 10 PM schedule 2,English,automations,automations,True,0.844529,1283,160,True,True,0,0,0.0
+381,Turn off lights at 10 PM schedule 3,English,automations,automations,True,0.831063,1283,152,True,True,0,0,0.0
+382,Turn off lights at 10 PM schedule 4,English,automations,automations,True,0.823284,1283,157,True,True,0,0,0.0
+383,Turn off lights at 10 PM schedule 5,English,automations,automations,True,0.896626,1283,157,True,True,0,0,0.0
+384,Turn off lights at 10 PM schedule 6,English,automations,automations,True,0.747653,1283,155,True,True,0,0,0.0
+385,Turn off lights at 10 PM schedule 7,English,automations,automations,True,0.828663,1283,157,True,True,0,0,0.0
+386,Turn off lights at 10 PM schedule 8,English,automations,automations,True,0.781022,1283,152,True,True,0,0,0.0
+387,Turn off lights at 10 PM schedule 9,English,automations,automations,True,0.750241,1283,152,True,True,0,0,0.0
+388,Turn off lights at 10 PM schedule 10,English,automations,automations,True,0.716534,1284,150,True,True,0,0,0.0
+389,Turn off lights at 10 PM schedule 11,English,automations,automations,True,0.767125,1284,158,True,True,0,0,0.0
+390,Turn off lights at 10 PM schedule 12,English,automations,automations,True,0.762383,1284,153,True,True,0,0,0.0
+391,Turn off lights at 10 PM schedule 13,English,automations,automations,True,0.741363,1284,159,True,True,0,0,0.0
+392,Turn off lights at 10 PM schedule 14,English,automations,automations,True,0.773040,1284,152,True,True,0,0,0.0
+393,Turn off lights at 10 PM schedule 15,English,automations,automations,True,0.790076,1284,152,True,True,0,0,0.0
+394,Turn off lights at 10 PM schedule 16,English,automations,automations,True,0.762958,1284,155,True,True,0,0,0.0
+395,Turn off lights at 10 PM schedule 17,English,automations,automations,True,0.844435,1284,160,True,True,0,0,0.0
+396,Turn off lights at 10 PM schedule 18,English,automations,automations,True,0.766837,1284,157,True,True,0,0,0.0
+397,Turn off lights at 10 PM schedule 19,English,automations,automations,True,0.748676,1284,160,True,True,0,0,0.0
+398,Turn off lights at 10 PM schedule 20,English,automations,automations,True,0.761037,1284,150,True,True,0,0,0.0
+399,Turn off lights at 10 PM schedule 21,English,automations,automations,True,0.769915,1284,157,True,True,0,0,0.0
+400,Turn off lights at 10 PM schedule 22,English,automations,automations,True,0.839911,1284,152,True,True,0,0,0.0
+401,Turn off lights at 10 PM schedule 23,English,automations,automations,True,0.771633,1284,155,True,True,0,0,0.0
+402,Turn off lights at 10 PM schedule 24,English,automations,automations,True,0.796818,1284,152,True,True,0,0,0.0
+403,Turn off lights at 10 PM schedule 25,English,automations,automations,True,0.818577,1284,152,True,True,0,0,0.0
+404,Turn off lights at 10 PM schedule 26,English,automations,automations,True,0.789284,1284,152,True,True,0,0,0.0
+405,Turn off lights at 10 PM schedule 27,English,automations,automations,True,0.835631,1284,155,True,True,0,0,0.0
+406,Turn off lights at 10 PM schedule 28,English,automations,automations,True,0.738153,1284,150,True,True,0,0,0.0
+407,Turn off lights at 10 PM schedule 29,English,automations,automations,True,0.838038,1284,157,True,True,0,0,0.0
+408,Turn off lights at 10 PM schedule 30,English,automations,automations,True,0.759799,1284,152,True,True,0,0,0.0
+409,Turn off lights at 10 PM schedule 31,English,automations,automations,True,0.782409,1284,152,True,True,0,0,0.0
+410,Turn off lights at 10 PM schedule 32,English,automations,automations,True,0.741235,1284,152,True,True,0,0,0.0
+411,Turn off lights at 10 PM schedule 33,English,automations,automations,True,0.765024,1284,155,True,True,0,0,0.0
+412,Turn off lights at 10 PM schedule 34,English,automations,automations,True,0.813111,1284,162,True,True,0,0,0.0
+413,Turn off lights at 10 PM schedule 35,English,automations,automations,True,0.730629,1284,150,True,True,0,0,0.0
+414,Turn off lights at 10 PM schedule 36,English,automations,automations,True,0.787502,1284,150,True,True,0,0,0.0
+415,Turn off lights at 10 PM schedule 37,English,automations,automations,True,0.826428,1284,155,True,True,0,0,0.0
+416,Turn off lights at 10 PM schedule 38,English,automations,automations,True,0.763018,1284,152,True,True,0,0,0.0
+417,Turn off lights at 10 PM schedule 39,English,automations,automations,True,1.072459,1284,155,True,True,0,0,0.0
+418,Turn off lights at 10 PM schedule 40,English,automations,automations,True,0.775126,1284,152,True,True,0,0,0.0
+419,Turn off lights at 10 PM schedule 41,English,automations,automations,True,0.942447,1284,157,True,True,0,0,0.0
+420,Turn off lights at 10 PM schedule 42,English,automations,automations,True,0.767816,1284,150,True,True,0,0,0.0
+421,Turn off lights at 10 PM schedule 43,English,automations,automations,True,0.879150,1284,160,True,True,0,0,0.0
+422,Turn off lights at 10 PM schedule 44,English,automations,automations,True,1.624295,1284,152,True,True,0,0,0.0
+423,Turn off lights at 10 PM schedule 45,English,automations,automations,True,0.851119,1284,157,True,True,0,0,0.0
+424,Turn off lights at 10 PM schedule 46,English,automations,automations,True,0.788433,1284,152,True,True,0,0,0.0
+425,Turn off lights at 10 PM schedule 47,English,automations,automations,True,1.001750,1284,150,True,True,0,0,0.0
+426,Turn off lights at 10 PM schedule 48,English,automations,automations,True,0.843349,1284,155,True,True,0,0,0.0
+427,Turn off lights at 10 PM schedule 49,English,automations,automations,True,0.811061,1284,155,True,True,0,0,0.0
+428,Turn off lights at 10 PM schedule 50,English,automations,automations,True,0.823782,1284,162,True,True,0,0,0.0
+429,Turn off lights at 10 PM schedule 51,English,automations,automations,True,0.816862,1284,152,True,True,0,0,0.0
+430,Turn off lights at 10 PM schedule 52,English,automations,automations,True,0.910322,1284,157,True,True,0,0,0.0
+431,Turn off lights at 10 PM schedule 53,English,automations,automations,True,0.871380,1284,155,True,True,0,0,0.0
+432,Turn off lights at 10 PM schedule 54,English,automations,automations,True,0.925532,1284,162,True,True,0,0,0.0
+433,Turn off lights at 10 PM schedule 55,English,automations,automations,True,0.814427,1284,155,True,True,0,0,0.0
+434,Turn off lights at 10 PM schedule 56,English,automations,automations,True,0.814033,1284,155,True,True,0,0,0.0
+435,Turn off lights at 10 PM schedule 57,English,automations,automations,True,0.803123,1284,155,True,True,0,0,0.0
+436,Turn off lights at 10 PM schedule 58,English,automations,automations,True,0.781548,1284,162,True,True,0,0,0.0
+437,Turn off lights at 10 PM schedule 59,English,automations,automations,True,0.812981,1284,157,True,True,0,0,0.0
+438,Turn off lights at 10 PM schedule 60,English,automations,automations,True,0.806798,1284,161,True,True,0,0,0.0
+439,Turn off lights at 10 PM schedule 61,English,automations,automations,True,1.228102,1284,155,True,True,0,0,0.0
+440,Turn off lights at 10 PM schedule 62,English,automations,automations,True,0.877872,1284,155,True,True,0,0,0.0
+441,Turn off lights at 10 PM schedule 63,English,automations,automations,True,0.725232,1284,150,True,True,0,0,0.0
+442,Turn off lights at 10 PM schedule 64,English,automations,automations,True,0.806846,1284,157,True,True,0,0,0.0
+443,Turn off lights at 10 PM schedule 65,English,automations,automations,True,0.775373,1284,158,True,True,0,0,0.0
+444,Turn off lights at 10 PM schedule 66,English,automations,automations,True,0.877289,1284,155,True,True,0,0,0.0
+445,Turn off lights at 10 PM schedule 67,English,automations,automations,True,0.935040,1284,152,True,True,0,0,0.0
+446,Turn off lights at 10 PM schedule 68,English,automations,automations,True,0.758336,1284,150,True,True,0,0,0.0
+447,Turn off lights at 10 PM schedule 69,English,automations,automations,True,0.772257,1284,157,True,True,0,0,0.0
+448,Turn off lights at 10 PM schedule 70,English,automations,automations,True,1.121043,1284,157,True,True,0,0,0.0
+449,Turn off lights at 10 PM schedule 71,English,automations,automations,True,0.819457,1284,152,True,True,0,0,0.0
+450,Turn off lights at 10 PM schedule 72,English,automations,automations,True,0.875163,1284,153,True,True,0,0,0.0
+451,Turn off lights at 10 PM schedule 73,English,automations,automations,True,1.744033,1284,160,True,True,0,0,0.0
+452,Turn off lights at 10 PM schedule 74,English,automations,automations,True,0.743340,1284,157,True,True,0,0,0.0
+453,Turn off lights at 10 PM schedule 75,English,automations,automations,True,0.743057,1284,150,True,True,0,0,0.0
+454,Turn off lights at 10 PM schedule 76,English,automations,automations,True,0.744562,1284,157,True,True,0,0,0.0
+455,Turn off lights at 10 PM schedule 77,English,automations,automations,True,0.745057,1284,152,True,True,0,0,0.0
+456,Turn off lights at 10 PM schedule 78,English,automations,automations,True,0.796973,1284,157,True,True,0,0,0.0
+457,Turn off lights at 10 PM schedule 79,English,automations,automations,True,0.846273,1284,152,True,True,0,0,0.0
+458,Turn off lights at 10 PM schedule 80,English,automations,automations,True,0.846919,1284,157,True,True,0,0,0.0
+459,Turn off lights at 10 PM schedule 81,English,automations,automations,True,0.790299,1284,155,True,True,0,0,0.0
+460,Turn off lights at 10 PM schedule 82,English,automations,automations,True,0.714290,1284,150,True,True,0,0,0.0
+461,Turn off lights at 10 PM schedule 83,English,automations,automations,True,0.767736,1284,152,True,True,0,0,0.0
+462,Turn off lights at 10 PM schedule 84,English,automations,automations,True,0.797156,1284,152,True,True,0,0,0.0
+463,Turn off lights at 10 PM schedule 85,English,automations,automations,True,0.795271,1284,155,True,True,0,0,0.0
+464,Turn off lights at 10 PM schedule 86,English,automations,automations,True,0.734476,1284,152,True,True,0,0,0.0
+465,Turn off lights at 10 PM schedule 87,English,automations,automations,True,1.008399,1284,160,True,True,0,0,0.0
+466,Turn off lights at 10 PM schedule 88,English,automations,automations,True,0.915122,1284,158,True,True,0,0,0.0
+467,Turn off lights at 10 PM schedule 89,English,automations,automations,True,0.755741,1284,157,True,True,0,0,0.0
+468,Turn off lights at 10 PM schedule 90,English,automations,automations,True,0.764191,1284,150,True,True,0,0,0.0
+469,Turn off lights at 10 PM schedule 91,English,automations,automations,True,0.744415,1284,157,True,True,0,0,0.0
+470,Turn off lights at 10 PM schedule 92,English,automations,automations,True,0.803515,1284,155,True,True,0,0,0.0
+471,Turn off lights at 10 PM schedule 93,English,automations,automations,True,1.669516,1284,155,True,True,0,0,0.0
+472,Turn off lights at 10 PM schedule 94,English,automations,automations,True,0.766411,1284,157,True,True,0,0,0.0
+473,Turn off lights at 10 PM schedule 95,English,automations,automations,True,1.065134,1284,162,True,True,0,0,0.0
+474,Turn off lights at 10 PM schedule 96,English,automations,automations,True,0.785718,1284,157,True,True,0,0,0.0
+475,Turn off lights at 10 PM schedule 97,English,automations,automations,True,0.733751,1284,155,True,True,0,0,0.0
+476,Turn off lights at 10 PM schedule 98,English,automations,automations,True,0.814803,1284,158,True,True,0,0,0.0
+477,Turn off lights at 10 PM schedule 99,English,automations,automations,True,0.863476,1284,152,True,True,0,0,0.0
+478,Turn off lights at 10 PM schedule 100,English,automations,automations,True,0.943170,1285,163,True,True,0,0,0.0

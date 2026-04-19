@@ -25,10 +25,12 @@ def normalize_label(label: str) -> str:
     normalized = (label or "").strip().lower()
     if normalized == "guardrail":
         return "out_of_scope"
-    if normalized in {"shopping", "queries"}:
+    if normalized in {"shopping", "queries", "service_request"}:
         return "service"
     if normalized == "automation":
         return "automations"
+    if normalized in {"greetings", "greeting"}:
+        return "greeting"
     if normalized in ALLOWED_INTENTS:
         return normalized
     return "out_of_scope"
@@ -128,69 +130,78 @@ def save_summary_csv(path: str, report: Dict) -> None:
             writer.writerow(row)
 
 
-async def run_benchmark(dataset_path: str, output_dir: str) -> Dict:
+async def run_benchmark(dataset_path: str, output_dir: str, limit: int = 0, offset: int = 0) -> Dict:
     rows = load_dataset(dataset_path)
+    if offset > 0 or limit > 0:
+        end = (offset + limit) if limit > 0 else len(rows)
+        rows = rows[offset:end]
     os.makedirs(output_dir, exist_ok=True)
 
     input_cost_per_1k_tokens = float(os.getenv("INPUT_COST_PER_1K_TOKENS", "0.0"))
     output_cost_per_1k_tokens = float(os.getenv("OUTPUT_COST_PER_1K_TOKENS", "0.0"))
 
-    predictions: List[str] = []
-    actuals: List[str] = []
-    latencies: List[float] = []
-    input_tokens_all: List[int] = []
-    output_tokens_all: List[int] = []
+    predictions: List[str] = [None] * len(rows)
+    actuals: List[str] = [None] * len(rows)
+    latencies: List[float] = [0.0] * len(rows)
+    input_tokens_all: List[int] = [0] * len(rows)
+    output_tokens_all: List[int] = [0] * len(rows)
 
-    detailed_rows: List[Dict] = []
+    detailed_rows: List[Dict] = [None] * len(rows)
     language_tracker: Dict[str, Dict[str, int]] = {}
 
-    json_valid_true = 0
-    schema_compliant_true = 0
-    failure_count = 0
-    retry_count = 0
+    global_stats = {
+        "json_valid_true": 0,
+        "schema_compliant_true": 0,
+        "failure_count": 0,
+        "retry_count": 0
+    }
 
     reset_orchestrator_tracking()
 
-    for idx, row in enumerate(rows, start=1):
-        query = str(row.get("input_text", "")).strip()
-        actual_label = normalize_label(str(row.get("actual_label", "")))
-        language = (row.get("language") or "").strip() or detect_language_tag(query)
+    semaphore = asyncio.Semaphore(3)  # Safe concurrency
+    completed = 0
+    
+    async def process_row(idx: int, row: Dict):
+        nonlocal completed
+        async with semaphore:
+            query = str(row.get("input_text", "")).strip()
+            actual_label = normalize_label(str(row.get("actual_label", "")))
+            language = (row.get("language") or "").strip() or detect_language_tag(query)
 
-        result = await orchestrate_request_with_meta(query, max_retries=1)
-        output = result["output"]
+            result = await orchestrate_request_with_meta(query, max_retries=1)
+            output = result["output"]
 
-        predicted_label = normalize_label(output.get("intent", "out_of_scope"))
-        predictions.append(predicted_label)
-        actuals.append(actual_label)
+            predicted_label = normalize_label(output.get("intent", "out_of_scope"))
+            predictions[idx] = predicted_label
+            actuals[idx] = actual_label
 
-        latency = float(result.get("latency_seconds", 0.0))
-        in_tok = int(result.get("input_tokens", 0))
-        out_tok = int(result.get("output_tokens", 0))
-        latencies.append(latency)
-        input_tokens_all.append(in_tok)
-        output_tokens_all.append(out_tok)
+            latency = float(result.get("latency_seconds", 0.0))
+            in_tok = int(result.get("input_tokens", 0))
+            out_tok = int(result.get("output_tokens", 0))
+            latencies[idx] = latency
+            input_tokens_all[idx] = in_tok
+            output_tokens_all[idx] = out_tok
 
-        json_valid = bool(result.get("json_validity", False))
-        schema_ok = bool(result.get("schema_compliance", False))
-        if json_valid:
-            json_valid_true += 1
-        if schema_ok:
-            schema_compliant_true += 1
+            json_valid = bool(result.get("json_validity", False))
+            schema_ok = bool(result.get("schema_compliance", False))
+            if json_valid:
+                global_stats["json_valid_true"] += 1
+            if schema_ok:
+                global_stats["schema_compliant_true"] += 1
 
-        failure_count += int(result.get("failure_count", 0))
-        retry_count += int(result.get("retry_count", 0))
+            global_stats["failure_count"] += int(result.get("failure_count", 0))
+            global_stats["retry_count"] += int(result.get("retry_count", 0))
 
-        if language not in language_tracker:
-            language_tracker[language] = {"total": 0, "correct": 0}
-        language_tracker[language]["total"] += 1
-        if predicted_label == actual_label:
-            language_tracker[language]["correct"] += 1
+            if language not in language_tracker:
+                language_tracker[language] = {"total": 0, "correct": 0}
+            language_tracker[language]["total"] += 1
+            if predicted_label == actual_label:
+                language_tracker[language]["correct"] += 1
 
-        request_cost = ((in_tok / 1000.0) * input_cost_per_1k_tokens) + ((out_tok / 1000.0) * output_cost_per_1k_tokens)
+            request_cost = ((in_tok / 1000.0) * input_cost_per_1k_tokens) + ((out_tok / 1000.0) * output_cost_per_1k_tokens)
 
-        detailed_rows.append(
-            {
-                "index": idx,
+            detailed_rows[idx] = {
+                "index": idx + 1,
                 "input_text": query,
                 "language": language,
                 "actual_label": actual_label,
@@ -205,7 +216,14 @@ async def run_benchmark(dataset_path: str, output_dir: str) -> Dict:
                 "retry_count": int(result.get("retry_count", 0)),
                 "request_cost": round(request_cost, 8),
             }
-        )
+
+            completed += 1
+            if completed % 10 == 0:
+                safe_query = query[:30].encode('ascii', 'replace').decode('ascii')
+                print(f"[{completed}/{len(rows)}] Query: {safe_query}... | Pred: {predicted_label} | Actual: {actual_label} | Lat: {latency:.2f}s", flush=True)
+
+    tasks = [process_row(idx, row) for idx, row in enumerate(rows)]
+    await asyncio.gather(*tasks)
 
     total_requests = len(actuals)
     confusion_matrix = build_confusion_matrix(list(zip(actuals, predictions)))
@@ -266,10 +284,10 @@ async def run_benchmark(dataset_path: str, output_dir: str) -> Dict:
             "cost_per_1k_queries": round(cost_per_1k_queries, 8),
         },
         "quality": {
-            "json_validity_rate": round((json_valid_true / total_requests) if total_requests else 0.0, 6),
-            "schema_compliance_rate": round((schema_compliant_true / total_requests) if total_requests else 0.0, 6),
-            "failure_count": failure_count,
-            "retry_count": retry_count,
+            "json_validity_rate": round((global_stats["json_valid_true"] / total_requests) if total_requests else 0.0, 6),
+            "schema_compliance_rate": round((global_stats["schema_compliant_true"] / total_requests) if total_requests else 0.0, 6),
+            "failure_count": global_stats["failure_count"],
+            "retry_count": global_stats["retry_count"],
         },
         "misclassification_matrix": confusion_matrix,
     }
@@ -298,64 +316,21 @@ async def run_benchmark(dataset_path: str, output_dir: str) -> Dict:
 
 
 def print_report(report: Dict, paths: Dict[str, str]) -> None:
-    print("\n=== ORCHESTRATOR BENCHMARK REPORT ===")
-    print(f"Model: {report['model_config']['model_provider']} / {report['model_config']['model_id']}")
-    print(f"Dataset: {report['model_config']['dataset']}")
-    print(f"Total requests: {report['model_config']['total_requests']}")
-
-    print("\n-- Latency (seconds) --")
-    print(f"P50: {report['latency_seconds']['p50']}")
-    print(f"P90: {report['latency_seconds']['p90']}")
-    print(f"P99: {report['latency_seconds']['p99']}")
-
-    print("\n-- Accuracy --")
-    print(f"Overall accuracy: {report['classification']['overall_accuracy']}")
-    print(f"Guardrail false positive rate: {report['guardrail']['false_positive_rate']}")
-
-    print("\nPer-intent precision/recall/F1:")
-    per_intent = report["classification"]["per_intent"]
-    for label, values in per_intent.items():
-        if not isinstance(values, dict):
-            continue
-        print(
-            f"{label}: precision={values.get('precision', 0)}, "
-            f"recall={values.get('recall', 0)}, f1={values.get('f1', 0)}"
-        )
-
-    print("\n-- Token usage --")
-    print(f"Average input tokens: {report['token_usage']['avg_input_tokens']}")
-    print(f"Average output tokens: {report['token_usage']['avg_output_tokens']}")
-
-    print("\n-- Cost --")
-    print(f"Total cost: {report['cost']['total_cost']}")
-    print(f"Average cost/request: {report['cost']['avg_cost_per_request']}")
-    print(f"Cost per 1K queries: {report['cost']['cost_per_1k_queries']}")
-
-    print("\n-- Quality --")
-    print(f"JSON validity rate: {report['quality']['json_validity_rate']}")
-    print(f"Schema compliance rate: {report['quality']['schema_compliance_rate']}")
-    print(f"Failure count: {report['quality']['failure_count']}")
-    print(f"Retry count: {report['quality']['retry_count']}")
-
-    print("\n-- Multilingual accuracy --")
-    for language, values in report["multilingual"].items():
-        print(f"{language}: accuracy={values['accuracy']} (correct={values['correct']}, total={values['total']})")
-
-    print("\nOutput files:")
-    for key, value in paths.items():
-        print(f"- {key}: {value}")
+    print("DONE! See outputs.")
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Run orchestrator benchmarking pipeline")
     parser.add_argument("--dataset", default="dataset.csv", help="Path to dataset CSV")
     parser.add_argument("--output-dir", default="benchmark_outputs", help="Directory for benchmark outputs")
+    parser.add_argument("--limit", type=int, default=0, help="Limit number of queries")
+    parser.add_argument("--offset", type=int, default=0, help="Skip N queries")
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
-    result = asyncio.run(run_benchmark(args.dataset, args.output_dir))
+    result = asyncio.run(run_benchmark(args.dataset, args.output_dir, args.limit, args.offset))
     print_report(result["report"], result["paths"])
 
 

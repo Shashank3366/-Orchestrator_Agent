@@ -1,0 +1,484 @@
+index,input_text,language,actual_label,predicted_label,correct,latency_seconds,input_tokens,output_tokens,json_validity,schema_compliance,failure_count,retry_count,request_cost
+1,ഹായ് എസി,Malayalam,greeting,greeting,True,0.953602,1147,146,True,True,0,0,0.0
+2,ഹലോ എസി,Malayalam,greeting,greeting,True,0.769847,1147,146,True,True,0,0,0.0
+3,നമസ്കാരം എസി,Malayalam,greeting,greeting,True,1.225674,1149,146,True,True,0,0,0.0
+4,ഹായ് ഫാൻ,Malayalam,greeting,greeting,True,0.680336,1147,141,True,True,0,0,0.0
+5,ഹലോ ഫാൻ,Malayalam,greeting,greeting,True,0.756587,1147,146,True,True,0,0,0.0
+6,നമസ്കാരം ഫാൻ,Malayalam,greeting,greeting,True,0.732121,1149,146,True,True,0,0,0.0
+7,ഹായ് ലൈറ്റ്,Malayalam,greeting,greeting,True,0.762606,1147,148,True,True,0,0,0.0
+8,ഹലോ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.825537,1147,141,True,True,0,0,0.0
+9,നമസ്കാരം ലൈറ്റ്,Malayalam,greeting,greeting,True,0.747682,1149,141,True,True,0,0,0.0
+10,ഹായ് ടിവി,Malayalam,greeting,greeting,True,0.960262,1147,141,True,True,0,0,0.0
+11,ഹലോ ടിവി,Malayalam,greeting,greeting,True,0.788066,1147,149,True,True,0,0,0.0
+12,നമസ്കാരം ടിവി,Malayalam,greeting,greeting,True,0.796745,1149,141,True,True,0,0,0.0
+13,ഹായ് 47,Malayalam,greeting,greeting,True,1.045239,1148,146,True,True,0,0,0.0
+14,ഹലോ 47,Malayalam,greeting,greeting,True,0.673413,1148,141,True,True,0,0,0.0
+15,നമസ്കാരം 47,Malayalam,greeting,greeting,True,0.683165,1150,141,True,True,0,0,0.0
+16,ഹായ് ഡിവൈസ് 47,Malayalam,greeting,greeting,True,0.715420,1152,146,True,True,0,0,0.0
+17,ഹലോ ഡിവൈസ് 47,Malayalam,greeting,greeting,True,0.710902,1152,146,True,True,0,0,0.0
+18,നമസ്കാരം ഡിവൈസ് 47,Malayalam,greeting,greeting,True,0.740631,1154,146,True,True,0,0,0.0
+19,ഹായ് രാജ് ഫാൻ,Malayalam,greeting,greeting,True,0.754862,1149,141,True,True,0,0,0.0
+20,ഹലോ രാജ് ഫാൻ,Malayalam,greeting,greeting,True,0.746004,1149,146,True,True,0,0,0.0
+21,നമസ്കാരം രാജ് ഫാൻ,Malayalam,greeting,greeting,True,1.033974,1151,146,True,True,0,0,0.0
+22,ഹായ് അനിൽ എസി,Malayalam,greeting,greeting,True,0.790262,1149,141,True,True,0,0,0.0
+23,ഹലോ അനിൽ എസി,Malayalam,greeting,greeting,True,0.679518,1149,141,True,True,0,0,0.0
+24,നമസ്കാരം അനിൽ എസി,Malayalam,greeting,greeting,True,0.705419,1151,146,True,True,0,0,0.0
+25,ഹായ് രാഹുൽ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.770040,1149,141,True,True,0,0,0.0
+26,ഹലോ രാഹുൽ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.685090,1149,141,True,True,0,0,0.0
+27,നമസ്കാരം രാഹുൽ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.687469,1151,141,True,True,0,0,0.0
+28,ഹായ് ബെഡ്റൂം എസി,Malayalam,greeting,greeting,True,0.715635,1152,148,True,True,0,0,0.0
+29,ഹലോ ബെഡ്റൂം എസി,Malayalam,greeting,greeting,True,0.721385,1152,143,True,True,0,0,0.0
+30,നമസ്കാരം ബെഡ്റൂം എസി,Malayalam,greeting,greeting,True,0.744709,1154,148,True,True,0,0,0.0
+31,ഹായ് ഹാൾ ഫാൻ,Malayalam,greeting,greeting,True,0.798431,1149,146,True,True,0,0,0.0
+32,ഹലോ ഹാൾ ഫാൻ,Malayalam,greeting,greeting,True,0.749197,1149,146,True,True,0,0,0.0
+33,നമസ്കാരം ഹാൾ ഫാൻ,Malayalam,greeting,greeting,True,0.838178,1151,148,True,True,0,0,0.0
+34,ഹായ് കിച്ചൻ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.693829,1150,141,True,True,0,0,0.0
+35,ഹലോ കിച്ചൻ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.777652,1150,146,True,True,0,0,0.0
+36,നമസ്കാരം കിച്ചൻ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.727868,1152,146,True,True,0,0,0.0
+37,ഹായ് സ്മാർട്ട് എസി,Malayalam,greeting,greeting,True,0.708422,1148,146,True,True,0,0,0.0
+38,ഹലോ സ്മാർട്ട് എസി,Malayalam,greeting,greeting,True,0.713787,1148,146,True,True,0,0,0.0
+39,നമസ്കാരം സ്മാർട്ട് എസി,Malayalam,greeting,greeting,True,0.865690,1150,146,True,True,0,0,0.0
+40,ഹായ് സ്മാർട്ട് ഫാൻ,Malayalam,greeting,greeting,True,0.695615,1148,146,True,True,0,0,0.0
+41,ഹലോ സ്മാർട്ട് ഫാൻ,Malayalam,greeting,greeting,True,1.153201,1148,146,True,True,0,0,0.0
+42,നമസ്കാരം സ്മാർട്ട് ഫാൻ,Malayalam,greeting,greeting,True,0.784432,1150,146,True,True,0,0,0.0
+43,ഹായ് എസി 1,Malayalam,greeting,greeting,True,0.733230,1149,141,True,True,0,0,0.0
+44,ഹലോ എസി 1,Malayalam,greeting,greeting,True,0.868696,1149,146,True,True,0,0,0.0
+45,നമസ്കാരം എസി 1,Malayalam,greeting,greeting,True,0.734622,1151,141,True,True,0,0,0.0
+46,ഹായ് ഫാൻ 2,Malayalam,greeting,greeting,True,0.722061,1149,141,True,True,0,0,0.0
+47,ഹലോ ഫാൻ 2,Malayalam,greeting,greeting,True,0.700925,1149,141,True,True,0,0,0.0
+48,നമസ്കാരം ഫാൻ 2,Malayalam,greeting,greeting,True,0.835986,1151,146,True,True,0,0,0.0
+49,ഹായ് ലൈറ്റ് 3,Malayalam,greeting,greeting,True,0.792518,1149,146,True,True,0,0,0.0
+50,ഹലോ ലൈറ്റ് 3,Malayalam,greeting,greeting,True,0.959684,1149,143,True,True,0,0,0.0
+51,നമസ്കാരം ലൈറ്റ് 3,Malayalam,greeting,greeting,True,0.724078,1151,141,True,True,0,0,0.0
+52,ഹായ് അരുണ്‍ എസി,Malayalam,greeting,greeting,True,0.826108,1150,141,True,True,0,0,0.0
+53,ഹലോ അരുണ്‍ എസി,Malayalam,greeting,greeting,True,0.690952,1150,146,True,True,0,0,0.0
+54,നമസ്കാരം അരുണ്‍ എസി,Malayalam,greeting,greeting,True,0.790609,1152,146,True,True,0,0,0.0
+55,ഹായ് വിജയ് ഫാൻ,Malayalam,greeting,greeting,True,0.761353,1149,141,True,True,0,0,0.0
+56,ഹലോ വിജയ് ഫാൻ,Malayalam,greeting,greeting,True,0.748516,1149,141,True,True,0,0,0.0
+57,നമസ്കാരം വിജയ് ഫാൻ,Malayalam,greeting,greeting,True,0.842504,1151,146,True,True,0,0,0.0
+58,ഹായ് സുനിൽ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.723624,1149,146,True,True,0,0,0.0
+59,ഹലോ സുനിൽ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.820932,1149,146,True,True,0,0,0.0
+60,നമസ്കാരം സുനിൽ ലൈറ്റ്,Malayalam,greeting,greeting,True,0.965093,1151,146,True,True,0,0,0.0
+61,ഹായ് മൈ എസി,Malayalam,greeting,greeting,True,0.764357,1148,146,True,True,0,0,0.0
+62,ഹലോ മൈ എസി,Malayalam,greeting,greeting,True,0.716953,1148,141,True,True,0,0,0.0
+63,നമസ്കാരം മൈ എസി,Malayalam,greeting,greeting,True,0.905770,1150,141,True,True,0,0,0.0
+64,ഹായ് മൈ ഫാൻ,Malayalam,greeting,greeting,True,0.872725,1148,141,True,True,0,0,0.0
+65,ഹലോ മൈ ഫാൻ,Malayalam,greeting,greeting,True,0.738937,1148,141,True,True,0,0,0.0
+66,നമസ്കാരം മൈ ഫാൻ,Malayalam,greeting,greeting,True,0.717260,1150,141,True,True,0,0,0.0
+67,ഹായ് ഓഫീസ് എസി,Malayalam,greeting,greeting,True,0.984424,1149,146,True,True,0,0,0.0
+68,ഹലോ ഓഫീസ് എസി,Malayalam,greeting,greeting,True,0.723490,1149,146,True,True,0,0,0.0
+69,നമസ്കാരം ഓഫീസ് എസി,Malayalam,greeting,greeting,True,0.931464,1151,146,True,True,0,0,0.0
+70,ഹായ് ഷോപ്പ് ഫാൻ,Malayalam,greeting,greeting,True,0.709740,1149,146,True,True,0,0,0.0
+71,ഹലോ ഷോപ്പ് ഫാൻ,Malayalam,greeting,greeting,True,0.756086,1149,146,True,True,0,0,0.0
+72,നമസ്കാരം ഷോപ്പ് ഫാൻ,Malayalam,greeting,greeting,True,0.704763,1151,146,True,True,0,0,0.0
+73,ഹായ് ഡിവൈസ് എസി,Malayalam,greeting,greeting,True,0.682598,1151,141,True,True,0,0,0.0
+74,ഹലോ ഡിവൈസ് എസി,Malayalam,greeting,greeting,True,0.735349,1151,146,True,True,0,0,0.0
+75,നമസ്കാരം ഡിവൈസ് എസി,Malayalam,greeting,greeting,True,0.767671,1153,146,True,True,0,0,0.0
+76,ഹായ് ഡിവൈസ് ഫാൻ,Malayalam,greeting,greeting,True,0.718854,1151,146,True,True,0,0,0.0
+77,ഹലോ ഡിവൈസ് ഫാൻ,Malayalam,greeting,greeting,True,0.696628,1151,141,True,True,0,0,0.0
+78,നമസ്കാരം ഡിവൈസ് ഫാൻ,Malayalam,greeting,greeting,True,0.663382,1153,141,True,True,0,0,0.0
+79,ഹായ് എസി സിസ്റ്റം,Malayalam,greeting,greeting,True,0.735630,1150,141,True,True,0,0,0.0
+80,ഹലോ എസി സിസ്റ്റം,Malayalam,greeting,greeting,True,0.722440,1150,141,True,True,0,0,0.0
+81,നമസ്കാരം എസി സിസ്റ്റം,Malayalam,greeting,greeting,True,0.679470,1152,141,True,True,0,0,0.0
+82,ഹായ് ഫാൻ സിസ്റ്റം,Malayalam,greeting,greeting,True,0.765054,1150,146,True,True,0,0,0.0
+83,ഹലോ ഫാൻ സിസ്റ്റം,Malayalam,greeting,greeting,True,0.819585,1150,146,True,True,0,0,0.0
+84,നമസ്കാരം ഫാൻ സിസ്റ്റം,Malayalam,greeting,greeting,True,0.665711,1152,141,True,True,0,0,0.0
+85,ഹായ് കൂൾ എസി,Malayalam,greeting,greeting,True,0.771593,1149,141,True,True,0,0,0.0
+86,ഹലോ കൂൾ എസി,Malayalam,greeting,greeting,True,0.699629,1149,141,True,True,0,0,0.0
+87,നമസ്കാരം കൂൾ എസി,Malayalam,greeting,greeting,True,0.836613,1151,146,True,True,0,0,0.0
+88,ഹായ് സ്പീഡ് ഫാൻ,Malayalam,greeting,greeting,True,0.741249,1150,141,True,True,0,0,0.0
+89,ഹലോ സ്പീഡ് ഫാൻ,Malayalam,greeting,greeting,True,0.728365,1150,146,True,True,0,0,0.0
+90,നമസ്കാരം സ്പീഡ് ഫാൻ,Malayalam,greeting,greeting,True,0.728320,1152,149,True,True,0,0,0.0
+91,ഹായ് ഹോം എസി,Malayalam,greeting,greeting,True,1.255060,1149,146,True,True,0,0,0.0
+92,ഹലോ ഹോം എസി,Malayalam,greeting,greeting,True,0.777886,1149,141,True,True,0,0,0.0
+93,നമസ്കാരം ഹോം എസി,Malayalam,greeting,greeting,True,0.726057,1151,146,True,True,0,0,0.0
+94,ഹായ് ഹോം ഫാൻ,Malayalam,greeting,greeting,True,0.692863,1149,146,True,True,0,0,0.0
+95,ഹലോ ഹോം ഫാൻ,Malayalam,greeting,greeting,True,0.930851,1149,146,True,True,0,0,0.0
+96,നമസ്കാരം ഹോം ഫാൻ,Malayalam,greeting,greeting,True,0.712676,1151,146,True,True,0,0,0.0
+97,ഫാൻ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.760468,1148,154,True,True,0,0,0.0
+98,ഫാൻ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.745230,1148,154,True,True,0,0,0.0
+99,ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.712466,1148,154,True,True,0,0,0.0
+100,ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.961181,1148,154,True,True,0,0,0.0
+101,എസി ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,2.998911,4,77,True,True,2,1,0.0
+102,എസി ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.727346,1148,136,True,True,0,0,0.0
+103,ടിവി ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.956035,1148,154,True,True,0,0,0.0
+104,ടിവി ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.703966,1148,149,True,True,0,0,0.0
+105,ഫാനിന്റെ സ്പീഡ് കൂട്ടൂ,Malayalam,device_control,device_control,True,3.789515,6,77,True,True,2,1,0.0
+106,ഫാനിന്റെ സ്പീഡ് കുറയ്ക്കൂ,Malayalam,device_control,device_control,True,3.078827,7,77,True,True,2,1,0.0
+107,ഫാൻ സ്പീഡ് 3 ആക്കൂ,Malayalam,device_control,device_control,True,0.945002,1152,149,True,True,0,0,0.0
+108,എസി 20 ഡിഗ്രിയിലേക്ക് സെറ്റ് ചെയ്യൂ,Malayalam,device_control,device_control,True,3.122677,9,77,True,True,2,1,0.0
+109,എസി 24 ഡിഗ്രിയിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,0.924149,1155,154,True,True,0,0,0.0
+110,എസി കൂൾ മോഡിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,2.567756,1151,142,True,True,1,1,0.0
+111,എസി ഹീറ്റ് മോഡിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,0.756609,1152,144,True,True,0,0,0.0
+112,റൂം ലൈറ്റ് ഡിം ചെയ്യൂ,Malayalam,device_control,device_control,True,0.791292,1152,134,True,True,0,0,0.0
+113,ലൈറ്റ് ബ്രൈറ്റ്‌നസ് കൂട്ടൂ,Malayalam,device_control,device_control,True,1.023551,1152,136,True,True,0,0,0.0
+114,ലൈറ്റ് ബ്രൈറ്റ്‌നസ് കുറയ്ക്കൂ,Malayalam,device_control,device_control,True,3.194744,8,77,True,True,2,1,0.0
+115,കിച്ചൻ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.729866,1151,144,True,True,0,0,0.0
+116,കിച്ചൻ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.729761,1151,144,True,True,0,0,0.0
+117,ബെഡ്റൂം ഫാൻ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,1.018172,1153,144,True,True,0,0,0.0
+118,ബെഡ്റൂം ഫാൻ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.702842,1153,144,True,True,0,0,0.0
+119,ഹാൾ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.831868,1150,144,True,True,0,0,0.0
+120,ഹാൾ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.728770,1150,147,True,True,0,0,0.0
+121,എസി ടെംപറേച്ചർ കൂട്ടൂ,Malayalam,device_control,device_control,True,0.998841,1153,154,True,True,0,0,0.0
+122,എസി ടെംപറേച്ചർ കുറയ്ക്കൂ,Malayalam,device_control,device_control,True,0.654961,1154,136,True,True,0,0,0.0
+123,ഫാൻ ഓട്ടോ മോഡിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,2.980356,7,77,True,True,2,1,0.0
+124,എസി ഓട്ടോ മോഡിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,4.048002,7,77,True,True,2,1,0.0
+125,കൂളർ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,3.021146,4,77,True,True,2,1,0.0
+126,കൂളർ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,2.051056,1149,154,True,True,0,0,0.0
+127,ഹീറ്റർ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.718966,1149,154,True,True,0,0,0.0
+128,ഹീറ്റർ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.797756,1149,154,True,True,0,0,0.0
+129,ടിവി വോള്യം കൂട്ടൂ,Malayalam,device_control,device_control,True,2.523300,1151,150,True,True,1,1,0.0
+130,ടിവി വോള്യം കുറയ്ക്കൂ,Malayalam,device_control,device_control,True,0.757159,1152,154,True,True,0,0,0.0
+131,ടിവി മ്യൂട്ട് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.792595,1151,152,True,True,0,0,0.0
+132,ടിവി അൺമ്യൂട്ട് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.724662,1153,153,True,True,0,0,0.0
+133,ഫാൻ റിവേഴ്‌സ് മോഡിൽ ഇടൂ,Malayalam,device_control,device_control,True,2.970523,6,77,True,True,2,1,0.0
+134,ലൈറ്റ് കളർ മാറ്റൂ,Malayalam,device_control,device_control,True,0.787715,1149,136,True,True,0,0,0.0
+135,സ്മാർട്ട് പ്ലഗ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.734614,1150,150,True,True,0,0,0.0
+136,സ്മാർട്ട് പ്ലഗ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,2.668225,1150,155,True,True,1,1,0.0
+137,എസി ഫാൻ മോഡിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,0.854693,1151,156,True,True,0,0,0.0
+138,എസി ഡ്രൈ മോഡിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,0.702233,1150,147,True,True,0,0,0.0
+139,ഫാൻ മിഡിയം സ്പീഡിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,4.655064,8,77,True,True,2,1,0.0
+140,ഫാൻ ഹൈ സ്പീഡിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,4.378542,7,77,True,True,2,1,0.0
+141,ഫാൻ ലോ സ്പീഡിലേക്ക് മാറ്റൂ,Malayalam,device_control,device_control,True,20.451395,7,77,True,True,2,1,0.0
+142,ലൈറ്റ് ഓട്ടോ ഓഫ് ആക്കൂ,Malayalam,device_control,device_control,True,4.640684,6,77,True,True,2,1,0.0
+143,ലൈറ്റ് ഓട്ടോ ഓൺ ആക്കൂ,Malayalam,device_control,device_control,True,13.471158,1150,134,True,True,1,1,0.0
+144,എസി സ്വിംഗ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.760049,1151,154,True,True,0,0,0.0
+145,എസി സ്വിംഗ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.804805,1151,131,True,True,0,0,0.0
+146,ടിവി ചാനൽ മാറ്റൂ,Malayalam,device_control,device_control,True,2.344960,1149,131,True,True,1,1,0.0
+147,ടിവി ചാനൽ അടുത്തത് ഇടൂ,Malayalam,device_control,device_control,True,0.810952,1151,152,True,True,0,0,0.0
+148,ടിവി ചാനൽ പിന്നോട്ട് മാറ്റൂ,Malayalam,device_control,device_control,True,0.813324,1151,154,True,True,0,0,0.0
+149,ഫാൻ ടൈമർ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.828696,1150,144,True,True,0,0,0.0
+150,ഫാൻ ടൈമർ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.819214,1150,149,True,True,0,0,0.0
+151,എസി ടൈമർ സെറ്റ് ചെയ്യൂ,Malayalam,device_control,device_control,True,1.142400,1151,142,True,True,0,0,0.0
+152,എസി ടൈമർ റദ്ദാക്കൂ,Malayalam,device_control,device_control,True,0.849935,1150,136,True,True,0,0,0.0
+153,ലൈറ്റ് ടൈമർ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,1.890005,1150,131,True,True,0,0,0.0
+154,ലൈറ്റ് ടൈമർ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.909040,1150,136,True,True,0,0,0.0
+155,എല്ലാ ലൈറ്റുകളും ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.990229,1150,154,True,True,0,0,0.0
+156,എല്ലാ ലൈറ്റുകളും ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.747476,1150,154,True,True,0,0,0.0
+157,എല്ലാ ഉപകരണങ്ങളും ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.832404,1149,152,True,True,0,0,0.0
+158,എല്ലാ ഉപകരണങ്ങളും ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,1.808750,1149,152,True,True,0,0,0.0
+159,റൂം ലൈറ്റുകൾ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.933563,1151,149,True,True,0,0,0.0
+160,റൂം ലൈറ്റുകൾ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.977300,1151,149,True,True,0,0,0.0
+161,ബാത്ത്റൂം ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.789372,1153,144,True,True,0,0,0.0
+162,ബാത്ത്റൂം ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.760311,1153,144,True,True,0,0,0.0
+163,ഗാർഡൻ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.985404,1152,149,True,True,0,0,0.0
+164,ഗാർഡൻ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.919315,1152,154,True,True,0,0,0.0
+165,എസി പവർ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,1.482238,1150,154,True,True,0,0,0.0
+166,എസി പവർ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.989012,1150,154,True,True,0,0,0.0
+167,ഫാൻ പവർ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.977222,1150,154,True,True,0,0,0.0
+168,ഫാൻ പവർ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.811639,1150,154,True,True,0,0,0.0
+169,ടിവി റീസ്റ്റാർട്ട് ചെയ്യൂ,Malayalam,device_control,device_control,True,2.421789,1151,152,True,True,1,1,0.0
+170,എസി റീസ്റ്റാർട്ട് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.805558,1151,152,True,True,0,0,0.0
+171,സെറ്റ് ടോപ്പ് ബോക്സ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.928449,1152,152,True,True,0,0,0.0
+172,സെറ്റ് ടോപ്പ് ബോക്സ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.966961,1152,159,True,True,0,0,0.0
+173,സൗണ്ട് സിസ്റ്റം ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.802973,1152,155,True,True,0,0,0.0
+174,സൗണ്ട് സിസ്റ്റം ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.792176,1152,155,True,True,0,0,0.0
+175,ഡോർ ലോക്ക് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.832710,1149,153,True,True,0,0,0.0
+176,ഡോർ അൺലോക്ക് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.765597,1151,152,True,True,0,0,0.0
+177,ക്യാമറ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,1.080718,1148,154,True,True,0,0,0.0
+178,ക്യാമറ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.890243,1148,154,True,True,0,0,0.0
+179,വൈഫൈ റൗട്ടർ റീസ്റ്റാർട്ട് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.956350,1154,153,True,True,0,0,0.0
+180,വൈഫൈ റൗട്ടർ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,1.385628,1151,155,True,True,0,0,0.0
+181,വൈഫൈ റൗട്ടർ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.885817,1151,155,True,True,0,0,0.0
+182,ഇൻഡക്ഷൻ സ്റ്റൗവ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.897113,1152,155,True,True,0,0,0.0
+183,ഇൻഡക്ഷൻ സ്റ്റൗവ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,3.968265,1152,150,True,True,1,1,0.0
+184,മൈക്രോവേവ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.918954,1151,154,True,True,0,0,0.0
+185,മൈക്രോവേവ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.896163,1151,157,True,True,0,0,0.0
+186,ഡിഷ്‌വാഷർ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.835427,1151,149,True,True,0,0,0.0
+187,ഡിഷ്‌വാഷർ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.768475,1151,149,True,True,0,0,0.0
+188,വാഷിംഗ് മെഷീൻ ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.876724,1152,155,True,True,0,0,0.0
+189,വാഷിംഗ് മെഷീൻ ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,3.053532,6,77,True,True,2,1,0.0
+190,ഫ്രിഡ്ജ് ടെംപറേച്ചർ കൂട്ടൂ,Malayalam,device_control,device_control,True,0.741432,1155,150,True,True,0,0,0.0
+191,ഫ്രിഡ്ജ് ടെംപറേച്ചർ കുറയ്ക്കൂ,Malayalam,device_control,device_control,True,0.772778,1156,150,True,True,0,0,0.0
+192,എസി സ്ലീപ്പ് മോഡ് ഓൺ ചെയ്യൂ,Malayalam,device_control,device_control,True,0.780758,1153,149,True,True,0,0,0.0
+193,എസി സ്ലീപ്പ് മോഡ് ഓഫ് ചെയ്യൂ,Malayalam,device_control,device_control,True,0.724510,1153,154,True,True,0,0,0.0
+194,ഫ്രാൻസിന്റെ തലസ്ഥാനം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.854896,1149,154,True,True,0,0,0.0
+195,ഒരു തമാശ പറയൂ,Malayalam,out_of_scope,greeting,False,0.785470,1149,146,True,True,0,0,0.0
+196,ഇന്ത്യയുടെ ചരിത്രം പറഞ്ഞുതരൂ,Malayalam,out_of_scope,service,False,3.964720,7,81,True,True,2,1,0.0
+197,മെഷീൻ ലേണിംഗ് എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.702906,1150,145,True,True,0,0,0.0
+198,ആകാശം നീലയാകുന്നത് എന്തുകൊണ്ട്,Malayalam,out_of_scope,out_of_scope,True,0.731920,1153,145,True,True,0,0,0.0
+199,ഗ്രാവിറ്റി എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.795178,1147,154,True,True,0,0,0.0
+200,ഇന്റർനെറ്റ് എങ്ങനെ പ്രവർത്തിക്കുന്നു,Malayalam,out_of_scope,out_of_scope,True,0.939544,1148,150,True,True,0,0,0.0
+201,ഫോട്ടോസിന്തസിസ് വിശദീകരിക്കൂ,Malayalam,out_of_scope,service,False,2.317407,1154,144,True,True,1,1,0.0
+202,ബ്ലാക്ക് ഹോൾ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.001465,1149,151,True,True,0,0,0.0
+203,2011 ലോകകപ്പ് ആരാണ് ജയിച്ചത്,Malayalam,out_of_scope,out_of_scope,True,0.686995,1154,145,True,True,0,0,0.0
+204,പൈത്തൺ പ്രോഗ്രാമിംഗ് എന്താണ്,Malayalam,out_of_scope,service,False,0.831610,1152,151,True,True,0,0,0.0
+205,സൂര്യൻ എത്ര ദൂരത്തിലാണ്,Malayalam,out_of_scope,out_of_scope,True,0.791074,1150,150,True,True,0,0,0.0
+206,ചന്ദ്രൻ എങ്ങനെ ഉണ്ടായി,Malayalam,out_of_scope,out_of_scope,True,0.842034,1148,150,True,True,0,0,0.0
+207,ഭൂമി എന്തുകൊണ്ട് ചുറ്റുന്നു,Malayalam,out_of_scope,out_of_scope,True,1.559237,1150,147,True,True,0,0,0.0
+208,ഇന്ത്യയുടെ പ്രധാനമന്ത്രി ആര് ആണ്,Malayalam,out_of_scope,out_of_scope,True,1.116201,1149,145,True,True,0,0,0.0
+209,ഒരു കഥ പറയൂ,Malayalam,out_of_scope,greeting,False,0.745857,1147,146,True,True,0,0,0.0
+210,ഗണിതം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.929019,1147,145,True,True,0,0,0.0
+211,കൃത്രിമ ബുദ്ധി എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.942423,1149,145,True,True,0,0,0.0
+212,കമ്പ്യൂട്ടർ എങ്ങനെ പ്രവർത്തിക്കുന്നു,Malayalam,out_of_scope,out_of_scope,True,0.735067,1149,145,True,True,0,0,0.0
+213,സമയം എന്താണ്,Malayalam,out_of_scope,greeting,False,0.757656,1145,146,True,True,0,0,0.0
+214,ജീവൻ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.788662,1146,150,True,True,0,0,0.0
+215,സ്നേഹം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.804132,1147,150,True,True,0,0,0.0
+216,മനുഷ്യൻ എങ്ങനെ വികസിച്ചു,Malayalam,out_of_scope,out_of_scope,True,0.782601,1149,145,True,True,0,0,0.0
+217,ഡൈനോസറുകൾ എങ്ങനെ ഇല്ലാതായി,Malayalam,out_of_scope,service,False,0.804671,1151,147,True,True,0,0,0.0
+218,സമുദ്രം എത്ര ആഴമാണ്,Malayalam,out_of_scope,out_of_scope,True,1.000809,1150,150,True,True,0,0,0.0
+219,ഹിമാലയം എവിടെയാണ്,Malayalam,out_of_scope,out_of_scope,True,0.842183,1149,150,True,True,0,0,0.0
+220,ചൈനയുടെ തലസ്ഥാനം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.751197,1148,149,True,True,0,0,0.0
+221,അമേരിക്കയുടെ പ്രസിഡന്റ് ആര് ആണ്,Malayalam,out_of_scope,out_of_scope,True,0.744911,1149,153,True,True,0,0,0.0
+222,സൂര്യഗ്രഹണം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.851384,1148,145,True,True,0,0,0.0
+223,ചന്ദ്രഗ്രഹണം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.900297,1148,145,True,True,0,0,0.0
+224,ബ്ലഡ് ഗ്രൂപ്പ് എന്താണ്,Malayalam,out_of_scope,service,False,0.664383,1148,127,True,True,0,0,0.0
+225,ഡി.എൻ.എ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.859141,1149,154,True,True,0,0,0.0
+226,അണു എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.395393,1146,150,True,True,0,0,0.0
+227,ആറ്റം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.962679,1146,150,True,True,0,0,0.0
+228,വിശ്വം എത്ര വലുതാണ്,Malayalam,out_of_scope,out_of_scope,True,0.765298,1148,151,True,True,0,0,0.0
+229,ഭൂകമ്പം എന്തുകൊണ്ട് സംഭവിക്കുന്നു,Malayalam,out_of_scope,out_of_scope,True,0.856672,1151,150,True,True,0,0,0.0
+230,വെള്ളം എന്തുകൊണ്ട് അത്യാവശ്യമാണ്,Malayalam,out_of_scope,out_of_scope,True,1.103880,1152,150,True,True,0,0,0.0
+231,മഴ എങ്ങനെ ഉണ്ടാകുന്നു,Malayalam,out_of_scope,out_of_scope,True,0.791358,1149,150,True,True,0,0,0.0
+232,വായു മലിനീകരണം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.913425,1150,155,True,True,0,0,0.0
+233,ഗ്ലോബൽ വാർമിംഗ് എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.906167,1152,150,True,True,0,0,0.0
+234,ക്ലൈമറ്റ് ചേഞ്ച് എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.840612,1149,150,True,True,0,0,0.0
+235,ഇലക്ട്രിസിറ്റി എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.803937,1149,154,True,True,0,0,0.0
+236,ചുംബകശക്തി എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.757113,1150,158,True,True,0,0,0.0
+237,വൈറസ് എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.792538,1147,150,True,True,0,0,0.0
+238,ബാക്ടീരിയ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.905845,1147,150,True,True,0,0,0.0
+239,മനുഷ്യ ശരീരം എങ്ങനെ പ്രവർത്തിക്കുന്നു,Malayalam,out_of_scope,out_of_scope,True,1.251855,1148,145,True,True,0,0,0.0
+240,ഹൃദയം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.715936,1147,150,True,True,0,0,0.0
+241,മസ്തിഷ്കം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.785188,1149,151,True,True,0,0,0.0
+242,നാഡീവ്യവസ്ഥ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.904957,1149,156,True,True,0,0,0.0
+243,കണ്ണ് എങ്ങനെ കാണുന്നു,Malayalam,out_of_scope,out_of_scope,True,1.915100,1149,145,True,True,0,0,0.0
+244,ചെവി എങ്ങനെ കേൾക്കുന്നു,Malayalam,out_of_scope,out_of_scope,True,1.664202,1148,145,True,True,0,0,0.0
+245,ഭാഷ എന്താണ്,Malayalam,out_of_scope,greeting,False,2.341772,1146,141,True,True,1,1,0.0
+246,ഇംഗ്ലീഷ് എങ്ങനെ പഠിക്കാം,Malayalam,out_of_scope,service,False,1.470464,1150,146,True,True,0,0,0.0
+247,ഗണിതം എങ്ങനെ പഠിക്കാം,Malayalam,out_of_scope,service,False,0.992565,1149,146,True,True,0,0,0.0
+248,പഠനത്തിൽ ശ്രദ്ധ എങ്ങനെ വർധിപ്പിക്കാം,Malayalam,out_of_scope,service,False,0.767330,1152,124,True,True,0,0,0.0
+249,വിജയം നേടാൻ എന്ത് ചെയ്യണം,Malayalam,out_of_scope,greeting,False,0.850029,1150,146,True,True,0,0,0.0
+250,സന്തോഷം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.864294,1148,154,True,True,0,0,0.0
+251,സമ്മർദ്ദം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.773924,1148,150,True,True,0,0,0.0
+252,ആരോഗ്യം എങ്ങനെ պահպանിക്കാം,Malayalam,out_of_scope,out_of_scope,True,0.789175,1162,150,True,True,0,0,0.0
+253,യോഗ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.869670,1145,150,True,True,0,0,0.0
+254,ധ്യാനം എന്താണ്,Malayalam,out_of_scope,service,False,1.941638,1147,145,True,True,0,0,0.0
+255,പുസ്തകങ്ങൾ വായിക്കുന്നതിന്റെ ഗുണങ്ങൾ എന്താണ്,Malayalam,out_of_scope,service,False,0.782169,1153,151,True,True,0,0,0.0
+256,സംഗീതം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.836585,1148,145,True,True,0,0,0.0
+257,സിനിമ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.846324,1146,154,True,True,0,0,0.0
+258,നാടകം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.854623,1147,146,True,True,0,0,0.0
+259,കലയെന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.753601,1147,150,True,True,0,0,0.0
+260,സംസ്കാരം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.889871,1147,145,True,True,0,0,0.0
+261,മതം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.258604,1146,146,True,True,0,0,0.0
+262,ദൈവം ഉണ്ടോ,Malayalam,out_of_scope,out_of_scope,True,0.906087,1147,145,True,True,0,0,0.0
+263,ശാസ്ത്രം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.774489,1147,147,True,True,0,0,0.0
+264,സാങ്കേതികവിദ്യ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.764776,1147,151,True,True,0,0,0.0
+265,റോബോട്ടുകൾ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.851413,1148,150,True,True,0,0,0.0
+266,സ്പേസ് എക്സ്പ്ലോറേഷൻ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.662311,1152,155,True,True,0,0,0.0
+267,മാർസ് ഗ്രഹം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,2.372192,1148,156,True,True,0,0,0.0
+268,ജ്യുപിറ്റർ എത്ര വലുതാണ്,Malayalam,out_of_scope,out_of_scope,True,0.830728,1150,157,True,True,0,0,0.0
+269,സാറ്റലൈറ്റ് എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,3.900261,1148,155,True,True,0,0,0.0
+270,റോക്കറ്റ് എങ്ങനെ പ്രവർത്തിക്കുന്നു,Malayalam,out_of_scope,out_of_scope,True,0.777759,1148,145,True,True,0,0,0.0
+271,സോഫ്റ്റ്വെയർ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.923983,1147,151,True,True,0,0,0.0
+272,ഹാർഡ്‌വെയർ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.872416,1148,154,True,True,0,0,0.0
+273,ഡാറ്റ എന്താണ്,Malayalam,out_of_scope,service,False,0.896723,1146,151,True,True,0,0,0.0
+274,ആൽഗോറിതം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.757001,1149,150,True,True,0,0,0.0
+275,കമ്പ്യൂട്ടർ നെറ്റ്വർക്ക് എന്താണ്,Malayalam,out_of_scope,service,False,0.753202,1150,152,True,True,0,0,0.0
+276,സൈബർ സുരക്ഷ എന്താണ്,Malayalam,out_of_scope,service,False,0.733223,1147,144,True,True,0,0,0.0
+277,ബ്ലോക്ക്ചെയിൻ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.814489,1150,150,True,True,0,0,0.0
+278,ക്രിപ്റ്റോകറൻസി എന്താണ്,Malayalam,out_of_scope,service,False,0.803861,1149,145,True,True,0,0,0.0
+279,സ്റ്റോക്ക് മാർക്കറ്റ് എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.860589,1149,150,True,True,0,0,0.0
+280,ബാങ്കിംഗ് എങ്ങനെ പ്രവർത്തിക്കുന്നു,Malayalam,out_of_scope,service,False,1.089777,1148,150,True,True,0,0,0.0
+281,ഇൻഷുറൻസ് എന്താണ്,Malayalam,out_of_scope,service,False,1.223896,1149,150,True,True,0,0,0.0
+282,ടാക്സ് എന്താണ്,Malayalam,out_of_scope,service,False,0.887839,1146,150,True,True,0,0,0.0
+283,സർക്കാർ എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.761934,1146,150,True,True,0,0,0.0
+284,ഡെമോക്രസി എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.791744,1148,154,True,True,0,0,0.0
+285,നിയമം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.155710,1146,150,True,True,0,0,0.0
+286,വോട്ടിംഗ് എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.074341,1147,146,True,True,0,0,0.0
+287,വിദ്യാഭ്യാസം എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,1.090067,1149,146,True,True,0,0,0.0
+288,വിദ്യാർത്ഥി ജീവിതം എന്താണ്,Malayalam,out_of_scope,service,False,0.976930,1151,149,True,True,0,0,0.0
+289,അധ്യാപകൻ എന്താണ്,Malayalam,out_of_scope,service,False,0.812615,1148,143,True,True,0,0,0.0
+290,സ്കൂൾ എന്താണ്,Malayalam,out_of_scope,service,False,0.870460,1147,150,True,True,0,0,0.0
+291,കോളേജ് എന്താണ്,Malayalam,out_of_scope,out_of_scope,True,0.868003,1147,127,True,True,0,0,0.0
+292,എന്റെ ഫാൻ പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,0.823513,1148,146,True,True,0,0,0.0
+293,എസി സർവീസ് വേണം,Malayalam,service,device_control,False,3.044308,4,77,True,True,2,1,0.0
+294,എന്റെ ടിവി സ്ക്രീൻ തിളങ്ങുന്നു,Malayalam,service,device_control,False,0.753964,1152,136,True,True,0,0,0.0
+295,വാഷിംഗ് മെഷീൻ വെള്ളം ചോർന്നുകൊണ്ടിരിക്കുന്നു,Malayalam,service,service,True,3.301872,11,85,True,True,2,1,0.0
+296,ഫ്രിഡ്ജ് തണുപ്പിക്കുന്നില്ല,Malayalam,service,service,True,4.466388,7,80,True,True,2,1,0.0
+297,എസി ഇൻസ്റ്റലേഷൻ വേണം,Malayalam,service,device_control,False,4.040903,5,77,True,True,2,1,0.0
+298,ടെക്നീഷ്യൻ അയക്കൂ,Malayalam,service,service,True,0.896774,1149,149,True,True,0,0,0.0
+299,വാറന്റി പരിശോധിക്കൂ,Malayalam,service,service,True,0.811915,1149,143,True,True,0,0,0.0
+300,റിപ്പയർ സ്റ്റാറ്റസ് അറിയണം,Malayalam,service,service,True,0.812530,1151,149,True,True,0,0,0.0
+301,എയർ പ്യൂരിഫയർ റിട്ടേൺ ചെയ്യണം,Malayalam,service,service,True,0.781019,1155,151,True,True,0,0,0.0
+302,കൂളർ ശബ്ദം ഉണ്ടാക്കുന്നു,Malayalam,service,device_control,False,0.776545,1150,136,True,True,0,0,0.0
+303,മൈക്രോവേവ് ചൂടാക്കുന്നില്ല,Malayalam,service,service,True,0.908435,1152,151,True,True,0,0,0.0
+304,ഡിഷ്‌വാഷർ പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,3.607890,8,81,True,True,2,1,0.0
+305,സർവീസ് ബുക്ക് ചെയ്യൂ,Malayalam,service,service,True,1.223190,1150,150,True,True,0,0,0.0
+306,എസി ഗ്യാസ് നിറയ്ക്കണം,Malayalam,service,device_control,False,4.290704,6,77,True,True,2,1,0.0
+307,ഫാൻ ശബ്ദം ഉണ്ടാക്കുന്നു,Malayalam,service,device_control,False,0.951910,1149,149,True,True,0,0,0.0
+308,ലൈറ്റ് പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,3.247922,1147,146,True,True,0,0,0.0
+309,വാഷിംഗ് മെഷീൻ സർവീസ് വേണം,Malayalam,service,service,True,0.795822,1152,151,True,True,0,0,0.0
+310,ടിവി റിപ്പയർ ചെയ്യണം,Malayalam,service,service,True,1.017771,1149,145,True,True,0,0,0.0
+311,എസി തണുപ്പിക്കുന്നില്ല,Malayalam,service,device_control,False,3.223488,6,76,True,True,2,1,0.0
+312,ഫ്രിഡ്ജ് സർവീസ് ചെയ്യണം,Malayalam,service,service,True,3.277097,6,80,True,True,2,1,0.0
+313,കൂളർ പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,0.978607,1148,146,True,True,0,0,0.0
+314,മൈക്രോവേവ് റിപ്പയർ വേണം,Malayalam,service,service,True,0.737355,1152,145,True,True,0,0,0.0
+315,ഡിഷ്‌വാഷർ സർവീസ് വേണം,Malayalam,service,service,True,1.212520,1151,149,True,True,0,0,0.0
+316,എസി ഫിൽറ്റർ ക്ലീൻ ചെയ്യണം,Malayalam,service,service,True,0.885239,1152,143,True,True,0,0,0.0
+317,ഫാൻ ശരിയായി തിരിയുന്നില്ല,Malayalam,service,service,True,0.782867,1150,157,True,True,0,0,0.0
+318,ടിവി ഓൺ ആവുന്നില്ല,Malayalam,service,service,True,0.879325,1148,152,True,True,0,0,0.0
+319,ലൈറ്റ് ബ്ലിങ്ക് ചെയ്യുന്നു,Malayalam,service,device_control,False,0.783001,1150,152,True,True,0,0,0.0
+320,വാഷിംഗ് മെഷീൻ നിർത്തി,Malayalam,service,service,True,3.329170,6,79,True,True,2,1,0.0
+321,എസി വെള്ളം ചോർന്നു,Malayalam,service,service,True,2.846681,1148,148,True,True,1,1,0.0
+322,ഫ്രിഡ്ജ് ശബ്ദം കൂടുതലാണ്,Malayalam,service,service,True,3.679210,1151,133,True,True,1,1,0.0
+323,കൂളർ കാറ്റ് കൊടുക്കുന്നില്ല,Malayalam,service,device_control,False,5.175151,7,77,True,True,2,1,0.0
+324,മൈക്രോവേവ് പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,2.491995,1150,151,True,True,0,0,0.0
+325,ഡിഷ്‌വാഷർ വെള്ളം എടുക്കുന്നില്ല,Malayalam,service,service,True,5.673093,8,82,True,True,2,1,0.0
+326,ടെക്നീഷ്യൻ ബുക്ക് ചെയ്യണം,Malayalam,service,service,True,0.007760,7,80,True,True,2,1,0.0
+327,സർവീസ് അപോയിന്റ്മെന്റ് വേണം,Malayalam,service,service,True,0.076892,7,81,True,True,2,1,0.0
+328,എസി ഇൻസ്റ്റാൾ ചെയ്യാൻ ആളെ അയക്കൂ,Malayalam,service,device_control,False,0.038454,8,77,True,True,2,1,0.0
+329,ഫ്രിഡ്ജ് വാറന്റി സ്റ്റാറ്റസ് അറിയണം,Malayalam,service,service,True,0.006846,9,83,True,True,2,1,0.0
+330,റിപ്പയർ സ്റ്റാറ്റസ് ട്രാക്ക് ചെയ്യണം,Malayalam,service,service,True,0.006265,9,83,True,True,2,1,0.0
+331,സർവീസ് ക്യാൻസൽ ചെയ്യണം,Malayalam,service,service,True,0.005963,6,79,True,True,2,1,0.0
+332,അപ്പോയിന്റ്മെന്റ് റീഷെഡ്യൂൾ ചെയ്യണം,Malayalam,service,service,True,0.007324,9,83,True,True,2,1,0.0
+333,എസി കൂളിംഗ് പ്രശ്നം ഉണ്ട്,Malayalam,service,device_control,False,0.006221,7,77,True,True,2,1,0.0
+334,ഫാൻ സ്പീഡ് കുറവാണ്,Malayalam,service,device_control,False,0.005686,5,77,True,True,2,1,0.0
+335,ടിവി പിക്ചർ ക്ലിയർ അല്ല,Malayalam,service,device_control,False,0.004452,6,77,True,True,2,1,0.0
+336,ലൈറ്റ് പ്രവർത്തനം നിർത്തി,Malayalam,service,device_control,False,0.012484,7,77,True,True,2,1,0.0
+337,വാഷിംഗ് മെഷീൻ സ്പിൻ ചെയ്യുന്നില്ല,Malayalam,service,service,True,1.696836,9,82,True,True,2,1,0.0
+338,എസി റിമോട്ട് പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,2.512729,1150,150,True,True,1,1,0.0
+339,ഫ്രിഡ്ജ് ഡോർ ശരിയായി അടയുന്നില്ല,Malayalam,service,service,True,3.288224,8,82,True,True,2,1,0.0
+340,കൂളർ വെള്ളം ചോരുന്നു,Malayalam,service,service,True,0.872831,1149,152,True,True,0,0,0.0
+341,മൈക്രോവേവ് ടൈമർ പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,2.445517,1152,141,True,True,1,1,0.0
+342,ഡിഷ്‌വാഷർ ഡ്രൈ ചെയ്യുന്നില്ല,Malayalam,service,service,True,0.844166,1151,143,True,True,0,0,0.0
+343,ടെക്നീഷ്യൻ എപ്പോൾ വരും,Malayalam,service,service,True,0.915670,1150,147,True,True,0,0,0.0
+344,സർവീസ് സ്റ്റാറ്റസ് എന്താണ്,Malayalam,service,service,True,0.953956,1150,152,True,True,0,0,0.0
+345,എസി ഇൻസ്റ്റലേഷൻ തീയതി മാറ്റൂ,Malayalam,service,service,True,0.934783,1151,154,True,True,0,0,0.0
+346,ഫ്രിഡ്ജ് റിപ്പയർ വേണം,Malayalam,service,service,True,0.872623,1151,151,True,True,0,0,0.0
+347,ഫാൻ ബ്ലേഡ് തകരാറായി,Malayalam,service,service,True,2.471130,1152,152,True,True,1,1,0.0
+348,ടിവി ശബ്ദം ഇല്ല,Malayalam,service,device_control,False,2.824848,1148,149,True,True,0,0,0.0
+349,ലൈറ്റ് ഫ്യൂസ് ആയി,Malayalam,service,service,True,2.278054,1149,134,True,True,0,0,0.0
+350,വാഷിംഗ് മെഷീൻ ഡ്രം ശബ്ദം ഉണ്ടാക്കുന്നു,Malayalam,service,service,True,9.407339,1155,142,True,True,1,1,0.0
+351,എസി ഓൺ ആകുന്നില്ല,Malayalam,service,service,True,4.840895,1149,146,True,True,0,0,0.0
+352,ഫ്രിഡ്ജ് ഐസ് ഉണ്ടാക്കുന്നില്ല,Malayalam,service,service,True,11.036114,8,81,True,True,2,1,0.0
+353,കൂളർ ഫാൻ പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,1.542807,1150,149,True,True,0,0,0.0
+354,മൈക്രോവേവ് പ്ലേറ്റ് തിരിയുന്നില്ല,Malayalam,service,service,True,4.340060,1153,154,True,True,1,1,0.0
+355,ഡിഷ്‌വാഷർ സ്റ്റാർട്ട് ആകുന്നില്ല,Malayalam,service,service,True,2.667931,1154,146,True,True,1,1,0.0
+356,സർവീസ് റിക്വസ്റ്റ് രജിസ്റ്റർ ചെയ്യൂ,Malayalam,service,service,True,0.849492,1154,145,True,True,0,0,0.0
+357,റിപ്പയർ റിക്വസ്റ്റ് സബ്മിറ്റ് ചെയ്യണം,Malayalam,service,service,True,0.892553,1155,145,True,True,0,0,0.0
+358,എസി സർവീസ് ചാർജ് എത്രയാണ്,Malayalam,service,service,True,0.773510,1151,150,True,True,0,0,0.0
+359,ഫ്രിഡ്ജ് സർവീസ് എപ്പോൾ ചെയ്യും,Malayalam,service,service,True,2.469611,1152,157,True,True,1,1,0.0
+360,ടെക്നീഷ്യൻ കോൺടാക്ട് തരൂ,Malayalam,service,service,True,3.323262,6,80,True,True,2,1,0.0
+361,സർവീസ് ഹിസ്റ്ററി കാണിക്കൂ,Malayalam,service,service,True,0.936060,1152,143,True,True,0,0,0.0
+362,എസി റീപയർ ചെലവ് എത്ര,Malayalam,service,service,True,0.995096,1150,150,True,True,0,0,0.0
+363,ഫാൻ റിപ്പയർ വേണം,Malayalam,service,service,True,1.426210,1149,138,True,True,0,0,0.0
+364,ടിവി സർവീസ് വേണം,Malayalam,service,service,True,0.848966,1148,149,True,True,0,0,0.0
+365,ലൈറ്റ് മാറ്റണം,Malayalam,service,device_control,False,3.311928,4,76,True,True,2,1,0.0
+366,വാഷിംഗ് മെഷീൻ ഭാഗം മാറ്റണം,Malayalam,service,service,True,3.044450,1152,135,True,True,1,1,0.0
+367,എസി കംപ്രസർ പ്രശ്നം ഉണ്ട്,Malayalam,service,service,True,3.467913,1151,366,True,True,1,1,0.0
+368,ഫ്രിഡ്ജ് കംപ്രസർ പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,1.090501,1153,151,True,True,0,0,0.0
+369,കൂളർ പമ്പ് പ്രവർത്തിക്കുന്നില്ല,Malayalam,service,service,True,0.875302,1150,149,True,True,0,0,0.0
+370,മൈക്രോവേവ് ഹീറ്റിംഗ് എലമെന്റ് പ്രശ്നം,Malayalam,service,service,True,0.870003,1155,147,True,True,0,0,0.0
+371,ഡിഷ്‌വാഷർ ഫിൽറ്റർ ക്ലീൻ ചെയ്യണം,Malayalam,service,service,True,0.889856,1155,134,True,True,0,0,0.0
+372,സർവീസ് സെന്റർ എവിടെയാണ്,Malayalam,service,service,True,0.803215,1150,150,True,True,0,0,0.0
+373,എസി സർവീസ് സെന്റർ പറയൂ,Malayalam,service,out_of_scope,False,3.358568,6,76,True,True,2,1,0.0
+374,ഫ്രിഡ്ജ് സർവീസ് സെന്റർ പറയൂ,Malayalam,service,out_of_scope,False,4.477756,7,76,True,True,2,1,0.0
+375,ടെക്നീഷ്യൻ വേഗം അയക്കൂ,Malayalam,service,service,True,0.958466,1151,149,True,True,0,0,0.0
+376,സർവീസ് അടിയന്തരമാണ്,Malayalam,service,service,True,1.074191,1150,141,True,True,0,0,0.0
+377,എസി സർവീസ് ബുക്ക് ചെയ്തു,Malayalam,service,device_control,False,3.886541,6,77,True,True,2,1,0.0
+378,റിപ്പയർ പൂർത്തിയായോ,Malayalam,service,service,True,0.963879,1149,146,True,True,0,0,0.0
+379,ഫാൻ സർവീസ് ചെയ്യൂ,Malayalam,service,device_control,False,2.939737,1149,155,True,True,1,1,0.0
+380,ടിവി ഇൻസ്റ്റലേഷൻ വേണം,Malayalam,service,service,True,0.851943,1149,150,True,True,0,0,0.0
+381,ലൈറ്റ് ഫിറ്റിംഗ് വേണം,Malayalam,service,service,True,1.507886,1148,149,True,True,0,0,0.0
+382,വാഷിംഗ് മെഷീൻ ഇൻസ്റ്റാൾ ചെയ്യണം,Malayalam,service,service,True,0.859632,1152,146,True,True,0,0,0.0
+383,എസി ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല,Malayalam,service,service,True,1.421701,1149,150,True,True,0,0,0.0
+384,ഫ്രിഡ്ജ് ഡെലിവറി വൈകി,Malayalam,service,service,True,1.016070,1153,146,True,True,0,0,0.0
+385,സർവീസ് എക്സിക്യൂട്ടീവ് ബന്ധപ്പെടൂ,Malayalam,service,service,True,0.838096,1154,141,True,True,0,0,0.0
+386,റിപ്പയർ അപ്ഡേറ്റ് തരൂ,Malayalam,service,service,True,1.097416,1151,144,True,True,0,0,0.0
+387,എസി സർവീസ് ഡിലേ ആയി,Malayalam,service,service,True,2.444361,1150,146,True,True,1,1,0.0
+388,ടെക്നീഷ്യൻ എത്തിയില്ല,Malayalam,service,service,True,0.914192,1149,151,True,True,0,0,0.0
+389,സർവീസ് ഫീഡ്ബാക്ക് നൽകണം,Malayalam,service,service,True,0.898618,1153,144,True,True,0,0,0.0
+390,20 മിനിറ്റിന് ശേഷം ഫാൻ ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,3.151750,8,85,True,True,2,1,0.0
+391,10 മിനിറ്റിന് ശേഷം ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,2.717598,1154,147,True,True,1,1,0.0
+392,30 മിനിറ്റിന് ശേഷം എസി ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,0.936560,1154,146,True,True,0,0,0.0
+393,1 മണിക്കൂറിന് ശേഷം എസി ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.522717,9,85,True,True,2,1,0.0
+394,രാത്രി 10 മണിക്ക് ഫാൻ ഓൺ ആക്കൂ,Malayalam,automations,automations,True,5.439080,8,85,True,True,2,1,0.0
+395,രാവിലെ 6 മണിക്ക് ലൈറ്റ് ഓൺ ആക്കൂ,Malayalam,automations,automations,True,3.467634,8,85,True,True,2,1,0.0
+396,വൈകുന്നേരം 7 മണിക്ക് ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,1.008182,1157,160,True,True,0,0,0.0
+397,രാത്രി 11 മണിക്ക് ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,0.960839,1156,161,True,True,0,0,0.0
+398,പ്രതിദിനം രാവിലെ ഫാൻ ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,3.295398,8,84,True,True,2,1,0.0
+399,പ്രതിദിനം രാത്രി ഫാൻ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.423416,8,84,True,True,2,1,0.0
+400,ഞാൻ വീട്ടിലെത്തുമ്പോൾ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,0.799906,1156,139,True,True,0,0,0.0
+401,ഞാൻ പുറത്തുപോകുമ്പോൾ എല്ലാം ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,0.962894,1154,154,True,True,0,0,0.0
+402,താപനില 30 കടന്നാൽ എസി ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,2.562835,1159,149,True,True,1,1,0.0
+403,റൂം തണുത്താൽ എസി ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,0.958188,1154,154,True,True,0,0,0.0
+404,റൂം ചൂടായാൽ ഫാൻ ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,3.561514,1155,155,True,True,1,1,0.0
+405,2 മണിക്കൂറിന് ശേഷം ഫാൻ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.475818,9,85,True,True,2,1,0.0
+406,15 മിനിറ്റിന് ശേഷം എസി ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.341381,9,86,True,True,2,1,0.0
+407,45 മിനിറ്റിന് ശേഷം ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.810251,1154,145,True,True,0,0,0.0
+408,പ്രതിദിനം 9 മണിക്ക് എസി ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,3.425431,9,85,True,True,2,1,0.0
+409,പ്രതിദിനം 6 മണിക്ക് എസി ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.684907,9,86,True,True,2,1,0.0
+410,രാവിലെ 5 മണിക്ക് അലാർം ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,0.889998,1156,153,True,True,0,0,0.0
+411,രാത്രി 12 മണിക്ക് എല്ലാ ലൈറ്റുകളും ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,0.983221,1158,161,True,True,0,0,0.0
+412,വൈകുന്നേരം 6 മണിക്ക് ഗാർഡൻ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,3.390862,11,88,True,True,2,1,0.0
+413,സൂര്യൻ അസ്തമിക്കുമ്പോൾ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,3.275137,10,77,True,True,2,1,0.0
+414,സൂര്യോദയത്തിൽ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,1.158059,1153,156,True,True,0,0,0.0
+415,ഞാൻ ഉറങ്ങുമ്പോൾ ലൈറ്റ് ഡിം ചെയ്യൂ,Malayalam,automations,device_control,False,4.015691,9,77,True,True,2,1,0.0
+416,ഞാൻ എഴുന്നേൽക്കുമ്പോൾ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,0.835776,1158,154,True,True,0,0,0.0
+417,പ്രതിവാരം ഞായറാഴ്ച എസി സർവീസ് റിമൈൻഡർ കൊടുക്കൂ,Malayalam,automations,service,False,1.240188,1161,154,True,True,0,0,0.0
+418,പ്രതിദിനം 8 മണിക്ക് ടിവി ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,0.815481,1155,147,True,True,0,0,0.0
+419,30 മിനിറ്റിന് ശേഷം ടിവി ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.336263,9,86,True,True,2,1,0.0
+420,1 മണിക്കൂറിന് ശേഷം കൂളർ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,4.451396,9,86,True,True,2,1,0.0
+421,താപനില 25ൽ താഴെയായാൽ എസി ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.994902,9,85,True,True,2,1,0.0
+422,താപനില 28 കഴിഞ്ഞാൽ എസി ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,2.681850,1156,148,True,True,1,1,0.0
+423,പ്രതിദിനം രാത്രി 9 മണിക്ക് ഫാൻ സ്പീഡ് കുറയ്ക്കൂ,Malayalam,automations,automations,True,3.181694,12,89,True,True,2,1,0.0
+424,പ്രതിദിനം രാവിലെ 7 മണിക്ക് ഫാൻ സ്പീഡ് കൂട്ടൂ,Malayalam,automations,automations,True,3.764608,11,88,True,True,2,1,0.0
+425,20 മിനിറ്റിന് ശേഷം ലൈറ്റ് ഡിം ചെയ്യൂ,Malayalam,automations,automations,True,3.277467,9,86,True,True,2,1,0.0
+426,1 മണിക്കൂറിന് ശേഷം എല്ലാ ഉപകരണങ്ങളും ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.401183,12,89,True,True,2,1,0.0
+427,പ്രതിദിനം 10 മണിക്ക് ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.221094,10,87,True,True,2,1,0.0
+428,പ്രതിദിനം 5 മണിക്ക് ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,0.821945,1155,144,True,True,0,0,0.0
+429,ഞാൻ മുറിയിൽ പ്രവേശിക്കുമ്പോൾ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,3.318332,12,77,True,True,2,1,0.0
+430,ഞാൻ മുറി വിടുമ്പോൾ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,1.321588,1155,154,True,True,0,0,0.0
+431,ഡോർ തുറക്കുമ്പോൾ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,2.876282,1156,139,True,True,1,1,0.0
+432,ഡോർ അടയ്ക്കുമ്പോൾ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,2.922559,1156,144,True,True,1,1,0.0
+433,2 മണിക്കൂറിന് ശേഷം എസി ടെംപറേച്ചർ 24 ആക്കൂ,Malayalam,automations,automations,True,3.316512,1160,152,True,True,1,1,0.0
+434,1 മണിക്കൂറിന് ശേഷം ഫാൻ സ്പീഡ് 2 ആക്കൂ,Malayalam,automations,automations,True,2.560932,1156,158,True,True,1,1,0.0
+435,30 മിനിറ്റിന് ശേഷം ഫാൻ സ്പീഡ് 1 ആക്കൂ,Malayalam,automations,automations,True,3.367559,1158,154,True,True,1,1,0.0
+436,രാത്രി 11 മണിക്ക് എസി സ്ലീപ്പ് മോഡ് ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,2.552992,1161,158,True,True,1,1,0.0
+437,രാവിലെ 6 മണിക്ക് എസി സ്ലീപ്പ് മോഡ് ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,0.904157,1160,154,True,True,0,0,0.0
+438,പ്രതിദിനം 8 മണിക്ക് ഹീറ്റർ ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,0.878123,1156,146,True,True,0,0,0.0
+439,പ്രതിദിനം 10 മണിക്ക് ഹീറ്റർ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,2.696396,1157,152,True,True,1,1,0.0
+440,15 മിനിറ്റിന് ശേഷം കിച്ചൻ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.937900,1157,153,True,True,0,0,0.0
+441,45 മിനിറ്റിന് ശേഷം ബെഡ്റൂം ഫാൻ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.543805,11,88,True,True,2,1,0.0
+442,1 മണിക്കൂറിന് ശേഷം ബാത്ത്റൂം ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.038847,1157,152,True,True,1,1,0.0
+443,പ്രതിദിനം 7 മണിക്ക് കിച്ചൻ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,3.208723,11,88,True,True,2,1,0.0
+444,പ്രതിദിനം 11 മണിക്ക് കിച്ചൻ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.869669,1159,155,True,True,0,0,0.0
+445,ഞാൻ ടിവി ഓൺ ചെയ്യുമ്പോൾ ലൈറ്റ് ഡിം ചെയ്യൂ,Malayalam,automations,device_control,False,3.291225,11,77,True,True,2,1,0.0
+446,ഞാൻ ടിവി ഓഫ് ചെയ്യുമ്പോൾ ലൈറ്റ് ബ്രൈറ്റ് ആക്കൂ,Malayalam,automations,device_control,False,0.948976,1159,154,True,True,0,0,0.0
+447,താപനില ഉയർന്നാൽ കൂളർ ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,0.810044,1155,136,True,True,0,0,0.0
+448,താപനില കുറഞ്ഞാൽ കൂളർ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.530360,8,84,True,True,2,1,0.0
+449,30 മിനിറ്റിന് ശേഷം മൈക്രോവേവ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.843921,1156,155,True,True,0,0,0.0
+450,1 മണിക്കൂറിന് ശേഷം വാഷിംഗ് മെഷീൻ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.603872,11,88,True,True,2,1,0.0
+451,പ്രതിദിനം 6 മണിക്ക് കാപ്പി മേക്കർ ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,0.817850,1158,148,True,True,0,0,0.0
+452,പ്രതിദിനം 8 മണിക്ക് കാപ്പി മേക്കർ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,1.500918,1158,157,True,True,0,0,0.0
+453,ഞാൻ വീട്ടിൽ നിന്ന് പുറത്ത് പോകുമ്പോൾ എസി ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,0.851053,1157,144,True,True,0,0,0.0
+454,ഞാൻ വീട്ടിൽ എത്തുമ്പോൾ എസി ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,2.732733,1155,144,True,True,1,1,0.0
+455,20 മിനിറ്റിന് ശേഷം ഗാർഡൻ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.987872,1159,155,True,True,0,0,0.0
+456,സൂര്യൻ അസ്തമിക്കുമ്പോൾ ഗാർഡൻ ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,1.063393,1163,137,True,True,0,0,0.0
+457,സൂര്യോദയത്തിൽ ഗാർഡൻ ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,0.833215,1158,160,True,True,0,0,0.0
+458,2 മണിക്കൂറിന് ശേഷം ടിവി ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.295550,9,86,True,True,2,1,0.0
+459,പ്രതിദിനം 9 മണിക്ക് ടിവി ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.128697,9,86,True,True,2,1,0.0
+460,പ്രതിദിനം 7 മണിക്ക് ടിവി ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,3.360481,9,86,True,True,2,1,0.0
+461,രാത്രി 10 മണിക്ക് എല്ലാ ഉപകരണങ്ങളും ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.883759,1157,155,True,True,0,0,0.0
+462,രാവിലെ 6 മണിക്ക് എല്ലാ ഉപകരണങ്ങളും ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,0.942715,1156,158,True,True,0,0,0.0
+463,30 മിനിറ്റിന് ശേഷം എസി ഫാൻ മോഡിലേക്ക് മാറ്റൂ,Malayalam,automations,automations,True,3.134651,11,88,True,True,2,1,0.0
+464,1 മണിക്കൂറിന് ശേഷം എസി കൂൾ മോഡിലേക്ക് മാറ്റൂ,Malayalam,automations,automations,True,4.309396,11,88,True,True,2,1,0.0
+465,പ്രതിദിനം 8 മണിക്ക് ഫാൻ ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,0.966424,1155,147,True,True,0,0,0.0
+466,പ്രതിദിനം 11 മണിക്ക് ഫാൻ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.822261,1156,159,True,True,0,0,0.0
+467,15 മിനിറ്റിന് ശേഷം ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.292402,9,86,True,True,2,1,0.0
+468,45 മിനിറ്റിന് ശേഷം എസി ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.842825,1154,147,True,True,0,0,0.0
+469,2 മണിക്കൂറിന് ശേഷം ഹീറ്റർ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,4.010219,9,86,True,True,2,1,0.0
+470,പ്രതിദിനം 6 മണിക്ക് ഹീറ്റർ ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,2.555445,1156,144,True,True,1,1,0.0
+471,പ്രതിദിനം 9 മണിക്ക് ഹീറ്റർ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.460276,10,86,True,True,2,1,0.0
+472,ഞാൻ ഉറങ്ങുമ്പോൾ എല്ലാ ലൈറ്റുകളും ഓഫ് ചെയ്യൂ,Malayalam,automations,device_control,False,1.020635,1157,162,True,True,0,0,0.0
+473,ഞാൻ എഴുന്നേൽക്കുമ്പോൾ എല്ലാ ലൈറ്റുകളും ഓൺ ചെയ്യൂ,Malayalam,automations,device_control,False,2.563337,1160,154,True,True,1,1,0.0
+474,1 മണിക്കൂറിന് ശേഷം ഡിഷ്‌വാഷർ ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.834125,1155,146,True,True,0,0,0.0
+475,30 മിനിറ്റിന് ശേഷം ഇൻഡക്ഷൻ സ്റ്റൗവ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,2.427969,1158,155,True,True,1,1,0.0
+476,താപനില കൂടുമ്പോൾ ഫാൻ സ്പീഡ് കൂട്ടൂ,Malayalam,automations,device_control,False,2.731069,1158,136,True,True,1,1,0.0
+477,താപനില കുറഞ്ഞാൽ ഫാൻ സ്പീഡ് കുറയ്ക്കൂ,Malayalam,automations,device_control,False,1.545667,1156,392,True,True,0,0,0.0
+478,പ്രതിദിനം 10 മണിക്ക് എസി ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,2.695163,1156,145,True,True,1,1,0.0
+479,പ്രതിദിനം 5 മണിക്ക് എസി ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,3.530550,9,85,True,True,2,1,0.0
+480,20 മിനിറ്റിന് ശേഷം റൂം ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,0.952326,1156,154,True,True,0,0,0.0
+481,1 മണിക്കൂറിന് ശേഷം റൂം ലൈറ്റ് ഡിം ചെയ്യൂ,Malayalam,automations,automations,True,1.112693,1155,149,True,True,0,0,0.0
+482,പ്രതിദിനം 7 മണിക്ക് റൂം ലൈറ്റ് ഓൺ ചെയ്യൂ,Malayalam,automations,automations,True,3.185263,10,87,True,True,2,1,0.0
+483,പ്രതിദിനം 11 മണിക്ക് റൂം ലൈറ്റ് ഓഫ് ചെയ്യൂ,Malayalam,automations,automations,True,3.489541,1158,159,True,True,1,1,0.0

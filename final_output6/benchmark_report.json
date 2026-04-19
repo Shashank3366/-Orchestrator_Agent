@@ -1,0 +1,158 @@
+{
+  "model_config": {
+    "model_provider": "sarvam",
+    "model_id": "sarvam-30b",
+    "dataset": "combined_dataset_12000_fixed.csv",
+    "total_requests": 1000,
+    "allowed_intents": [
+      "greeting",
+      "device_control",
+      "service",
+      "automations",
+      "out_of_scope"
+    ],
+    "pricing": {
+      "input_cost_per_1k_tokens": 0.0,
+      "output_cost_per_1k_tokens": 0.0
+    }
+  },
+  "latency_seconds": {
+    "p50": "0.733281",
+    "p90": "2.114898",
+    "p99": "15.462710"
+  },
+  "token_usage": {
+    "total_input_tokens": 1280254,
+    "total_output_tokens": 145119,
+    "avg_input_tokens": 1280.254,
+    "avg_output_tokens": 145.119
+  },
+  "classification": {
+    "overall_accuracy": 0.996,
+    "per_intent": {
+      "automations": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "device_control": {
+        "precision": 0.996063,
+        "recall": 0.992157,
+        "f1": 0.994106
+      },
+      "greeting": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "out_of_scope": {
+        "precision": 0.992857,
+        "recall": 0.996416,
+        "f1": 0.994633
+      },
+      "service": {
+        "precision": 0.995238,
+        "recall": 0.995238,
+        "f1": 0.995238
+      },
+      "macro_avg": {
+        "precision": 0.796832,
+        "recall": 0.796762,
+        "f1": 0.796795
+      }
+    }
+  },
+  "guardrail": {
+    "false_positive_rate": 0.002774
+  },
+  "multilingual": {
+    "hindi": {
+      "total": 147,
+      "correct": 146,
+      "accuracy": 0.993197
+    },
+    "english": {
+      "total": 117,
+      "correct": 117,
+      "accuracy": 1.0
+    },
+    "bengali": {
+      "total": 118,
+      "correct": 117,
+      "accuracy": 0.991525
+    },
+    "gujarati": {
+      "total": 132,
+      "correct": 132,
+      "accuracy": 1.0
+    },
+    "malayalam": {
+      "total": 134,
+      "correct": 134,
+      "accuracy": 1.0
+    },
+    "tamil": {
+      "total": 106,
+      "correct": 104,
+      "accuracy": 0.981132
+    },
+    "kannada": {
+      "total": 127,
+      "correct": 127,
+      "accuracy": 1.0
+    },
+    "telugu": {
+      "total": 119,
+      "correct": 119,
+      "accuracy": 1.0
+    }
+  },
+  "cost": {
+    "total_cost": 0.0,
+    "avg_cost_per_request": 0.0,
+    "cost_per_1k_queries": 0.0
+  },
+  "quality": {
+    "json_validity_rate": 0.999,
+    "schema_compliance_rate": 0.999,
+    "failure_count": 279,
+    "retry_count": 278
+  },
+  "misclassification_matrix": {
+    "greeting": {
+      "greeting": 256,
+      "device_control": 0,
+      "service": 0,
+      "automations": 0,
+      "out_of_scope": 0
+    },
+    "device_control": {
+      "greeting": 0,
+      "device_control": 253,
+      "service": 0,
+      "automations": 0,
+      "out_of_scope": 2
+    },
+    "service": {
+      "greeting": 0,
+      "device_control": 1,
+      "service": 209,
+      "automations": 0,
+      "out_of_scope": 0
+    },
+    "automations": {
+      "greeting": 0,
+      "device_control": 0,
+      "service": 0,
+      "automations": 0,
+      "out_of_scope": 0
+    },
+    "out_of_scope": {
+      "greeting": 0,
+      "device_control": 0,
+      "service": 1,
+      "automations": 0,
+      "out_of_scope": 278
+    }
+  }
+}

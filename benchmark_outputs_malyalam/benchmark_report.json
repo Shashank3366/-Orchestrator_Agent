@@ -1,0 +1,128 @@
+{
+  "model_config": {
+    "model_provider": "sarvam",
+    "model_id": "sarvam-30b",
+    "dataset": "benchmark_outputs\\uploaded_dataset.csv",
+    "total_requests": 478,
+    "allowed_intents": [
+      "greeting",
+      "device_control",
+      "service",
+      "automations",
+      "out_of_scope"
+    ],
+    "pricing": {
+      "input_cost_per_1k_tokens": 0.0,
+      "output_cost_per_1k_tokens": 0.0
+    }
+  },
+  "latency_seconds": {
+    "p50": "0.776833",
+    "p90": "0.924425",
+    "p99": "1.686655"
+  },
+  "token_usage": {
+    "total_input_tokens": 610813,
+    "total_output_tokens": 70235,
+    "avg_input_tokens": 1277.851464,
+    "avg_output_tokens": 146.935146
+  },
+  "classification": {
+    "overall_accuracy": 0.822176,
+    "per_intent": {
+      "automations": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "device_control": {
+        "precision": 0.74359,
+        "recall": 0.945652,
+        "f1": 0.832536
+      },
+      "greeting": {
+        "precision": 0.947368,
+        "recall": 0.8,
+        "f1": 0.86747
+      },
+      "out_of_scope": {
+        "precision": 1.0,
+        "recall": 0.354167,
+        "f1": 0.523077
+      },
+      "service": {
+        "precision": 0.662252,
+        "recall": 1.0,
+        "f1": 0.796813
+      },
+      "macro_avg": {
+        "precision": 0.870642,
+        "recall": 0.819964,
+        "f1": 0.803979
+      }
+    }
+  },
+  "guardrail": {
+    "false_positive_rate": 0.0
+  },
+  "multilingual": {
+    "English": {
+      "total": 476,
+      "correct": 391,
+      "accuracy": 0.821429
+    },
+    "Hinglish": {
+      "total": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    }
+  },
+  "cost": {
+    "total_cost": 0.0,
+    "avg_cost_per_request": 0.0,
+    "cost_per_1k_queries": 0.0
+  },
+  "quality": {
+    "json_validity_rate": 1.0,
+    "schema_compliance_rate": 1.0,
+    "failure_count": 2,
+    "retry_count": 2
+  },
+  "misclassification_matrix": {
+    "greeting": {
+      "greeting": 72,
+      "device_control": 17,
+      "service": 1,
+      "automations": 0,
+      "out_of_scope": 0
+    },
+    "device_control": {
+      "greeting": 0,
+      "device_control": 87,
+      "service": 5,
+      "automations": 0,
+      "out_of_scope": 0
+    },
+    "service": {
+      "greeting": 0,
+      "device_control": 0,
+      "service": 100,
+      "automations": 0,
+      "out_of_scope": 0
+    },
+    "automations": {
+      "greeting": 0,
+      "device_control": 0,
+      "service": 0,
+      "automations": 100,
+      "out_of_scope": 0
+    },
+    "out_of_scope": {
+      "greeting": 4,
+      "device_control": 13,
+      "service": 45,
+      "automations": 0,
+      "out_of_scope": 34
+    }
+  }
+}

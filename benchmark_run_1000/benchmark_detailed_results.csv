@@ -1,0 +1,1001 @@
+index,input_text,language,actual_label,predicted_label,correct,latency_seconds,input_tokens,output_tokens,json_validity,schema_compliance,failure_count,retry_count,request_cost
+1,"നമസ്കാരം, സുഹൃത്തേ",malayalam,greeting,greeting,True,0.706594,1282,143,True,True,0,0,0.0
+2,એસી માટે રિપેર બુક કરો,gujarati,service,service,True,0.732848,1283,148,True,True,0,0,0.0
+3,ఏసీ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.740635,1284,143,True,True,0,0,0.0
+4,ঝ্রপ ???,bengali,out_of_scope,out_of_scope,True,0.694850,1279,141,True,True,0,0,0.0
+5,એસી ચાલુ કરો,gujarati,device_control,device_control,True,4.038389,1280,155,True,True,1,1,0.0
+6,ಎಸಿ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,7.130391,1279,150,True,True,2,2,0.0
+7,ઝ્રાક ???,gujarati,out_of_scope,out_of_scope,True,0.700321,1279,146,True,True,0,0,0.0
+8,ஏசி ஐ ஆன் செய்,tamil,device_control,device_control,True,17.297548,1280,155,True,True,4,4,0.0
+9,એસી ના amc પ્લાન બતાવો,gujarati,service,service,True,0.681185,1284,148,True,True,0,0,0.0
+10,"नमस्ते, दोस्त",hindi,greeting,greeting,True,0.684803,1278,143,True,True,0,0,0.0
+11,ನನ್ನ ಎಸಿ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,3.203557,1282,148,True,True,1,1,0.0
+12,एसी के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.775898,1284,148,True,True,0,0,0.0
+13,ழ்ராக் ???,tamil,out_of_scope,out_of_scope,True,0.898131,1279,142,True,True,0,0,0.0
+14,ಝ್ರಾಕ್ ???,kannada,out_of_scope,out_of_scope,True,0.735734,1279,146,True,True,0,0,0.0
+15,ఏసీ ఆన్ చేయి,telugu,device_control,device_control,True,4.336289,1280,150,True,True,1,1,0.0
+16,ફ્લોમ @@,gujarati,out_of_scope,out_of_scope,True,0.831356,1279,142,True,True,0,0,0.0
+17,ಟಿವಿ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.816475,1280,155,True,True,0,0,0.0
+18,"নমস্কার, বন্ধু",bengali,greeting,greeting,True,0.702152,1280,143,True,True,0,0,0.0
+19,ఝ్రాక్ ???,telugu,out_of_scope,out_of_scope,True,0.638817,1279,141,True,True,0,0,0.0
+20,టీవీ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.676732,1284,149,True,True,0,0,0.0
+21,ನನ್ನ ಟಿವಿ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,18.173481,1283,148,True,True,4,4,0.0
+22,ব্লম @@,bengali,out_of_scope,out_of_scope,True,0.870363,1278,141,True,True,0,0,0.0
+23,എസിയുടെ പുതിയ മോഡലുകൾ കാണിക്കുക,malayalam,service,service,True,0.878351,1283,148,True,True,0,0,0.0
+24,ક્વાર,gujarati,out_of_scope,out_of_scope,True,0.696836,1277,147,True,True,0,0,0.0
+25,ক্যুর,bengali,out_of_scope,greeting,False,0.825122,1277,137,True,True,0,0,0.0
+26,ટપ્પ %%,gujarati,out_of_scope,out_of_scope,True,0.748569,1279,141,True,True,0,0,0.0
+27,టీవీ ఆన్ చేయి,telugu,device_control,device_control,True,0.694163,1280,155,True,True,0,0,0.0
+28,এসি এর amc প্ল্যান দেখান,bengali,service,service,True,0.821436,1284,146,True,True,0,0,0.0
+29,"नमस्ते, टीम",hindi,greeting,greeting,True,0.635384,1278,138,True,True,0,0,0.0
+30,"নমস্কার, টিম",bengali,greeting,greeting,True,0.914868,1280,138,True,True,0,0,0.0
+31,ಬ್ಲೂಮ್ @@,kannada,out_of_scope,out_of_scope,True,0.869295,1279,141,True,True,0,0,0.0
+32,Book a repair for AC,english,service,service,True,0.682221,1280,143,True,True,0,0,0.0
+33,"Hello, friend",english,greeting,greeting,True,0.659053,1278,138,True,True,0,0,0.0
+34,আমার এসি রেজিস্টার করুন,bengali,service,service,True,11.590406,1281,148,True,True,3,3,0.0
+35,ఫ్యాన్ ఆన్ చేయి,telugu,device_control,device_control,True,0.826790,1281,150,True,True,0,0,0.0
+36,"নমস্কার, সবাই",bengali,greeting,greeting,True,0.868539,1280,143,True,True,0,0,0.0
+37,"નમસ્તે, મિત્ર",gujarati,greeting,greeting,True,0.708188,1282,138,True,True,0,0,0.0
+38,এসি চালু করুন,bengali,device_control,device_control,True,0.708797,1279,150,True,True,0,0,0.0
+39,എസി ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.682123,1279,151,True,True,0,0,0.0
+40,"नमस्ते, सभी",hindi,greeting,greeting,True,0.644134,1278,138,True,True,0,0,0.0
+41,টুক্ক %%,bengali,out_of_scope,out_of_scope,True,0.660558,1279,141,True,True,0,0,0.0
+42,এসি এর নতুন মডেল দেখান,bengali,service,service,True,0.671595,1282,143,True,True,0,0,0.0
+43,"নমস্কার, সহায়ক",bengali,greeting,greeting,True,0.999360,1281,143,True,True,0,0,0.0
+44,ಫ್ಯಾನ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.895756,1280,155,True,True,0,0,0.0
+45,ಎಸಿ ಗೆ ಲಾಯಲ್ಟಿ ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ,kannada,service,service,True,0.692203,1289,155,True,True,0,0,0.0
+46,ટીવી ચાલુ કરો,gujarati,device_control,device_control,True,6.681211,1280,151,True,True,2,2,0.0
+47,"নমস্কার, স্যার",bengali,greeting,greeting,True,0.641304,1280,138,True,True,0,0,0.0
+48,"नमस्ते, सहायक",hindi,greeting,greeting,True,0.654800,1278,138,True,True,0,0,0.0
+49,ટીવી માટે રિપેર બુક કરો,gujarati,service,service,True,0.722719,1283,148,True,True,0,0,0.0
+50,ഝ്രാക് ???,malayalam,out_of_scope,out_of_scope,True,0.667601,1279,147,True,True,0,0,0.0
+51,എസിയ്ക്ക് amc പദ്ധതികൾ കാണിക്കുക,malayalam,service,service,True,12.047784,1285,147,True,True,3,3,0.0
+52,"ನಮಸ್ಕಾರ, ಸ್ನೇಹಿತ",kannada,greeting,greeting,True,0.720285,1281,138,True,True,0,0,0.0
+53,ಎಸಿ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,3.347022,1282,144,True,True,1,1,0.0
+54,एसी चालू करो,hindi,device_control,device_control,True,3.172881,1279,150,True,True,1,1,0.0
+55,zxqv ???,english,out_of_scope,out_of_scope,True,0.733766,1278,146,True,True,0,0,0.0
+56,Turn on the AC,english,device_control,device_control,True,0.699237,1279,151,True,True,0,0,0.0
+57,"നമസ്കാരം, ടീം",malayalam,greeting,greeting,True,0.650530,1281,138,True,True,0,0,0.0
+58,"ನಮಸ್ಕಾರ, ತಂಡ",kannada,greeting,greeting,True,0.636652,1281,137,True,True,0,0,0.0
+59,પંખો ચાલુ કરો,gujarati,device_control,device_control,True,3.191213,1281,151,True,True,1,1,0.0
+60,झ्राक ???,hindi,out_of_scope,out_of_scope,True,0.677793,1279,146,True,True,0,0,0.0
+61,എസിയ്ക്ക് ലോയൽറ്റി പോയിന്റുകൾ പരിശോധിക്കുക,malayalam,service,service,True,3.204822,1287,148,True,True,1,1,0.0
+62,"నమస్తే, మిత్రమా",telugu,greeting,greeting,True,1.055300,1282,138,True,True,0,0,0.0
+63,ગ્રુમ ???,gujarati,out_of_scope,out_of_scope,True,0.667319,1278,141,True,True,0,0,0.0
+64,Show new AC models,english,service,service,True,0.758534,1279,143,True,True,0,0,0.0
+65,blorf %%,english,out_of_scope,out_of_scope,True,0.757235,1278,141,True,True,0,0,0.0
+66,ಕ್ವಾರ,kannada,out_of_scope,out_of_scope,True,0.770184,1277,147,True,True,0,0,0.0
+67,ಎಸಿ ಗೆ ರಿಪೇರಿ ಬುಕ್ ಮಾಡಿ,kannada,service,service,True,3.260530,1285,143,True,True,1,1,0.0
+68,ബ്ലോം @@,malayalam,out_of_scope,out_of_scope,True,0.742310,1279,141,True,True,0,0,0.0
+69,"নমস্কার, ম্যাডাম",bengali,greeting,greeting,True,0.713190,1282,143,True,True,0,0,0.0
+70,গ্রাফ ???,bengali,out_of_scope,out_of_scope,True,0.742296,1277,146,True,True,0,0,0.0
+71,"নমস্কার, সহকর্মী",bengali,greeting,greeting,True,0.643368,1281,143,True,True,0,0,0.0
+72,Check loyalty points for AC,english,service,service,True,0.817823,1280,148,True,True,0,0,0.0
+73,ఏసీ కొత్త మోడళ్లను చూపించు,telugu,service,service,True,23.455082,1283,148,True,True,5,5,0.0
+74,qwert znn,english,out_of_scope,out_of_scope,True,0.734380,1279,141,True,True,0,0,0.0
+75,"வணக்கம், நண்பரே",tamil,greeting,greeting,True,0.745465,1280,138,True,True,0,0,0.0
+76,ப்ளோம் @@,tamil,out_of_scope,out_of_scope,True,0.795177,1279,142,True,True,0,0,0.0
+77,ടിവി ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.745145,1279,155,True,True,0,0,0.0
+78,Book a repair for TV,english,service,service,True,0.684641,1280,149,True,True,0,0,0.0
+79,കുവാർ,malayalam,out_of_scope,out_of_scope,True,0.808300,1278,146,True,True,0,0,0.0
+80,त्राम @@,hindi,out_of_scope,out_of_scope,True,0.781925,1278,141,True,True,0,0,0.0
+81,"નમસ્તે, ટીમ",gujarati,greeting,greeting,True,0.706272,1281,138,True,True,0,0,0.0
+82,ತುಪ್ಪು %%,kannada,out_of_scope,out_of_scope,True,0.655391,1278,141,True,True,0,0,0.0
+83,"નમસ્તે, બધા",gujarati,greeting,greeting,True,0.722559,1281,137,True,True,0,0,0.0
+84,टीवी चालू करो,hindi,device_control,device_control,True,11.279794,1278,155,True,True,3,3,0.0
+85,"નમસ્તે, સહાયક",gujarati,greeting,greeting,True,0.707451,1282,143,True,True,0,0,0.0
+86,டிவி ஐ ஆன் செய்,tamil,device_control,device_control,True,0.714529,1280,155,True,True,0,0,0.0
+87,ટીવી ના amc પ્લાન બતાવો,gujarati,service,service,True,0.808896,1284,153,True,True,0,0,0.0
+88,ಟಿವಿ ಗೆ ರಿಪೇರಿ ಬುಕ್ ಮಾಡಿ,kannada,service,service,True,0.679350,1286,148,True,True,0,0,0.0
+89,"નમસ્તે, સર",gujarati,greeting,greeting,True,0.709950,1281,137,True,True,0,0,0.0
+90,"வணக்கம், அணி",tamil,greeting,greeting,True,0.648452,1279,138,True,True,0,0,0.0
+91,এসি এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,0.731380,1286,150,True,True,0,0,0.0
+92,पंखा चालू करो,hindi,device_control,device_control,True,3.347374,1279,146,True,True,1,1,0.0
+93,బ్లోమ్ @@,telugu,out_of_scope,out_of_scope,True,0.656137,1279,142,True,True,0,0,0.0
+94,"നമസ്കാരം, എല്ലാവരും",malayalam,greeting,greeting,True,0.717599,1281,143,True,True,0,0,0.0
+95,"नमस्ते, सर",hindi,greeting,greeting,True,0.816785,1278,137,True,True,0,0,0.0
+96,"ನಮಸ್ಕಾರ, ಎಲ್ಲರೂ",kannada,greeting,greeting,True,0.932682,1281,138,True,True,0,0,0.0
+97,ఫ్యాన్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.899574,1285,148,True,True,0,0,0.0
+98,"നമസ്കാരം, സഹായിയേ",malayalam,greeting,greeting,True,0.732975,1284,143,True,True,0,0,0.0
+99,క్వార్,telugu,out_of_scope,out_of_scope,True,0.758265,1277,146,True,True,0,0,0.0
+100,ஏசி க்கு ரிப்பேர் பதிவு செய்,tamil,service,service,True,0.826393,1283,149,True,True,0,0,0.0
+101,"നമസ്കാരം, സർ",malayalam,greeting,greeting,True,0.875355,1281,138,True,True,0,0,0.0
+102,ఫ్రిజ్ ఆన్ చేయి,telugu,device_control,device_control,True,0.945058,1281,156,True,True,0,0,0.0
+103,ടിവിയുടെ പുതിയ മോഡലുകൾ കാണിക്കുക,malayalam,service,service,True,0.720680,1283,148,True,True,0,0,0.0
+104,ടിവിയ്ക്ക് amc പദ്ധതികൾ കാണിക്കുക,malayalam,service,service,True,0.715155,1285,149,True,True,0,0,0.0
+105,फ्रिज चालू करो,hindi,device_control,device_control,True,1.297467,1279,151,True,True,0,0,0.0
+106,एसी ke AMC प्लान दिखाओ,hindi,service,service,True,0.872590,1282,146,True,True,0,0,0.0
+107,తుప్ప %%,telugu,out_of_scope,out_of_scope,True,0.703509,1278,141,True,True,0,0,0.0
+108,"नमस्ते, मैडम",hindi,greeting,greeting,True,0.712467,1279,138,True,True,0,0,0.0
+109,"నమస్తే, జట్టు",telugu,greeting,greeting,True,0.728231,1280,138,True,True,0,0,0.0
+110,Turn on the TV,english,device_control,device_control,True,0.951274,1279,155,True,True,0,0,0.0
+111,"வணக்கம், அனைவரும்",tamil,greeting,greeting,True,0.716999,1279,138,True,True,0,0,0.0
+112,"নমস্কার, পড়শি",bengali,greeting,greeting,True,0.649805,1281,142,True,True,0,0,0.0
+113,लाइट चालू करो,hindi,device_control,device_control,True,0.839550,1278,146,True,True,0,0,0.0
+114,குவார்,tamil,out_of_scope,out_of_scope,True,0.680426,1277,146,True,True,0,0,0.0
+115,തുപ്പ് %%,malayalam,out_of_scope,out_of_scope,True,0.890954,1278,146,True,True,0,0,0.0
+116,"നമസ്കാരം, മാഡം",malayalam,greeting,greeting,True,0.719931,1283,138,True,True,0,0,0.0
+117,నా ఏసీ ను రిజిస్టర్ చేయి,telugu,service,service,True,0.712591,1284,148,True,True,0,0,0.0
+118,"Hello, team",english,greeting,greeting,True,2.374844,1278,143,True,True,0,0,0.0
+119,விசிறி ஐ ஆன் செய்,tamil,device_control,device_control,True,0.739619,1281,155,True,True,0,0,0.0
+120,ભ્રમ ###,gujarati,out_of_scope,out_of_scope,True,0.657401,1279,141,True,True,0,0,0.0
+121,"నమస్తే, అందరికీ",telugu,greeting,greeting,True,0.665005,1281,138,True,True,0,0,0.0
+122,"നമസ്കാരം, മിത്രമേ",malayalam,greeting,greeting,True,0.696176,1283,143,True,True,0,0,0.0
+123,ഗ്രാഫ് ???,malayalam,out_of_scope,out_of_scope,True,0.714716,1279,146,True,True,0,0,0.0
+124,"নমস্কার, অতিথি",bengali,greeting,greeting,True,0.714702,1280,143,True,True,0,0,0.0
+125,Show new TV models,english,service,service,True,0.754170,1279,148,True,True,0,0,0.0
+126,"नमस्ते, मित्र",hindi,greeting,greeting,True,0.728981,1278,143,True,True,0,0,0.0
+127,"வணக்கம், உதவியாளரே",tamil,greeting,greeting,True,0.684848,1281,138,True,True,0,0,0.0
+128,Show AMC plans for AC,english,service,service,True,0.698951,1280,142,True,True,0,0,0.0
+129,గ్రాఫ్ ???,telugu,out_of_scope,out_of_scope,True,1.403064,1278,147,True,True,0,0,0.0
+130,ફ્રિજ ચાલુ કરો,gujarati,device_control,device_control,True,0.741836,1281,151,True,True,0,0,0.0
+131,ಫ್ರಿಜ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.711091,1280,151,True,True,0,0,0.0
+132,ನನ್ನ ಫ್ಯಾನ್ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,0.791540,1282,148,True,True,0,0,0.0
+133,ஏசி க்கு லாயல்டி பாயிண்ட்ஸ் பார்க்கவும்,tamil,service,service,True,0.721520,1289,150,True,True,0,0,0.0
+134,એસી માટે લોયલ્ટી પોઇન્ટ્સ ચેક કરો,gujarati,service,service,True,1.061042,1287,149,True,True,0,0,0.0
+135,Turn on the fan,english,device_control,device_control,True,0.939312,1279,155,True,True,0,0,0.0
+136,ധ്രും ###,malayalam,out_of_scope,out_of_scope,True,0.799129,1279,142,True,True,0,0,0.0
+137,"ನಮಸ್ಕಾರ, ಸಹಾಯಕ",kannada,greeting,greeting,True,0.709013,1281,138,True,True,0,0,0.0
+138,"నమస్తే, సహాయకుడా",telugu,greeting,greeting,True,0.691518,1282,138,True,True,0,0,0.0
+139,టీవీ కొత్త మోడళ్లను చూపించు,telugu,service,service,True,3.927493,1283,145,True,True,1,1,0.0
+140,ಲೈಟ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.914598,1279,155,True,True,0,0,0.0
+141,mxxa ???,english,out_of_scope,out_of_scope,True,0.715834,1279,146,True,True,0,0,0.0
+142,"നമസ്കാരം, അണ്ണാ",malayalam,greeting,greeting,True,0.738133,1283,143,True,True,0,0,0.0
+143,ఫ్రిజ్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.719435,1285,144,True,True,0,0,0.0
+144,"నమస్తే, సార్",telugu,greeting,greeting,True,0.715348,1281,137,True,True,0,0,0.0
+145,আমার টিভি রেজিস্টার করুন,bengali,service,service,True,0.754887,1280,143,True,True,0,0,0.0
+146,ટીવી માટે લોયલ્ટી પોઇન્ટ્સ ચેક કરો,gujarati,service,service,True,0.686690,1287,154,True,True,0,0,0.0
+147,"வணக்கம், சார்",tamil,greeting,greeting,True,0.685520,1279,138,True,True,0,0,0.0
+148,मेरा एसी रजिस्टर करो,hindi,service,service,True,0.706034,1279,148,True,True,0,0,0.0
+149,"வணக்கம், மேடம்",tamil,greeting,greeting,True,0.954647,1280,143,True,True,0,0,0.0
+150,"નમસ્તે, મેડમ",gujarati,greeting,greeting,True,0.796614,1282,143,True,True,0,0,0.0
+151,"നമസ്കാരം, ചേച്ചി",malayalam,greeting,greeting,True,0.637975,1282,138,True,True,0,0,0.0
+152,Turn on the fridge,english,device_control,device_control,True,0.693121,1279,156,True,True,0,0,0.0
+153,ಗ್ರಾಫ್ ???,kannada,out_of_scope,out_of_scope,True,0.665512,1279,146,True,True,0,0,0.0
+154,plok @@,english,out_of_scope,out_of_scope,True,0.682782,1278,141,True,True,0,0,0.0
+155,"নমস্কার, সঙ্গী",bengali,greeting,greeting,True,0.747318,1280,143,True,True,0,0,0.0
+156,ಧ್ರುಮ್ ###,kannada,out_of_scope,out_of_scope,True,0.720815,1280,141,True,True,0,0,0.0
+157,"നമസ്കാരം, സഹപ്രവർത്തകാ",malayalam,greeting,greeting,True,1.020838,1285,143,True,True,0,0,0.0
+158,लॉक चालू करो,hindi,device_control,device_control,True,0.766492,1278,151,True,True,0,0,0.0
+159,ధ్రుమ్ ###,telugu,out_of_scope,out_of_scope,True,0.668109,1279,141,True,True,0,0,0.0
+160,"வணக்கம், தோழரே",tamil,greeting,greeting,True,0.721735,1281,143,True,True,0,0,0.0
+161,झपक,hindi,out_of_scope,device_control,False,0.681822,1277,147,True,True,0,0,0.0
+162,"ನಮಸ್ಕಾರ, ಸರ್",kannada,greeting,greeting,True,0.686635,1281,138,True,True,0,0,0.0
+163,લાઇટ ચાલુ કરો,gujarati,device_control,device_control,True,0.732074,1280,151,True,True,0,0,0.0
+164,ஃபிரிட்ஜ் ஐ ஆன் செய்,tamil,device_control,device_control,True,1.057220,1282,156,True,True,0,0,0.0
+165,"নমস্কার, শিক্ষক",bengali,greeting,greeting,True,0.696785,1280,138,True,True,0,0,0.0
+166,টিভি এর নতুন মডেল দেখান,bengali,service,service,True,0.681220,1282,148,True,True,0,0,0.0
+167,"നമസ്കാരം, അധ്യാപകനേ",malayalam,greeting,greeting,True,1.348713,1284,137,True,True,0,0,0.0
+168,ഫാൻയുടെ പുതിയ മോഡലുകൾ കാണിക്കുക,malayalam,service,service,True,0.696063,1283,146,True,True,0,0,0.0
+169,લોક ચાલુ કરો,gujarati,device_control,device_control,True,0.699385,1280,151,True,True,0,0,0.0
+170,क्लोर %%,hindi,out_of_scope,out_of_scope,True,0.662552,1278,146,True,True,0,0,0.0
+171,ಲಾಕ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.687171,1278,148,True,True,0,0,0.0
+172,પંખો ના amc પ્લાન બતાવો,gujarati,service,service,True,0.733071,1285,150,True,True,0,0,0.0
+173,ഫാൻ ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.713173,1279,151,True,True,0,0,0.0
+174,ഫ്രിഡ്ജ് ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.763418,1281,156,True,True,0,0,0.0
+175,अग्ग ???,hindi,out_of_scope,out_of_scope,True,0.742592,1279,141,True,True,0,0,0.0
+176,"ನಮಸ್ಕಾರ, ಮ್ಯಾಡಮ್",kannada,greeting,greeting,True,0.641558,1283,138,True,True,0,0,0.0
+177,"নমস্কার, ম্যানেজার",bengali,greeting,greeting,True,0.796752,1280,138,True,True,0,0,0.0
+178,টিভি এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,0.689733,1286,148,True,True,0,0,0.0
+179,vrrm ###,english,out_of_scope,out_of_scope,True,0.661113,1278,146,True,True,0,0,0.0
+180,പ്ലാക് ??,malayalam,out_of_scope,out_of_scope,True,1.836684,1279,142,True,True,1,1,0.0
+181,টিভি চালু করুন,bengali,device_control,device_control,True,1.828009,1279,151,True,True,1,1,0.0
+182,లైట్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,1.940551,1284,148,True,True,1,1,0.0
+183,டிவி க்கு ரிப்பேர் பதிவு செய்,tamil,service,service,True,5.335546,1283,143,True,True,2,2,0.0
+184,আমার পাখা রেজিস্টার করুন,bengali,service,service,True,1.912982,1281,146,True,True,1,1,0.0
+185,ध्रुम ###,hindi,out_of_scope,out_of_scope,True,3.955120,1279,146,True,True,2,2,0.0
+186,एसी के लिए मरम्मत बुक करो,hindi,service,service,True,0.832799,1282,148,True,True,0,0,0.0
+187,ट्रुक ??,hindi,out_of_scope,out_of_scope,True,0.704502,1278,147,True,True,0,0,0.0
+188,गीज़र चालू करो,hindi,device_control,device_control,True,3.179786,1279,156,True,True,1,1,0.0
+189,ஏசி புதிய மாடல்கள் காட்டுங்கள்,tamil,service,service,True,0.703616,1283,143,True,True,0,0,0.0
+190,"નમસ્તે, સાથી",gujarati,greeting,greeting,True,1.831362,1281,143,True,True,1,1,0.0
+191,"ನಮಸ್ಕಾರ, ಮಿತ್ರ",kannada,greeting,greeting,True,1.996705,1282,138,True,True,1,1,0.0
+192,পাখা এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,1.898245,1286,150,True,True,1,1,0.0
+193,"Hello, everyone",english,greeting,greeting,True,1.830773,1278,143,True,True,1,1,0.0
+194,ലൈറ്റ് ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,3.973167,1279,151,True,True,2,2,0.0
+195,லைட் ஐ ஆன் செய்,tamil,device_control,device_control,True,3.220813,1280,155,True,True,1,1,0.0
+196,ગીઝર ચાલુ કરો,gujarati,device_control,device_control,True,1.026160,1280,151,True,True,0,0,0.0
+197,ಗೀಸರ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.729996,1280,152,True,True,0,0,0.0
+198,నా టీవీ ను రిజిస్టర్ చేయి,telugu,service,service,True,8.452418,1283,143,True,True,3,3,0.0
+199,ஏசி க்கு amc திட்டங்கள் காட்டுங்கள்,tamil,service,service,True,20.823016,1284,150,True,True,5,5,0.0
+200,ప్లాక్ ??,telugu,out_of_scope,out_of_scope,True,0.701764,1278,147,True,True,0,0,0.0
+201,Show AMC plans for TV,english,service,service,True,1.832632,1280,150,True,True,1,1,0.0
+202,Turn on the light,english,device_control,device_control,True,0.853416,1279,155,True,True,0,0,0.0
+203,टीवी के लिए मरम्मत बुक करो,hindi,service,service,True,0.774059,1281,143,True,True,0,0,0.0
+204,ಪ್ಲಾಕ್ ??,kannada,out_of_scope,out_of_scope,True,0.799861,1278,146,True,True,0,0,0.0
+205,துப்பா %%,tamil,out_of_scope,out_of_scope,True,0.638852,1278,141,True,True,0,0,0.0
+206,ಕ್ಲೂಮ್,kannada,out_of_scope,out_of_scope,True,0.668102,1278,141,True,True,0,0,0.0
+207,એસી ના નવા મોડેલ બતાવો,gujarati,service,service,True,0.665824,1283,143,True,True,0,0,0.0
+208,ಟಿವಿ ಗೆ ಲಾಯಲ್ಟಿ ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ,kannada,service,service,True,0.712369,1290,148,True,True,0,0,0.0
+209,ക്ലൂം,malayalam,out_of_scope,out_of_scope,True,0.698081,1279,147,True,True,0,0,0.0
+210,ಕ್ಯಾಮೆರಾ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.674618,1280,148,True,True,0,0,0.0
+211,"ನಮಸ್ಕಾರ, ಅಣ್ಣ",kannada,greeting,greeting,True,0.648296,1282,138,True,True,0,0,0.0
+212,லாக் ஐ ஆன் செய்,tamil,device_control,device_control,True,0.658410,1280,148,True,True,0,0,0.0
+213,કેમેરા ચાલુ કરો,gujarati,device_control,device_control,True,1.828616,1280,150,True,True,1,1,0.0
+214,"Hello, assistant",english,greeting,greeting,True,0.782014,1278,138,True,True,0,0,0.0
+215,ফ্রিজ এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,0.746070,1287,151,True,True,0,0,0.0
+216,कैमरा चालू करो,hindi,device_control,device_control,True,0.753612,1280,148,True,True,0,0,0.0
+217,"നമസ്കാരം, മാനേജരേ",malayalam,greeting,greeting,True,0.822347,1283,142,True,True,0,0,0.0
+218,एसी के नए मॉडल दिखाओ,hindi,service,service,True,0.783547,1282,147,True,True,0,0,0.0
+219,ಸ್ರಾಪ್ %%,kannada,out_of_scope,out_of_scope,True,0.704944,1279,146,True,True,0,0,0.0
+220,"ನಮಸ್ಕಾರ, ಅಕ್ಕ",kannada,greeting,greeting,True,0.885340,1282,137,True,True,0,0,0.0
+221,க்ராப் ???,tamil,out_of_scope,out_of_scope,True,0.703449,1279,146,True,True,0,0,0.0
+222,भ्लाक,hindi,out_of_scope,out_of_scope,True,0.665394,1278,146,True,True,0,0,0.0
+223,"নমস্কার, ভাই",bengali,greeting,greeting,True,1.505331,1280,138,True,True,0,0,0.0
+224,ಟಿವಿ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.883652,1283,144,True,True,0,0,0.0
+225,ವ್ರಾಕ್ ??,kannada,out_of_scope,out_of_scope,True,0.891692,1279,141,True,True,0,0,0.0
+226,ડ્રોક ??,gujarati,out_of_scope,out_of_scope,True,0.732488,1278,147,True,True,0,0,0.0
+227,"નમસ્તે, ભાઈ",gujarati,greeting,greeting,True,0.777225,1281,143,True,True,0,0,0.0
+228,এসি এর জন্য রিপেয়ার বুক করুন,bengali,service,service,True,3.697730,1284,143,True,True,1,1,0.0
+229,পাখা এর নতুন মডেল দেখান,bengali,service,service,True,7.426367,1282,146,True,True,2,2,0.0
+230,Turn on the air fryer,english,device_control,device_control,True,0.708455,1280,152,True,True,0,0,0.0
+231,എസിയ്ക്ക് റിപെയർ ബുക്ക് ചെയ്യുക,malayalam,service,service,True,0.676959,1285,143,True,True,0,0,0.0
+232,த்ரும் ###,tamil,out_of_scope,out_of_scope,True,0.646872,1278,141,True,True,0,0,0.0
+233,"नमस्ते, भाई",hindi,greeting,greeting,True,0.721432,1278,138,True,True,0,0,0.0
+234,లైట్ ఆన్ చేయి,telugu,device_control,device_control,True,7.493609,1280,155,True,True,2,2,0.0
+235,లాక్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.657985,1283,145,True,True,0,0,0.0
+236,నా ఫ్యాన్ ను రిజిస్టర్ చేయి,telugu,service,service,True,0.952195,1284,147,True,True,0,0,0.0
+237,टीवी के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.668176,1283,150,True,True,0,0,0.0
+238,snarp ??,english,out_of_scope,out_of_scope,True,0.638795,1278,141,True,True,0,0,0.0
+239,ఏసీ కోసం లాయల్టీ పాయింట్లు చెక్ చేయి,telugu,service,service,True,0.718216,1287,152,True,True,0,0,0.0
+240,পাখা চালু করুন,bengali,device_control,device_control,True,0.757400,1279,155,True,True,0,0,0.0
+241,કૂલર ચાલુ કરો,gujarati,device_control,device_control,True,11.568463,1281,155,True,True,3,3,0.0
+242,கீசர் ஐ ஆன் செய்,tamil,device_control,device_control,True,0.727586,1281,155,True,True,0,0,0.0
+243,నా ఫ్రిజ్ ను రిజిస్టర్ చేయి,telugu,service,service,True,0.753319,1285,149,True,True,0,0,0.0
+244,ப்லாக் ??,tamil,out_of_scope,out_of_scope,True,0.719172,1279,146,True,True,0,0,0.0
+245,Show new fan models,english,service,service,True,0.705800,1279,148,True,True,0,0,0.0
+246,"നമസ്കാരം, അതിഥിയേ",malayalam,greeting,greeting,True,0.686498,1283,138,True,True,0,0,0.0
+247,Turn on the geyser,english,device_control,device_control,True,0.838519,1280,156,True,True,0,0,0.0
+248,टीवी ke AMC प्लान दिखाओ,hindi,service,service,True,0.681225,1281,148,True,True,0,0,0.0
+249,klix,english,out_of_scope,out_of_scope,True,0.673138,1277,146,True,True,0,0,0.0
+250,സ്രാപ് %%,malayalam,out_of_scope,out_of_scope,True,0.695537,1279,141,True,True,0,0,0.0
+251,ফ্রিজ চালু করুন,bengali,device_control,device_control,True,0.730955,1280,156,True,True,0,0,0.0
+252,trazz %%,english,out_of_scope,out_of_scope,True,0.728048,1279,146,True,True,0,0,0.0
+253,టీవీ కోసం లాయల్టీ పాయింట్లు చెక్ చేయి,telugu,service,service,True,0.859033,1287,150,True,True,0,0,0.0
+254,ലോക്ക് ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,3.134556,1279,149,True,True,1,1,0.0
+255,कूलर चालू करो,hindi,device_control,device_control,True,1.599200,1279,151,True,True,0,0,0.0
+256,"નમસ્તે, બહેન",gujarati,greeting,greeting,True,0.665720,1282,138,True,True,0,0,0.0
+257,க்ளூம்,tamil,out_of_scope,out_of_scope,True,0.678854,1279,141,True,True,0,0,0.0
+258,"வணக்கம், அண்ணா",tamil,greeting,greeting,True,0.662701,1280,138,True,True,0,0,0.0
+259,ఏసీ amc ప్లాన్‌లు చూపించు,telugu,service,service,True,0.767697,1284,149,True,True,0,0,0.0
+260,ಕ್ರಿಕೆಟ್ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.696935,1281,147,True,True,0,0,0.0
+261,டிவி க்கு amc திட்டங்கள் காட்டுங்கள்,tamil,service,service,True,0.771590,1284,154,True,True,0,0,0.0
+262,"வணக்கம், அக்கா",tamil,greeting,greeting,True,0.655484,1280,143,True,True,0,0,0.0
+263,હીટર ચાલુ કરો,gujarati,device_control,device_control,True,0.836697,1280,151,True,True,0,0,0.0
+264,Show AMC plans for fan,english,service,service,True,0.768896,1280,144,True,True,0,0,0.0
+265,டிவி க்கு லாயல்டி பாயிண்ட்ஸ் பார்க்கவும்,tamil,service,service,True,0.738143,1289,143,True,True,0,0,0.0
+266,मेरा टीवी रजिस्टर करो,hindi,service,service,True,0.766241,1279,148,True,True,0,0,0.0
+267,"নমস্কার, বোন",bengali,greeting,greeting,True,0.637801,1280,138,True,True,0,0,0.0
+268,ഗീസർ ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,11.221474,1280,151,True,True,3,3,0.0
+269,grom ??,english,out_of_scope,out_of_scope,True,0.641687,1278,141,True,True,0,0,0.0
+270,ક્લોમ,gujarati,out_of_scope,out_of_scope,True,0.686600,1278,146,True,True,0,0,0.0
+271,Book a repair for fan,english,service,service,True,0.666503,1280,148,True,True,0,0,0.0
+272,"નમસ્તે, મહેમાન",gujarati,greeting,greeting,True,0.645241,1282,137,True,True,0,0,0.0
+273,లాక్ ఆన్ చేయి,telugu,device_control,device_control,True,47.467472,1279,151,True,True,8,8,0.0
+274,గీజర్ ఆన్ చేయి,telugu,device_control,device_control,True,0.806980,1281,151,True,True,0,0,0.0
+275,"നമസ്കാരം, അയൽക്കാരാ",malayalam,greeting,greeting,True,0.650192,1284,138,True,True,0,0,0.0
+276,"Hello, sir",english,greeting,greeting,True,0.688768,1278,138,True,True,0,0,0.0
+277,"નમસ્તે, પાડોશી",gujarati,greeting,greeting,True,0.693789,1283,138,True,True,0,0,0.0
+278,Turn on the camera,english,device_control,device_control,True,0.682523,1279,146,True,True,0,0,0.0
+279,"ನಮಸ್ಕಾರ, ಸಹೋದ್ಯೋಗಿ",kannada,greeting,greeting,True,0.716635,1283,137,True,True,0,0,0.0
+280,"নমস্কার, আপনারা",bengali,greeting,greeting,True,0.667162,1280,137,True,True,0,0,0.0
+281,ஸ்ராப் %%,tamil,out_of_scope,out_of_scope,True,0.646855,1279,141,True,True,0,0,0.0
+282,"നമസ്കാരം, സുഹൃത്തുക്കളേ",malayalam,greeting,greeting,True,0.704817,1286,143,True,True,0,0,0.0
+283,வ்ருக் ??,tamil,out_of_scope,out_of_scope,True,0.830492,1279,146,True,True,0,0,0.0
+284,हीटर चालू करो,hindi,device_control,device_control,True,0.717757,1279,153,True,True,0,0,0.0
+285,വ്രാക് ??,malayalam,out_of_scope,out_of_scope,True,0.666896,1279,146,True,True,0,0,0.0
+286,ಸಂಗೀತ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.673688,1280,146,True,True,0,0,0.0
+287,Turn on the cooler,english,device_control,device_control,True,0.812392,1279,155,True,True,0,0,0.0
+288,"ഹലോ, സുഹൃത്തേ",malayalam,greeting,greeting,True,0.628818,1280,138,True,True,0,0,0.0
+289,ക്യാമറ ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.694974,1279,148,True,True,0,0,0.0
+290,"হ্যালো, বন্ধু",bengali,greeting,greeting,True,0.690937,1278,143,True,True,0,0,0.0
+291,"Hello, madam",english,greeting,greeting,True,0.655637,1278,143,True,True,0,0,0.0
+292,লাইট চালু করুন,bengali,device_control,device_control,True,0.809779,1278,150,True,True,0,0,0.0
+293,ಕೂಲರ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.700244,1279,151,True,True,0,0,0.0
+294,ধ্রুম ###,bengali,out_of_scope,out_of_scope,True,0.746168,1279,141,True,True,0,0,0.0
+295,"నమస్తే, మేడమ్",telugu,greeting,greeting,True,1.529150,1282,143,True,True,0,0,0.0
+296,સ્રુમ %%,gujarati,out_of_scope,out_of_scope,True,0.676739,1279,141,True,True,0,0,0.0
+297,"ഹലോ, ടീം",malayalam,greeting,greeting,True,0.652009,1279,143,True,True,0,0,0.0
+298,എന്റെ എസി രജിസ്റ്റർ ചെയ്യുക,malayalam,service,service,True,0.662012,1281,146,True,True,0,0,0.0
+299,ಚಿತ್ರಗಳು ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,16.771631,1280,146,True,True,4,4,0.0
+300,ಪುಸ್ತಕಗಳು ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.735748,1281,147,True,True,0,0,0.0
+301,കൂളർ ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.757904,1280,146,True,True,0,0,0.0
+302,ಹೀಟರ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,3.246968,1279,151,True,True,1,1,0.0
+303,"হ্যালো, টিম",bengali,greeting,greeting,True,0.682282,1278,138,True,True,0,0,0.0
+304,वॉशिंग मशीन चालू करो,hindi,device_control,device_control,True,0.889792,1280,156,True,True,0,0,0.0
+305,கிரிக்கெட் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.698037,1281,142,True,True,0,0,0.0
+306,টিভি এর জন্য রিপেয়ার বুক করুন,bengali,service,service,True,0.832438,1284,143,True,True,0,0,0.0
+307,घ्रम %%,hindi,out_of_scope,out_of_scope,True,0.661973,1278,141,True,True,0,0,0.0
+308,కెమెరా ఆన్ చేయి,telugu,device_control,device_control,True,0.686894,1281,155,True,True,0,0,0.0
+309,আমার ফ্রিজ রেজিস্টার করুন,bengali,service,service,True,0.732703,1281,149,True,True,0,0,0.0
+310,ನನ್ನ ಫ್ರಿಜ್ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,0.684817,1283,149,True,True,0,0,0.0
+311,கேமரா ஐ ஆன் செய்,tamil,device_control,device_control,True,3.441366,1281,155,True,True,1,1,0.0
+312,"નમસ્તે, ભાગીદાર",gujarati,greeting,greeting,True,0.725751,1282,143,True,True,0,0,0.0
+313,ನನ್ನ ಲೈಟ್ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,2.290114,1282,145,True,True,0,0,0.0
+314,મારો એસી રજીસ્ટર કરો,gujarati,service,service,True,1.043800,1283,150,True,True,0,0,0.0
+315,"வணக்கம், சகோதரரே",tamil,greeting,greeting,True,0.664495,1281,138,True,True,0,0,0.0
+316,"ഹലോ, എല്ലാവരും",malayalam,greeting,greeting,True,0.693216,1279,138,True,True,0,0,0.0
+317,Tell me about cricket,english,out_of_scope,out_of_scope,True,0.712675,1279,147,True,True,0,0,0.0
+318,ഹീറ്റർ ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.726017,1280,155,True,True,0,0,0.0
+319,વોશિંગ મશીન ચાલુ કરો,gujarati,device_control,device_control,True,0.696407,1281,152,True,True,0,0,0.0
+320,కూలర్ ఆన్ చేయి,telugu,device_control,device_control,True,0.789212,1280,155,True,True,0,0,0.0
+321,"ഹലോ, സഹായിയേ",malayalam,greeting,greeting,True,0.704313,1282,138,True,True,0,0,0.0
+322,கூலர் ஐ ஆன் செய்,tamil,device_control,device_control,True,0.901086,1280,155,True,True,0,0,0.0
+323,माइक्रोवेव चालू करो,hindi,device_control,device_control,True,0.723950,1281,150,True,True,0,0,0.0
+324,"નમસ્તે, શિક્ષક",gujarati,greeting,greeting,True,0.686689,1282,137,True,True,0,0,0.0
+325,விசிறி க்கு ரிப்பேர் பதிவு செய்,tamil,service,service,True,6.956706,1284,150,True,True,2,2,0.0
+326,માઇક્રોવેવ ચાલુ કરો,gujarati,device_control,device_control,True,3.234563,1283,150,True,True,1,1,0.0
+327,"ഹലോ, സർ",malayalam,greeting,greeting,True,0.657080,1279,138,True,True,0,0,0.0
+328,இசை பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.671811,1280,147,True,True,0,0,0.0
+329,লক চালু করুন,bengali,device_control,device_control,True,0.739593,1279,151,True,True,0,0,0.0
+330,स्रुक ??,hindi,out_of_scope,out_of_scope,True,0.706173,1279,146,True,True,0,0,0.0
+331,ટીવી ના નવા મોડેલ બતાવો,gujarati,service,service,True,0.696227,1283,145,True,True,0,0,0.0
+332,प्लग चालू करो,hindi,device_control,device_control,True,3.269017,1279,146,True,True,1,1,0.0
+333,హీటర్ ఆన్ చేయి,telugu,device_control,device_control,True,0.733374,1280,146,True,True,0,0,0.0
+334,प्यूरीफायर चालू करो,hindi,device_control,device_control,True,0.804267,1282,152,True,True,0,0,0.0
+335,"Hello, colleague",english,greeting,greeting,True,0.685235,1278,143,True,True,0,0,0.0
+336,টিভি এর amc প্ল্যান দেখান,bengali,service,service,True,0.803413,1284,145,True,True,0,0,0.0
+337,"হ্যালো, সবাই",bengali,greeting,greeting,True,0.686036,1278,138,True,True,0,0,0.0
+338,પંખો ના નવા મોડેલ બતાવો,gujarati,service,service,True,0.644676,1284,141,True,True,0,0,0.0
+339,"வணக்கம், ஆசிரியரே",tamil,greeting,greeting,True,0.922864,1280,138,True,True,0,0,0.0
+340,પ્રાક ??,gujarati,out_of_scope,out_of_scope,True,0.756984,1278,141,True,True,0,0,0.0
+341,"ഹലോ, മാഡം",malayalam,greeting,greeting,True,0.658535,1281,138,True,True,0,0,0.0
+342,গিজার চালু করুন,bengali,device_control,device_control,True,1.027767,1280,147,True,True,0,0,0.0
+343,"ನಮಸ್ಕಾರ, ಶಿಕ್ಷಕ",kannada,greeting,greeting,True,0.698267,1282,143,True,True,0,0,0.0
+344,ക്രിക്കറ്റ് കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,3.190670,1281,146,True,True,1,1,0.0
+345,వాషింగ్ మెషిన్ ఆన్ చేయి,telugu,device_control,device_control,True,0.874222,1283,156,True,True,0,0,0.0
+346,Show new fridge models,english,service,service,True,0.698826,1279,143,True,True,0,0,0.0
+347,"నమస్తే, స్నేహితుడా",telugu,greeting,greeting,True,0.863035,1282,143,True,True,0,0,0.0
+348,ವಾಷಿಂಗ್ ಮೆಷಿನ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,3.269744,1283,156,True,True,1,1,0.0
+349,സംഗീതം കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.770880,1282,147,True,True,0,0,0.0
+350,என் ஏசி ஐ பதிவு செய்,tamil,service,service,True,0.815059,1281,146,True,True,0,0,0.0
+351,ಫ್ಯಾನ್ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.674276,1283,143,True,True,0,0,0.0
+352,క్లుం,telugu,out_of_scope,out_of_scope,True,0.686265,1278,146,True,True,0,0,0.0
+353,मेरा पंखा रजिस्टर करो,hindi,service,service,True,0.656940,1280,143,True,True,0,0,0.0
+354,লাইট এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,12.151501,1285,145,True,True,3,3,0.0
+355,ಫ್ರಿಜ್ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.681584,1283,147,True,True,0,0,0.0
+356,விசிறி க்கு லாயல்டி பாயிண்ட்ஸ் பார்க்கவும்,tamil,service,service,True,0.661123,1290,145,True,True,0,0,0.0
+357,స్రాప్ %%,telugu,out_of_scope,out_of_scope,True,0.663723,1279,146,True,True,0,0,0.0
+358,திரைப்படங்கள் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.715412,1282,146,True,True,0,0,0.0
+359,"வணக்கம், மேலாளரே",tamil,greeting,greeting,True,0.777914,1282,138,True,True,0,0,0.0
+360,ક્રિકેટ વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.742160,1281,146,True,True,0,0,0.0
+361,"નમસ્તે, મેનેજર",gujarati,greeting,greeting,True,0.974849,1282,143,True,True,0,0,0.0
+362,"Hello, neighbour",english,greeting,greeting,True,0.647125,1278,138,True,True,0,0,0.0
+363,আমার লাইট রেজিস্টার করুন,bengali,service,service,True,0.757424,1281,146,True,True,0,0,0.0
+364,बल्ब चालू करो,hindi,device_control,device_control,True,3.187336,1280,155,True,True,1,1,0.0
+365,వ్రక్ ??,telugu,out_of_scope,out_of_scope,True,0.646880,1278,142,True,True,0,0,0.0
+366,ஹீட்டர் ஐ ஆன் செய்,tamil,device_control,device_control,True,0.782236,1280,155,True,True,0,0,0.0
+367,ক্যামেরা চালু করুন,bengali,device_control,device_control,True,3.152439,1280,150,True,True,1,1,0.0
+368,"Hello, guest",english,greeting,greeting,True,0.675049,1278,143,True,True,0,0,0.0
+369,"ನಮಸ್ಕಾರ, ಮ್ಯಾನೇಜರ್",kannada,greeting,greeting,True,0.655220,1284,138,True,True,0,0,0.0
+370,क्रिकेट के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.747870,1281,146,True,True,0,0,0.0
+371,पंखा के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.677041,1284,146,True,True,0,0,0.0
+372,మైక్రోవేవ్ ఆన్ చేయి,telugu,device_control,device_control,True,3.188582,1283,155,True,True,1,1,0.0
+373,Tell me about music,english,out_of_scope,out_of_scope,True,0.660550,1279,141,True,True,0,0,0.0
+374,Turn on the heater,english,device_control,device_control,True,0.951591,1279,150,True,True,0,0,0.0
+375,ಪ್ರಯಾಣ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.871445,1281,142,True,True,0,0,0.0
+376,ప్లగ్ ఆన్ చేయి,telugu,device_control,device_control,True,1.029663,1280,151,True,True,0,0,0.0
+377,संगीत के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.675634,1281,147,True,True,0,0,0.0
+378,પ્લગ ચાલુ કરો,gujarati,device_control,device_control,True,0.763530,1280,155,True,True,0,0,0.0
+379,"નમસ્તે, મિત્રો",gujarati,greeting,greeting,True,0.848374,1282,137,True,True,0,0,0.0
+380,"నమస్తే, అన్నా",telugu,greeting,greeting,True,0.691235,1281,143,True,True,0,0,0.0
+381,വാഷിംഗ് മെഷീൻ ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.697795,1283,156,True,True,0,0,0.0
+382,Tell me about movies,english,out_of_scope,out_of_scope,True,0.698207,1279,147,True,True,0,0,0.0
+383,પ્યુરીફાયર ચાલુ કરો,gujarati,device_control,device_control,True,0.813786,1284,151,True,True,0,0,0.0
+384,டிவி புதிய மாடல்கள் காட்டுங்கள்,tamil,service,service,True,0.846781,1283,142,True,True,0,0,0.0
+385,পাখা এর amc প্ল্যান দেখান,bengali,service,service,True,4.165071,1284,150,True,True,1,1,0.0
+386,"ഹലോ, മിത്രമേ",malayalam,greeting,greeting,True,0.671053,1281,138,True,True,0,0,0.0
+387,"ನಮಸ್ಕಾರ, ಅತಿಥಿ",kannada,greeting,greeting,True,0.744448,1283,137,True,True,0,0,0.0
+388,સંગીત વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.736867,1281,141,True,True,0,0,0.0
+389,ফ্রিজ এর নতুন মডেল দেখান,bengali,service,service,True,0.658772,1283,147,True,True,0,0,0.0
+390,প্লক ??,bengali,out_of_scope,out_of_scope,True,0.922814,1278,146,True,True,0,0,0.0
+391,"வணக்கம், விருந்தினரே",tamil,greeting,greeting,True,0.759637,1282,143,True,True,0,0,0.0
+392,സിനിമകൾ കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.725730,1281,147,True,True,0,0,0.0
+393,ক্রুম,bengali,out_of_scope,out_of_scope,True,0.701948,1277,147,True,True,0,0,0.0
+394,બલ્બ ચાલુ કરો,gujarati,device_control,device_control,True,0.760051,1281,155,True,True,0,0,0.0
+395,പുസ്തകങ്ങൾ കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.650838,1282,146,True,True,0,0,0.0
+396,"नमस्ते, बहन",hindi,greeting,greeting,True,0.654979,1278,143,True,True,0,0,0.0
+397,फ़िल्में के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.686705,1282,147,True,True,0,0,0.0
+398,एसी बंद करो,hindi,device_control,device_control,True,0.668456,1279,151,True,True,0,0,0.0
+399,"నమస్తే, అక్కా",telugu,greeting,greeting,True,0.995193,1281,142,True,True,0,0,0.0
+400,"ನಮಸ್ಕಾರ, ಪಕ್ಕದವರು",kannada,greeting,greeting,True,0.730384,1284,142,True,True,0,0,0.0
+401,"ഹലോ, അണ്ണാ",malayalam,greeting,greeting,True,0.684863,1281,138,True,True,0,0,0.0
+402,"नमस्ते, साथी",hindi,greeting,greeting,True,0.653228,1278,143,True,True,0,0,0.0
+403,ફ્રિજ ના amc પ્લાન બતાવો,gujarati,service,service,True,0.729742,1285,153,True,True,0,0,0.0
+404,ಫ್ಯಾನ್ ಗೆ ಲಾಯಲ್ಟಿ ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ,kannada,service,service,True,0.736331,1290,151,True,True,0,0,0.0
+405,"হ্যালো, সহায়ক",bengali,greeting,greeting,True,0.951886,1279,138,True,True,0,0,0.0
+406,ಲೈಟ್ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.709653,1282,148,True,True,0,0,0.0
+407,ফ্রিজ এর amc প্ল্যান দেখান,bengali,service,service,True,0.766698,1285,148,True,True,0,0,0.0
+408,"Hello, partner",english,greeting,greeting,True,0.676546,1278,142,True,True,0,0,0.0
+409,किताबें के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.756420,1282,146,True,True,0,0,0.0
+410,"Hello, customer",english,greeting,greeting,True,0.823489,1278,138,True,True,0,0,0.0
+411,ಆಹಾರ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.847243,1280,146,True,True,0,0,0.0
+412,ಆರೋಗ್ಯ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.877415,1280,141,True,True,0,0,0.0
+413,"ഹലോ, ചേച്ചി",malayalam,greeting,greeting,True,0.645396,1280,137,True,True,0,0,0.0
+414,ಫ್ರಿಜ್ ಗೆ ಲಾಯಲ್ಟಿ ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ,kannada,service,service,True,0.742715,1290,151,True,True,0,0,0.0
+415,മൈക്രോവേവ് ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.707118,1282,155,True,True,0,0,0.0
+416,"ഹലോ, സഹപ്രവർത്തകാ",malayalam,greeting,greeting,True,0.786776,1283,143,True,True,0,0,0.0
+417,"નમસ્કાર, મિત્ર",gujarati,greeting,greeting,True,0.658131,1281,143,True,True,0,0,0.0
+418,પંખો માટે લોયલ્ટી પોઇન્ટ્સ ચેક કરો,gujarati,service,service,True,0.666995,1288,150,True,True,0,0,0.0
+419,ફિલ્મો વિશે કહો,gujarati,out_of_scope,out_of_scope,True,3.960390,1280,142,True,True,2,2,0.0
+420,স্নাপ %%,bengali,out_of_scope,out_of_scope,True,0.665931,1279,142,True,True,0,0,0.0
+421,ஃபிரிட்ஜ் க்கு ரிப்பேர் பதிவு செய்,tamil,service,service,True,0.667020,1285,145,True,True,0,0,0.0
+422,Turn on the washing machine,english,device_control,device_control,True,1.837256,1280,147,True,True,1,1,0.0
+423,வாஷிங் மெஷின் ஐ ஆன் செய்,tamil,device_control,device_control,True,5.404765,1284,156,True,True,2,2,0.0
+424,പ്ലഗ് ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,0.698772,1279,153,True,True,0,0,0.0
+425,"నమస్తే, సహచరా",telugu,greeting,greeting,True,0.714248,1282,143,True,True,0,0,0.0
+426,એસી બંધ કરો,gujarati,device_control,device_control,True,3.459349,1279,151,True,True,1,1,0.0
+427,"হ্যালো, স্যার",bengali,greeting,greeting,True,0.640134,1278,138,True,True,0,0,0.0
+428,"नमस्ते, गुरुजी",hindi,greeting,greeting,True,0.721174,1279,138,True,True,0,0,0.0
+429,কুলার চালু করুন,bengali,device_control,device_control,True,0.862403,1279,155,True,True,0,0,0.0
+430,ಮೈಕ್ರೋವೇವ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.882102,1282,150,True,True,0,0,0.0
+431,പ്യൂരിഫയർ ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,3.214683,1282,147,True,True,1,1,0.0
+432,Turn on the microwave,english,device_control,device_control,True,0.859804,1279,150,True,True,0,0,0.0
+433,Show new light models,english,service,service,True,0.762001,1279,148,True,True,0,0,0.0
+434,"ഹലോ, അധ്യാപകനേ",malayalam,greeting,greeting,True,0.659302,1282,143,True,True,0,0,0.0
+435,પુસ્તકો વિશે કહો,gujarati,out_of_scope,out_of_scope,True,1.840257,1281,142,True,True,1,1,0.0
+436,আমার লক রেজিস্টার করুন,bengali,service,service,True,0.724503,1280,141,True,True,0,0,0.0
+437,"ನಮಸ್ಕಾರ, ಮಿತ್ರರೇ",kannada,greeting,greeting,True,0.753790,1283,138,True,True,0,0,0.0
+438,Tell me about books,english,out_of_scope,out_of_scope,True,1.725435,1279,109,True,True,1,1,0.0
+439,గీజర్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,3.944078,1285,144,True,True,2,2,0.0
+440,క్రికెట్ గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.755732,1280,142,True,True,0,0,0.0
+441,ബൾബ് ഓൺ ചെയ്യുക,malayalam,device_control,device_control,True,8.376437,1280,151,True,True,2,2,0.0
+442,ప్యూరిఫయర్ ఆన్ చేయి,telugu,device_control,device_control,True,0.713457,1283,151,True,True,0,0,0.0
+443,"வணக்கம், அயல்வாசியே",tamil,greeting,greeting,True,0.749285,1283,138,True,True,0,0,0.0
+444,"ഹലോ, മാനേജരേ",malayalam,greeting,greeting,True,0.736754,1281,138,True,True,0,0,0.0
+445,"ಹಲೋ, ಸ್ನೇಹಿತ",kannada,greeting,greeting,True,1.302646,1279,138,True,True,0,0,0.0
+446,મુસાફરી વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.732559,1281,146,True,True,0,0,0.0
+447,ಕುಟುಂಬ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.853823,1280,142,True,True,0,0,0.0
+448,"నమస్తే, అధ్యాపకుడా",telugu,greeting,greeting,True,0.646473,1283,138,True,True,0,0,0.0
+449,ખોરાક વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.935575,1280,147,True,True,0,0,0.0
+450,ভ্লোক ??,bengali,out_of_scope,out_of_scope,True,0.834588,1278,146,True,True,0,0,0.0
+451,"નમસ્કાર, ટીમ",gujarati,greeting,greeting,True,0.685836,1280,143,True,True,0,0,0.0
+452,मेरा फ्रिज रजिस्टर करो,hindi,service,service,True,0.685881,1279,149,True,True,0,0,0.0
+453,కెమెరా కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.940922,1285,149,True,True,0,0,0.0
+454,হিটার চালু করুন,bengali,device_control,device_control,True,1.885459,1279,151,True,True,1,1,0.0
+455,"નમસ્કાર, બધા",gujarati,greeting,greeting,True,0.673418,1280,143,True,True,0,0,0.0
+456,"नमस्ते, प्रबंधक",hindi,greeting,greeting,True,0.899431,1278,138,True,True,0,0,0.0
+457,ওয়াশিং মেশিন চালু করুন,bengali,device_control,device_control,True,0.786879,1280,151,True,True,0,0,0.0
+458,புத்தகங்கள் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.708236,1281,142,True,True,0,0,0.0
+459,బల్బ్ ఆన్ చేయి,telugu,device_control,device_control,True,0.748538,1281,155,True,True,0,0,0.0
+460,फ्रिज के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.709054,1284,143,True,True,0,0,0.0
+461,Turn on the plug,english,device_control,device_control,True,3.916465,1279,146,True,True,2,2,0.0
+462,ಶಾಲೆ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.681478,1280,142,True,True,0,0,0.0
+463,ಪ್ಲಗ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.694823,1280,148,True,True,0,0,0.0
+464,விசிறி க்கு amc திட்டங்கள் காட்டுங்கள்,tamil,service,service,True,5.459594,1285,151,True,True,2,2,0.0
+465,"Hello, manager",english,greeting,greeting,True,0.798017,1278,143,True,True,0,0,0.0
+466,ಪ್ಯೂರಿಫೈಯರ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.722320,1282,156,True,True,0,0,0.0
+467,ক্রিকেট সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.722985,1280,147,True,True,0,0,0.0
+468,"નમસ્કાર, સહાયક",gujarati,greeting,greeting,True,1.654468,1281,138,True,True,0,0,0.0
+469,பயணம் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.962375,1281,142,True,True,0,0,0.0
+470,உணவு பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.677468,1281,146,True,True,0,0,0.0
+471,આરોગ્ય વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.874748,1281,146,True,True,0,0,0.0
+472,પરિવાર વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.929680,1280,146,True,True,0,0,0.0
+473,"ഹലോ, അതിഥിയേ",malayalam,greeting,greeting,True,0.843733,1281,138,True,True,0,0,0.0
+474,"হ্যালো, ম্যাডাম",bengali,greeting,greeting,True,0.687621,1280,138,True,True,0,0,0.0
+475,என் டிவி ஐ பதிவு செய்,tamil,service,service,True,0.674378,1280,148,True,True,0,0,0.0
+476,కూలర్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.967605,1284,143,True,True,0,0,0.0
+477,ಎಸಿ ಗೆ amc ಯೋಜನೆಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,31.521722,1284,151,True,True,6,6,0.0
+478,मेरा लाइट रजिस्टर करो,hindi,service,service,True,0.662686,1279,144,True,True,0,0,0.0
+479,సంగీతం గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,1.832949,1280,142,True,True,1,1,0.0
+480,टीवी बंद करो,hindi,device_control,device_control,True,5.794717,1278,151,True,True,2,2,0.0
+481,"ಹಲೋ, ತಂಡ",kannada,greeting,greeting,True,0.654665,1279,138,True,True,0,0,0.0
+482,టీవీ amc ప్లాన్‌లు చూపించు,telugu,service,service,True,0.833646,1284,148,True,True,0,0,0.0
+483,"Hello, buddy",english,greeting,greeting,True,0.831333,1278,138,True,True,0,0,0.0
+484,Book a repair for fridge,english,service,service,True,0.777267,1280,152,True,True,0,0,0.0
+485,ಕಚೇರಿ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.653380,1281,142,True,True,0,0,0.0
+486,"হ্যালো, সহকর্মী",bengali,greeting,greeting,True,0.748444,1279,137,True,True,0,0,0.0
+487,Tell me about travel,english,out_of_scope,out_of_scope,True,0.685106,1279,147,True,True,0,0,0.0
+488,ટીવી બંધ કરો,gujarati,device_control,device_control,True,0.769332,1279,146,True,True,0,0,0.0
+489,"হ্যালো, পড়শি",bengali,greeting,greeting,True,0.643405,1279,138,True,True,0,0,0.0
+490,શાળા વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.696262,1279,147,True,True,0,0,0.0
+491,ஆரோக்கியம் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.812242,1282,147,True,True,0,0,0.0
+492,மைக்ரோவேவ் ஐ ஆன் செய்,tamil,device_control,device_control,True,0.993574,1282,155,True,True,0,0,0.0
+493,ఏసీ ఆఫ్ చేయి,telugu,device_control,device_control,True,0.694413,1280,155,True,True,0,0,0.0
+494,"வணக்கம், நண்பர்களே",tamil,greeting,greeting,True,0.773144,1280,138,True,True,0,0,0.0
+495,ಟಿವಿ ಗೆ amc ಯೋಜನೆಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,13.304283,1285,153,True,True,3,3,0.0
+496,"నమస్తే, మేనేజర్",telugu,greeting,greeting,True,0.658309,1281,143,True,True,0,0,0.0
+497,ಲೈಟ್ ಗೆ ಲಾಯಲ್ಟಿ ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ,kannada,service,service,True,0.664099,1289,149,True,True,0,0,0.0
+498,യാത്ര കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,3.655205,1279,146,True,True,1,1,0.0
+499,লক এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,0.713450,1286,154,True,True,0,0,0.0
+500,"નમસ્કાર, સર",gujarati,greeting,greeting,True,0.785709,1280,138,True,True,0,0,0.0
+501,എസി ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,11.545862,1279,150,True,True,3,3,0.0
+502,সঙ্গীত সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.808684,1279,141,True,True,0,0,0.0
+503,"ஹலோ, நண்பரே",tamil,greeting,greeting,True,0.649643,1280,138,True,True,0,0,0.0
+504,ઓફિસ વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.762860,1281,141,True,True,0,0,0.0
+505,ಹಬ್ಬಗಳು ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.822320,1281,146,True,True,0,0,0.0
+506,ப்ளக் ஐ ஆன் செய்,tamil,device_control,device_control,True,3.470422,1281,155,True,True,1,1,0.0
+507,ನನ್ನ ಲಾಕ್ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,0.953490,1282,148,True,True,0,0,0.0
+508,মাইক্রোওয়েভ চালু করুন,bengali,device_control,device_control,True,0.764328,1282,151,True,True,0,0,0.0
+509,"ಹಲೋ, ಎಲ್ಲರೂ",kannada,greeting,greeting,True,0.711459,1279,138,True,True,0,0,0.0
+510,லைட் க்கு ரிப்பேர் பதிவு செய்,tamil,service,service,True,3.759439,1283,148,True,True,1,1,0.0
+511,హీటర్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.765249,1284,148,True,True,0,0,0.0
+512,আমার গিজার রেজিস্টার করুন,bengali,service,service,True,0.877030,1282,149,True,True,0,0,0.0
+513,ಲಾಕ್ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.912605,1281,151,True,True,0,0,0.0
+514,"ಹಲೋ, ಸಹಾಯಕ",kannada,greeting,greeting,True,0.755870,1279,137,True,True,0,0,0.0
+515,"నమస్తే, అతిథి",telugu,greeting,greeting,True,1.028316,1281,142,True,True,0,0,0.0
+516,"হ্যালো, অতিথি",bengali,greeting,greeting,True,0.797673,1278,137,True,True,0,0,0.0
+517,"నమస్తే, పక్కింటివాడా",telugu,greeting,greeting,True,0.735645,1284,143,True,True,0,0,0.0
+518,পাখা এর জন্য রিপেয়ার বুক করুন,bengali,service,service,True,1.609121,1284,150,True,True,0,0,0.0
+519,குடும்பம் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.732450,1280,146,True,True,0,0,0.0
+520,"नमस्ते, मेहमान",hindi,greeting,greeting,True,0.918494,1278,142,True,True,0,0,0.0
+521,"నమస్తే, మిత్రులారా",telugu,greeting,greeting,True,0.784288,1284,142,True,True,0,0,0.0
+522,ಫ್ಯಾನ್ ಗೆ amc ಯೋಜನೆಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.720718,1285,148,True,True,0,0,0.0
+523,প্লাগ চালু করুন,bengali,device_control,device_control,True,0.754509,1280,155,True,True,0,0,0.0
+524,ഭക്ഷണം കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.863433,1281,146,True,True,0,0,0.0
+525,লাইট এর নতুন মডেল দেখান,bengali,service,service,True,3.241118,1281,142,True,True,1,1,0.0
+526,ఫ్యాన్ amc ప్లాన్‌లు చూపించు,telugu,service,service,True,0.741941,1285,144,True,True,0,0,0.0
+527,ಲಾಕ್ ಗೆ ಲಾಯಲ್ಟಿ ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ,kannada,service,out_of_scope,False,0.831510,1288,142,True,True,0,0,0.0
+528,Book a repair for light,english,service,service,True,0.779673,1280,148,True,True,0,0,0.0
+529,Show AMC plans for fridge,english,service,service,True,0.706849,1280,145,True,True,0,0,0.0
+530,Register my AC,english,service,service,True,0.789279,1278,148,True,True,0,0,0.0
+531,பள்ளி பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.877306,1280,146,True,True,0,0,0.0
+532,"ഹലോ, അയൽക്കാരാ",malayalam,greeting,greeting,True,1.518217,1282,138,True,True,0,0,0.0
+533,લાઇટ ના amc પ્લાન બતાવો,gujarati,service,service,True,0.857789,1284,149,True,True,0,0,0.0
+534,టీవీ ఆఫ్ చేయి,telugu,device_control,device_control,True,6.922895,1280,155,True,True,2,2,0.0
+535,লাইট এর amc প্ল্যান দেখান,bengali,service,service,True,0.960831,1283,149,True,True,0,0,0.0
+536,ಗೀಸರ್ ಗೆ ಲಾಯಲ್ಟಿ ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ,kannada,service,service,True,0.723333,1290,151,True,True,0,0,0.0
+537,அலுவலகம் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.962863,1283,147,True,True,0,0,0.0
+538,ఫ్యాన్ కొత్త మోడళ్లను చూపించు,telugu,service,service,True,0.767454,1284,141,True,True,0,0,0.0
+539,ఫ్యాన్ కోసం లాయల్టీ పాయింట్లు చెక్ చేయి,telugu,service,service,True,0.853664,1288,143,True,True,0,0,0.0
+540,ઉત્સવો વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.937845,1282,146,True,True,0,0,0.0
+541,"హలో, మిత్రమా",telugu,greeting,greeting,True,0.814425,1281,138,True,True,0,0,0.0
+542,ആരോഗ്യം കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.671296,1282,146,True,True,0,0,0.0
+543,ಫ್ಯಾನ್ ಗೆ ರಿಪೇರಿ ಬುಕ್ ಮಾಡಿ,kannada,service,service,True,0.675620,1286,143,True,True,0,0,0.0
+544,"ഹലോ, സുഹൃത്തുക്കളേ",malayalam,greeting,greeting,True,0.783871,1284,138,True,True,0,0,0.0
+545,"નમસ્કાર, મેડમ",gujarati,greeting,greeting,True,0.663154,1281,143,True,True,0,0,0.0
+546,সিনেমা সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.767940,1280,142,True,True,0,0,0.0
+547,પંખો બંધ કરો,gujarati,device_control,device_control,True,0.666393,1280,146,True,True,0,0,0.0
+548,ಫ್ರಿಜ್ ಗೆ amc ಯೋಜನೆಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.757091,1285,156,True,True,0,0,0.0
+549,ರಾಜಕೀಯ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.813700,1280,147,True,True,0,0,0.0
+550,ఫ్యాన్ ఆఫ్ చేయి,telugu,device_control,device_control,True,1.572978,1281,155,True,True,0,0,0.0
+551,திருவிழாக்கள் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.773347,1282,147,True,True,0,0,0.0
+552,എന്റെ ടിവി രജിസ്റ്റർ ചെയ്യുക,malayalam,service,service,True,3.619868,1281,148,True,True,1,1,0.0
+553,వాషింగ్ మెషిన్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.753284,1287,144,True,True,0,0,0.0
+554,पंखा बंद करो,hindi,device_control,device_control,True,0.825001,1279,146,True,True,0,0,0.0
+555,Tell me about food,english,out_of_scope,out_of_scope,True,1.106371,1279,141,True,True,0,0,0.0
+556,পিউরিফায়ার চালু করুন,bengali,device_control,device_control,True,0.858448,1283,156,True,True,0,0,0.0
+557,ಬಲ್ಬ್ ಆನ್ ಮಾಡಿ,kannada,device_control,device_control,True,1.251125,1279,155,True,True,0,0,0.0
+558,यात्रा के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.695018,1280,141,True,True,0,0,0.0
+559,"ಹಲೋ, ಸರ್",kannada,greeting,greeting,True,0.748919,1279,138,True,True,0,0,0.0
+560,அரசியல் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.844496,1282,142,True,True,0,0,0.0
+561,પંખો માટે રિપેર બુક કરો,gujarati,service,service,True,1.598600,1284,148,True,True,0,0,0.0
+562,Turn on the purifier,english,device_control,device_control,True,0.902049,1279,147,True,True,0,0,0.0
+563,"হ্যালো, সঙ্গী",bengali,greeting,greeting,True,0.912276,1278,138,True,True,0,0,0.0
+564,"ஹலோ, அணி",tamil,greeting,greeting,True,0.670213,1279,138,True,True,0,0,0.0
+565,ಇತಿಹಾಸ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.676225,1280,147,True,True,0,0,0.0
+566,રાજકારણ વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.759659,1280,142,True,True,0,0,0.0
+567,"नमस्ते, पड़ोसी",hindi,greeting,greeting,True,0.730801,1278,143,True,True,0,0,0.0
+568,ವಿಜ್ಞಾನ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.557563,1279,109,True,True,0,0,0.0
+569,ઇતિહાસ વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.876993,1280,141,True,True,0,0,0.0
+570,বাল্ব চালু করুন,bengali,device_control,device_control,True,23.727417,1279,151,True,True,5,5,0.0
+571,"नमस्ते, साथियों",hindi,greeting,greeting,True,0.714806,1278,143,True,True,0,0,0.0
+572,"హలో, జట్టు",telugu,greeting,greeting,True,0.930773,1279,138,True,True,0,0,0.0
+573,"হ্যালো, শিক্ষক",bengali,greeting,greeting,True,0.673353,1278,138,True,True,0,0,0.0
+574,ಹವಾಮಾನ ಬಗ್ಗೆ ಹೇಳಿ,kannada,out_of_scope,out_of_scope,True,0.700724,1280,141,True,True,0,0,0.0
+575,ఫ్రిజ్ ఆఫ్ చేయి,telugu,device_control,device_control,True,0.715857,1281,151,True,True,0,0,0.0
+576,"ஹலோ, அனைவரும்",tamil,greeting,greeting,True,0.818698,1279,138,True,True,0,0,0.0
+577,లైట్ ఆఫ్ చేయి,telugu,device_control,device_control,True,3.987606,1280,150,True,True,1,1,0.0
+578,"ஹலோ, உதவியாளரே",tamil,greeting,greeting,True,1.105545,1281,138,True,True,0,0,0.0
+579,"হ্যালো, ম্যানেজার",bengali,greeting,greeting,True,0.663132,1278,143,True,True,0,0,0.0
+580,"ಹಲೋ, ಮ್ಯಾಡಮ್",kannada,greeting,greeting,True,0.654763,1281,138,True,True,0,0,0.0
+581,ನನ್ನ ಗೀಸರ್ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,3.249362,1283,142,True,True,1,1,0.0
+582,வரலாறு பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.850832,1281,141,True,True,0,0,0.0
+583,ടിവി ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,4.222742,1279,155,True,True,1,1,0.0
+584,ફ્રિજ બંધ કરો,gujarati,device_control,device_control,True,0.758912,1280,147,True,True,0,0,0.0
+585,ફ્રિજ માટે લોયલ્ટી પોઇન્ટ્સ ચેક કરો,gujarati,service,service,True,0.860674,1288,151,True,True,0,0,0.0
+586,গিজার এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,0.679959,1287,148,True,True,0,0,0.0
+587,ఫ్రిజ్ కొత్త మోడళ్లను చూపించు,telugu,service,service,True,0.651361,1284,142,True,True,0,0,0.0
+588,பியூரிஃபையர் ஐ ஆன் செய்,tamil,device_control,device_control,True,0.771487,1285,156,True,True,0,0,0.0
+589,বই সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.936227,1279,142,True,True,0,0,0.0
+590,এসি বন্ধ করুন,bengali,device_control,device_control,True,0.915946,1279,155,True,True,0,0,0.0
+591,વિજ્ઞાન વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.787809,1282,146,True,True,0,0,0.0
+592,Turn on the bulb,english,device_control,device_control,True,0.677881,1279,150,True,True,0,0,0.0
+593,"નમસ્કાર, સાથી",gujarati,greeting,greeting,True,0.896438,1280,138,True,True,0,0,0.0
+594,"નમસ્કાર, ભાઈ",gujarati,greeting,greeting,True,0.667032,1280,138,True,True,0,0,0.0
+595,లాక్ ఆఫ్ చేయి,telugu,device_control,service,False,0.811497,1279,139,True,True,0,0,0.0
+596,Show new air fryer models,english,service,service,True,1.171439,1280,149,True,True,0,0,0.0
+597,Show AMC plans for light,english,service,service,True,0.749872,1280,149,True,True,0,0,0.0
+598,ক্যামেরা এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,2.144986,1287,149,True,True,0,0,0.0
+599,લાઇટ બંધ કરો,gujarati,device_control,device_control,True,0.884690,1279,155,True,True,0,0,0.0
+600,"സുപ്രഭാതം, സുഹൃത്തേ",malayalam,greeting,greeting,True,0.731031,1282,138,True,True,0,0,0.0
+601,ಕ್ರಿಕೆಟ್ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.833656,1281,147,True,True,0,0,0.0
+602,കുടുംബം കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,1.241608,1280,142,True,True,0,0,0.0
+603,ફ્રિજ ના નવા મોડેલ બતાવો,gujarati,service,service,True,0.713817,1284,147,True,True,0,0,0.0
+604,खाना के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.915096,1280,147,True,True,0,0,0.0
+605,"ಹಲೋ, ಮಿತ್ರ",kannada,greeting,greeting,True,0.738485,1280,138,True,True,0,0,0.0
+606,பல்பு ஐ ஆன் செய்,tamil,device_control,device_control,True,11.890612,1281,155,True,True,3,3,0.0
+607,ಲೈಟ್ ಗೆ amc ಯೋಜನೆಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.826833,1284,153,True,True,0,0,0.0
+608,ஏசி ஐ ஆஃப் செய்,tamil,device_control,device_control,True,0.770835,1281,150,True,True,0,0,0.0
+609,ફ્રિજ માટે રિપેર બુક કરો,gujarati,service,service,True,0.827470,1284,144,True,True,0,0,0.0
+610,લોક બંધ કરો,gujarati,device_control,device_control,True,3.513750,1279,153,True,True,1,1,0.0
+611,ಸಂಗೀತ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.755655,1280,141,True,True,0,0,0.0
+612,હવામાન વિશે કહો,gujarati,out_of_scope,out_of_scope,True,0.745516,1281,146,True,True,0,0,0.0
+613,"ಹಲೋ, ಅಣ್ಣ",kannada,greeting,greeting,True,1.071112,1280,138,True,True,0,0,0.0
+614,ഫാൻ ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,7.842823,1279,151,True,True,2,2,0.0
+615,லாக் க்கு ரிப்பேர் பதிவு செய்,tamil,service,service,True,1.050609,1283,143,True,True,0,0,0.0
+616,கீசர் க்கு ரிப்பேர் பதிவு செய்,tamil,service,service,True,0.766232,1284,146,True,True,0,0,0.0
+617,"ஹலோ, சார்",tamil,greeting,greeting,True,0.678418,1279,138,True,True,0,0,0.0
+618,"హలో, అందరికీ",telugu,greeting,greeting,True,0.631263,1280,138,True,True,0,0,0.0
+619,டிவி ஐ ஆஃப் செய்,tamil,device_control,device_control,True,0.840103,1281,150,True,True,0,0,0.0
+620,मेरा लॉक रजिस्टर करो,hindi,service,service,True,0.742177,1279,144,True,True,0,0,0.0
+621,फ्रिज बंद करो,hindi,device_control,device_control,True,0.685907,1279,156,True,True,0,0,0.0
+622,ક્રિકેટ સમજાવો,gujarati,out_of_scope,out_of_scope,True,0.694552,1280,142,True,True,0,0,0.0
+623,గీజర్ ఆఫ్ చేయి,telugu,device_control,service,False,0.843226,1281,142,True,True,0,0,0.0
+624,स्वास्थ्य के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.824784,1280,146,True,True,0,0,0.0
+625,Check loyalty points for TV,english,service,service,True,1.012330,1280,148,True,True,0,0,0.0
+626,அறிவியல் பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,0.834431,1281,146,True,True,0,0,0.0
+627,पंखा ke AMC प्लान दिखाओ,hindi,service,service,True,0.668525,1282,148,True,True,0,0,0.0
+628,Show AMC plans for air fryer,english,service,service,True,0.676916,1281,145,True,True,0,0,0.0
+629,ടിവിയ്ക്ക് ലോയൽറ്റി പോയിന്റുകൾ പരിശോധിക്കുക,malayalam,service,service,True,0.688348,1287,150,True,True,0,0,0.0
+630,ગીઝર બંધ કરો,gujarati,device_control,device_control,True,0.932761,1279,151,True,True,0,0,0.0
+631,लाइट बंद करो,hindi,device_control,device_control,True,18.830451,1278,146,True,True,4,4,0.0
+632,টিভি বন্ধ করুন,bengali,device_control,device_control,True,1.079540,1279,150,True,True,0,0,0.0
+633,સંગીત સમજાવો,gujarati,out_of_scope,out_of_scope,True,0.854485,1280,142,True,True,0,0,0.0
+634,ഫ്രിഡ്ജ് ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,0.765088,1281,156,True,True,0,0,0.0
+635,ನನ್ನ ಕ್ಯಾಮೆರಾ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,0.737116,1281,148,True,True,0,0,0.0
+636,സ്കൂൾ കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,1.016306,1281,147,True,True,0,0,0.0
+637,"नमस्कार, दोस्त",hindi,greeting,greeting,True,0.689201,1278,138,True,True,0,0,0.0
+638,Show AMC plans for geyser,english,service,service,True,0.735653,1281,145,True,True,0,0,0.0
+639,टीवी के नए मॉडल दिखाओ,hindi,service,service,True,0.870997,1281,144,True,True,0,0,0.0
+640,लॉक बंद करो,hindi,device_control,device_control,True,0.747429,1278,146,True,True,0,0,0.0
+641,ভ্রমণ সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.678363,1280,142,True,True,0,0,0.0
+642,"ஹலோ, மேடம்",tamil,greeting,greeting,True,0.782669,1280,143,True,True,0,0,0.0
+643,ஃபிரிட்ஜ் க்கு லாயல்டி பாயிண்ட்ஸ் பார்க்கவும்,tamil,service,service,True,0.843490,1291,146,True,True,0,0,0.0
+644,லைட் க்கு லாயல்டி பாயிண்ட்ஸ் பார்க்கவும்,tamil,service,service,True,0.660827,1289,143,True,True,0,0,0.0
+645,લાઇટ ના નવા મોડેલ બતાવો,gujarati,service,service,True,0.772413,1283,143,True,True,0,0,0.0
+646,లైట్ కొత్త మోడళ్లను చూపించు,telugu,service,service,True,0.763122,1283,147,True,True,0,0,0.0
+647,ಚಿತ್ರಗಳು ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.679068,1280,146,True,True,0,0,0.0
+648,నా లైట్ ను రిజిస్టర్ చేయి,telugu,service,service,True,0.732970,1284,148,True,True,0,0,0.0
+649,परिवार के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.858069,1280,141,True,True,0,0,0.0
+650,விசிறி ஐ ஆஃப் செய்,tamil,device_control,device_control,True,0.906734,1282,155,True,True,0,0,0.0
+651,సినిమాలు గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.747997,1280,146,True,True,0,0,0.0
+652,Turn off the AC,english,device_control,device_control,True,0.755292,1279,150,True,True,0,0,0.0
+653,పుస్తకాలు గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,1.553366,1280,141,True,True,0,0,0.0
+654,"ஹலோ, தோழரே",tamil,greeting,greeting,True,0.723245,1281,143,True,True,0,0,0.0
+655,എന്റെ ഫാൻ രജിസ്റ്റർ ചെയ്യുക,malayalam,service,service,True,0.735420,1281,151,True,True,0,0,0.0
+656,"സുപ്രഭാതം, ടീം",malayalam,greeting,greeting,True,0.702385,1281,137,True,True,0,0,0.0
+657,पंखा के नए मॉडल दिखाओ,hindi,service,service,True,0.747159,1282,146,True,True,0,0,0.0
+658,"ஹலோ, அண்ணா",tamil,greeting,greeting,True,0.689562,1280,138,True,True,0,0,0.0
+659,ಎಸಿ ಆಫ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.870643,1279,153,True,True,0,0,0.0
+660,કેમેરા બંધ કરો,gujarati,device_control,device_control,True,0.762319,1279,146,True,True,0,0,0.0
+661,स्कूल के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,1.473609,1280,141,True,True,0,0,0.0
+662,ഓഫീസ് കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.886573,1281,146,True,True,0,0,0.0
+663,Register my TV,english,service,service,True,0.744378,1278,148,True,True,0,0,0.0
+664,કૂલર બંધ કરો,gujarati,device_control,device_control,True,3.661978,1280,151,True,True,1,1,0.0
+665,എന്റെ ഫ്രിഡ്ജ് രജിസ്റ്റർ ചെയ്യുക,malayalam,service,service,True,0.717929,1283,144,True,True,0,0,0.0
+666,"ಹಲೋ, ಅಕ್ಕ",kannada,greeting,greeting,True,0.838562,1280,138,True,True,0,0,0.0
+667,লক এর নতুন মডেল দেখান,bengali,service,service,True,7.449107,1282,147,True,True,2,2,0.0
+668,લાઇટ માટે રિપેર બુક કરો,gujarati,service,service,True,0.850243,1283,141,True,True,0,0,0.0
+669,আমার ক্যামেরা রেজিস্টার করুন,bengali,service,service,True,0.949999,1280,144,True,True,0,0,0.0
+670,ಟಿವಿ ಆಫ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.872304,1280,151,True,True,0,0,0.0
+671,"ஹலோ, அக்கா",tamil,greeting,greeting,True,0.675922,1280,138,True,True,0,0,0.0
+672,ফ্রিজ এর জন্য রিপেয়ার বুক করুন,bengali,service,service,True,0.766472,1285,152,True,True,0,0,0.0
+673,கேமரா க்கு ரிப்பேர் பதிவு செய்,tamil,service,service,True,73.019332,1284,143,True,True,11,11,0.0
+674,"નમસ્કાર, બહેન",gujarati,greeting,greeting,True,0.805002,1281,138,True,True,0,0,0.0
+675,లాక్ కొత్త మోడళ్లను చూపించు,telugu,service,service,True,0.698782,1282,147,True,True,0,0,0.0
+676,Turn off the TV,english,device_control,device_control,True,0.847567,1279,146,True,True,0,0,0.0
+677,"സുപ്രഭാതം, എല്ലാവരും",malayalam,greeting,greeting,True,0.675255,1281,137,True,True,0,0,0.0
+678,కెమెరా ఆఫ్ చేయి,telugu,device_control,device_control,True,0.785537,1281,155,True,True,0,0,0.0
+679,আমার কুলার রেজিস্টার করুন,bengali,service,service,True,0.692195,1281,148,True,True,0,0,0.0
+680,Turn off the fan,english,device_control,device_control,True,1.551176,1279,151,True,True,0,0,0.0
+681,Tell me about health,english,out_of_scope,out_of_scope,True,0.795000,1279,147,True,True,0,0,0.0
+682,ಪುಸ್ತಕಗಳು ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.891001,1281,147,True,True,0,0,0.0
+683,എന്റെ ലൈറ്റ് രജിസ്റ്റർ ചെയ്യുക,malayalam,service,device_control,False,0.697429,1281,146,True,True,0,0,0.0
+684,"नमस्कार, टीम",hindi,greeting,greeting,True,1.444335,1278,138,True,True,0,0,0.0
+685,"ஹலோ, சகோதரரே",tamil,greeting,greeting,True,1.453446,1281,143,True,True,0,0,0.0
+686,Tell me about family,english,out_of_scope,out_of_scope,True,0.711346,1279,147,True,True,0,0,0.0
+687,"નમસ્કાર, મહેમાન",gujarati,greeting,greeting,True,0.647493,1281,138,True,True,0,0,0.0
+688,మైక్రోవేవ్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.680029,1287,148,True,True,0,0,0.0
+689,ഫാൻയ്ക്ക് amc പദ്ധതികൾ കാണിക്കുക,malayalam,service,service,True,3.651453,1284,148,True,True,1,1,0.0
+690,दफ़्तर के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,3.346800,1282,141,True,True,1,1,0.0
+691,મારો ટીવી રજીસ્ટર કરો,gujarati,service,service,True,0.804975,1282,149,True,True,0,0,0.0
+692,ప్రయాణం గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.755223,1280,142,True,True,0,0,0.0
+693,"സുപ്രഭാതം, സഹായിയേ",malayalam,greeting,greeting,True,0.700567,1284,137,True,True,0,0,0.0
+694,కూలర్ ఆఫ్ చేయి,telugu,device_control,device_control,True,0.923446,1280,155,True,True,0,0,0.0
+695,ఆహారం గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.835304,1280,142,True,True,0,0,0.0
+696,"ஹலோ, ஆசிரியரே",tamil,greeting,greeting,True,1.126927,1280,138,True,True,0,0,0.0
+697,"नमस्कार, सभी",hindi,greeting,greeting,True,0.896446,1278,138,True,True,0,0,0.0
+698,গিজার এর নতুন মডেল দেখান,bengali,service,service,True,8.764744,1283,150,True,True,2,2,0.0
+699,હીટર બંધ કરો,gujarati,device_control,device_control,True,4.268492,1279,153,True,True,1,1,0.0
+700,"হ্যালো, ভাই",bengali,greeting,greeting,True,0.828734,1278,143,True,True,0,0,0.0
+701,त्योहार के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,1.462423,1282,142,True,True,0,0,0.0
+702,વોશિંગ મશીન બંધ કરો,gujarati,device_control,device_control,True,0.770161,1280,156,True,True,0,0,0.0
+703,"ಹಲೋ, ಸಹೋದ್ಯೋಗಿ",kannada,greeting,greeting,True,0.774812,1281,138,True,True,0,0,0.0
+704,খাবার সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.723043,1279,147,True,True,0,0,0.0
+705,लाइट के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.880288,1283,143,True,True,0,0,0.0
+706,ലൈറ്റ് ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,0.766728,1279,151,True,True,0,0,0.0
+707,ஃபிரிட்ஜ் ஐ ஆஃப் செய்,tamil,device_control,out_of_scope,False,0.654591,1283,142,True,True,0,0,0.0
+708,Tell me about school,english,out_of_scope,out_of_scope,True,0.954512,1279,141,True,True,0,0,0.0
+709,ಪ್ರಯಾಣ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.818015,1281,141,True,True,0,0,0.0
+710,ફિલ્મો સમજાવો,gujarati,out_of_scope,out_of_scope,True,2.196144,1279,146,True,True,0,0,0.0
+711,"नमस्कार, सहायक",hindi,greeting,greeting,True,0.729988,1278,138,True,True,0,0,0.0
+712,Check loyalty points for fan,english,service,service,True,0.685030,1280,150,True,True,0,0,0.0
+713,லாக் க்கு லாயல்டி பாயிண்ட்ஸ் பார்க்கவும்,tamil,service,service,True,0.819580,1289,143,True,True,0,0,0.0
+714,హీటర్ ఆఫ్ చేయి,telugu,device_control,device_control,True,0.876821,1280,150,True,True,0,0,0.0
+715,"హలో, సహాయకుడా",telugu,greeting,greeting,True,0.679017,1281,138,True,True,0,0,0.0
+716,স্বাস্থ্য সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.700909,1278,141,True,True,0,0,0.0
+717,ഉത്സവങ്ങൾ കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.837592,1282,142,True,True,0,0,0.0
+718,"ಹಲೋ, ಶಿಕ್ಷಕ",kannada,greeting,greeting,True,0.768661,1280,143,True,True,0,0,0.0
+719,Tell me about office,english,out_of_scope,out_of_scope,True,0.766626,1279,141,True,True,0,0,0.0
+720,வானிலை பற்றி சொல்லுங்கள்,tamil,out_of_scope,out_of_scope,True,1.009086,1280,142,True,True,0,0,0.0
+721,"സുപ്രഭാതം, സർ",malayalam,greeting,greeting,True,0.824951,1281,138,True,True,0,0,0.0
+722,ലോക്ക് ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,0.883945,1279,153,True,True,0,0,0.0
+723,ടിവിയ്ക്ക് റിപെയർ ബുക്ക് ചെയ്യുക,malayalam,service,service,True,0.755727,1285,151,True,True,0,0,0.0
+724,"হ্যালো, বোন",bengali,greeting,greeting,True,0.745986,1278,138,True,True,0,0,0.0
+725,পরিবার সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.757624,1279,147,True,True,0,0,0.0
+726,ಗೀಸರ್ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.847992,1283,147,True,True,0,0,0.0
+727,"హలో, సార్",telugu,greeting,greeting,True,0.791318,1280,138,True,True,0,0,0.0
+728,"નમસ્કાર, પાડોશી",gujarati,greeting,greeting,True,0.721743,1282,142,True,True,0,0,0.0
+729,ఆరోగ్యం గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.832639,1280,146,True,True,0,0,0.0
+730,லைட் ஐ ஆஃப் செய்,tamil,device_control,device_control,True,0.835646,1281,155,True,True,0,0,0.0
+731,માઇક્રોવેવ બંધ કરો,gujarati,device_control,device_control,True,0.772193,1282,155,True,True,0,0,0.0
+732,ఫ్రిజ్ amc ప్లాన్‌లు చూపించు,telugu,service,service,True,0.873295,1285,148,True,True,0,0,0.0
+733,"സുപ്രഭാതം, മാഡം",malayalam,greeting,greeting,True,0.797489,1283,138,True,True,0,0,0.0
+734,"નમસ્કાર, ભાગીદાર",gujarati,greeting,greeting,True,0.751663,1281,143,True,True,0,0,0.0
+735,கிரிக்கெட் ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,1.929983,1282,142,True,True,0,0,0.0
+736,லாக் ஐ ஆஃப் செய்,tamil,device_control,device_control,True,0.907823,1281,155,True,True,0,0,0.0
+737,"హలో, మేడమ్",telugu,greeting,greeting,True,0.719487,1281,137,True,True,0,0,0.0
+738,ఫ్రిజ్ కోసం లాయల్టీ పాయింట్లు చెక్ చేయి,telugu,service,service,True,0.856752,1288,152,True,True,0,0,0.0
+739,কুলার এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,3.324256,1286,154,True,True,1,1,0.0
+740,Tell me about festivals,english,out_of_scope,out_of_scope,True,0.686636,1279,108,True,True,0,0,0.0
+741,স্কুল সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.792744,1279,141,True,True,0,0,0.0
+742,गीज़र बंद करो,hindi,device_control,device_control,True,3.301246,1279,147,True,True,1,1,0.0
+743,ಆಹಾರ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.870623,1280,146,True,True,0,0,0.0
+744,પ્લગ બંધ કરો,gujarati,device_control,device_control,True,0.711410,1279,146,True,True,0,0,0.0
+745,लॉक के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.919057,1283,154,True,True,0,0,0.0
+746,Tell me about politics,english,out_of_scope,out_of_scope,True,0.830761,1279,142,True,True,0,0,0.0
+747,"ஹலோ, மேலாளரே",tamil,greeting,greeting,True,0.642928,1282,138,True,True,0,0,0.0
+748,"ಹಲೋ, ಮ್ಯಾನೇಜರ್",kannada,greeting,greeting,True,0.850077,1282,137,True,True,0,0,0.0
+749,నా లాక్ ను రిజిస్టర్ చేయి,telugu,service,service,True,18.072850,1284,146,True,True,4,4,0.0
+750,"નમસ્કાર, શિક્ષક",gujarati,greeting,greeting,True,1.026103,1281,138,True,True,0,0,0.0
+751,পাখা বন্ধ করুন,bengali,device_control,device_control,True,0.942588,1279,155,True,True,0,0,0.0
+752,వాషింగ్ మెషిన్ ఆఫ్ చేయి,telugu,device_control,device_control,True,0.874838,1283,156,True,True,0,0,0.0
+753,कैमरा बंद करो,hindi,device_control,device_control,True,0.729585,1280,151,True,True,0,0,0.0
+754,લોક માટે રિપેર બુક કરો,gujarati,service,service,True,0.699876,1283,143,True,True,0,0,0.0
+755,Show new geyser models,english,service,service,True,0.869395,1280,144,True,True,0,0,0.0
+756,"Hello, folks",english,greeting,greeting,True,0.653587,1278,143,True,True,0,0,0.0
+757,രാഷ്ട്രീയം കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.842349,1282,147,True,True,0,0,0.0
+758,கீசர் க்கு லாயல்டி பாயிண்ட்ஸ் பார்க்கவும்,tamil,service,service,True,0.736218,1290,148,True,True,0,0,0.0
+759,राजनीति के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.653872,1281,142,True,True,0,0,0.0
+760,Turn off the fridge,english,device_control,device_control,True,0.700393,1279,151,True,True,0,0,0.0
+761,నా గీజర్ ను రిజిస్టర్ చేయి,telugu,service,service,True,19.929037,1285,144,True,True,4,4,0.0
+762,కుటుంబం గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.745370,1280,146,True,True,0,0,0.0
+763,इतिहास के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.784437,1281,147,True,True,0,0,0.0
+764,మైక్రోవేవ్ ఆఫ్ చేయి,telugu,device_control,device_control,True,0.862810,1283,150,True,True,0,0,0.0
+765,"হ্যালো, আপনারা",bengali,greeting,greeting,True,0.815325,1278,138,True,True,0,0,0.0
+766,ಕ್ಯಾಮೆರಾ ಗೆ ಲಾಯಲ್ಟಿ ಪಾಯಿಂಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ,kannada,service,service,True,0.915339,1290,151,True,True,0,0,0.0
+767,"નમસ્કાર, મેનેજર",gujarati,greeting,greeting,True,1.121359,1281,143,True,True,0,0,0.0
+768,ফ্রিজ বন্ধ করুন,bengali,device_control,device_control,True,0.878489,1280,151,True,True,0,0,0.0
+769,ప్లగ్ ఆఫ్ చేయి,telugu,device_control,device_control,True,0.680842,1280,150,True,True,0,0,0.0
+770,"ஹலோ, விருந்தினரே",tamil,greeting,greeting,True,0.751458,1282,138,True,True,0,0,0.0
+771,ഫാൻയ്ക്ക് ലോയൽറ്റി പോയിന്റുകൾ പരിശോധിക്കുക,malayalam,service,service,True,4.059569,1286,143,True,True,1,1,0.0
+772,ಫ್ಯಾನ್ ಆಫ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.858010,1280,155,True,True,0,0,0.0
+773,ಆರೋಗ್ಯ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.758995,1280,142,True,True,0,0,0.0
+774,कूलर बंद करो,hindi,device_control,device_control,True,0.849461,1279,155,True,True,0,0,0.0
+775,ಕುಟುಂಬ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.709625,1280,146,True,True,0,0,0.0
+776,অফিস সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,1.016752,1280,146,True,True,0,0,0.0
+777,விசிறி புதிய மாடல்கள் காட்டுங்கள்,tamil,service,service,True,0.803358,1284,146,True,True,0,0,0.0
+778,પુસ્તકો સમજાવો,gujarati,out_of_scope,out_of_scope,True,1.240785,1280,142,True,True,0,0,0.0
+779,हीटर बंद करो,hindi,device_control,device_control,True,0.835791,1279,151,True,True,0,0,0.0
+780,"সুপ্রভাত, বন্ধু",bengali,greeting,greeting,True,1.069349,1280,138,True,True,0,0,0.0
+781,লাইট বন্ধ করুন,bengali,device_control,device_control,True,0.773405,1278,155,True,True,0,0,0.0
+782,લાઇટ માટે લોયલ્ટી પોઇન્ટ્સ ચેક કરો,gujarati,service,service,True,0.793782,1287,143,True,True,0,0,0.0
+783,ప్లగ్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.741384,1284,148,True,True,0,0,0.0
+784,विज्ञान के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,0.906520,1280,147,True,True,0,0,0.0
+785,લોક ના amc પ્લાન બતાવો,gujarati,service,service,True,0.753593,1284,145,True,True,0,0,0.0
+786,ನನ್ನ ಕೂಲರ್ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,1.037868,1282,150,True,True,0,0,0.0
+787,મારો પંખો રજીસ્ટર કરો,gujarati,service,service,True,3.700700,1283,151,True,True,1,1,0.0
+788,ಕ್ಯಾಮೆರಾ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.838634,1283,148,True,True,0,0,0.0
+789,Check loyalty points for fridge,english,service,service,True,1.180651,1280,151,True,True,0,0,0.0
+790,પ્યુરીફાયર બંધ કરો,gujarati,device_control,device_control,True,0.778646,1283,156,True,True,0,0,0.0
+791,ഫാൻയ്ക്ക് റിപെയർ ബുക്ക് ചെയ്യുക,malayalam,service,service,True,0.881861,1284,151,True,True,0,0,0.0
+792,ഫ്രിഡ്ജ്യ്ക്ക് ലോയൽറ്റി പോയിന്റുകൾ പരിശോധിക്കുക,malayalam,service,service,True,1.033619,1289,153,True,True,0,0,0.0
+793,লাইট এর জন্য রিপেয়ার বুক করুন,bengali,service,service,True,0.906802,1283,148,True,True,0,0,0.0
+794,"ಹಲೋ, ಅತಿಥಿ",kannada,greeting,greeting,True,0.757640,1281,137,True,True,0,0,0.0
+795,"সুপ্রভাত, টিম",bengali,greeting,greeting,True,1.508720,1280,138,True,True,0,0,0.0
+796,ગીઝર ના amc પ્લાન બતાવો,gujarati,service,service,True,0.867928,1284,150,True,True,0,0,0.0
+797,ചരിത്രം കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.795254,1281,142,True,True,0,0,0.0
+798,గీజర్ కొత్త మోడళ్లను చూపించు,telugu,service,service,True,0.669880,1284,147,True,True,0,0,0.0
+799,"નમસ્કાર, મિત્રો",gujarati,greeting,greeting,True,1.023181,1281,137,True,True,0,0,0.0
+800,লক বন্ধ করুন,bengali,device_control,device_control,True,0.775445,1279,148,True,True,0,0,0.0
+801,"ಹಲೋ, ಪಕ್ಕದವರು",kannada,greeting,greeting,True,1.376575,1282,143,True,True,0,0,0.0
+802,"ஹலோ, அயல்வாசியே",tamil,greeting,greeting,True,0.883535,1283,138,True,True,0,0,0.0
+803,ശാസ്ത്രം കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.925373,1281,146,True,True,0,0,0.0
+804,கீசர் ஐ ஆஃப் செய்,tamil,device_control,out_of_scope,False,0.771412,1282,147,True,True,0,0,0.0
+805,കാലാവസ്ഥ കുറിച്ച് പറയൂ,malayalam,out_of_scope,out_of_scope,True,0.653458,1280,141,True,True,0,0,0.0
+806,"സുപ്രഭാതം, മിത്രമേ",malayalam,greeting,greeting,True,0.699544,1283,138,True,True,0,0,0.0
+807,ലൈറ്റ്യ്ക്ക് ലോയൽറ്റി പോയിന്റുകൾ പരിശോധിക്കുക,malayalam,service,service,True,0.778690,1288,148,True,True,0,0,0.0
+808,ಶಾಲೆ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.828404,1280,146,True,True,0,0,0.0
+809,"ಹಲೋ, ಮಿತ್ರರೇ",kannada,greeting,greeting,True,0.837054,1281,143,True,True,0,0,0.0
+810,ക്രിക്കറ്റ് വിശദീകരിക്കൂ,malayalam,out_of_scope,out_of_scope,True,0.829989,1283,146,True,True,0,0,0.0
+811,"ಶುಭೋದಯ, ಸ್ನೇಹಿತ",kannada,greeting,greeting,True,0.777526,1281,138,True,True,0,0,0.0
+812,ഗീസർ ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,6.889615,1280,151,True,True,2,2,0.0
+813,બલ્બ બંધ કરો,gujarati,device_control,device_control,True,0.694407,1280,150,True,True,0,0,0.0
+814,গিজার বন্ধ করুন,bengali,device_control,device_control,True,0.858604,1280,152,True,True,0,0,0.0
+815,இசை ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,0.871861,1281,146,True,True,0,0,0.0
+816,मौसम के बारे में बताओ,hindi,out_of_scope,out_of_scope,True,1.575519,1280,146,True,True,0,0,0.0
+817,Show new camera models,english,service,service,True,0.756498,1279,148,True,True,0,0,0.0
+818,Turn off the light,english,device_control,device_control,True,0.697865,1279,155,True,True,0,0,0.0
+819,ക്യാമറ ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,0.885376,1279,150,True,True,0,0,0.0
+820,ഫ്രിഡ്ജ്യുടെ പുതിയ മോഡലുകൾ കാണിക്കുക,malayalam,service,service,True,0.871204,1285,142,True,True,0,0,0.0
+821,ಫ್ರಿಜ್ ಗೆ ರಿಪೇರಿ ಬುಕ್ ಮಾಡಿ,kannada,service,service,True,4.706647,1286,151,True,True,1,1,0.0
+822,"હેલો, મિત્ર",gujarati,greeting,greeting,True,0.639556,1280,138,True,True,0,0,0.0
+823,એસી ઓન કરો,gujarati,device_control,device_control,True,7.912935,1279,155,True,True,2,2,0.0
+824,ટીવી ઓન કરો,gujarati,device_control,device_control,True,3.586504,1279,151,True,True,1,1,0.0
+825,वॉशिंग मशीन बंद करो,hindi,device_control,device_control,True,0.894756,1280,156,True,True,0,0,0.0
+826,क्रिकेट समझाओ,hindi,out_of_scope,out_of_scope,True,0.711045,1279,142,True,True,0,0,0.0
+827,పాఠశాల గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.805245,1280,146,True,True,0,0,0.0
+828,गीज़र के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.837247,1284,149,True,True,0,0,0.0
+829,Tell me about history,english,out_of_scope,out_of_scope,True,0.757999,1279,147,True,True,0,0,0.0
+830,"હેલો, ટીમ",gujarati,greeting,greeting,True,0.720391,1279,138,True,True,0,0,0.0
+831,ಫ್ರಿಜ್ ಆಫ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.950174,1280,156,True,True,0,0,0.0
+832,"ஹலோ, நண்பர்களே",tamil,greeting,greeting,True,0.847982,1280,138,True,True,0,0,0.0
+833,উৎসব সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.649403,1279,142,True,True,0,0,0.0
+834,પંખો ઓન કરો,gujarati,device_control,device_control,True,11.285380,1280,146,True,True,3,3,0.0
+835,കൂളർ ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,0.879657,1280,151,True,True,0,0,0.0
+836,माइक्रोवेव बंद करो,hindi,device_control,device_control,True,3.824364,1281,146,True,True,1,1,0.0
+837,"Hello, there",english,greeting,greeting,True,0.762948,1278,143,True,True,0,0,0.0
+838,ప్యూరిఫయర్ ఆఫ్ చేయి,telugu,device_control,out_of_scope,False,0.722364,1283,141,True,True,0,0,0.0
+839,கேமரா ஐ ஆஃப் செய்,tamil,device_control,device_control,True,0.701128,1282,155,True,True,0,0,0.0
+840,"ಶುಭೋದಯ, ತಂಡ",kannada,greeting,greeting,True,0.663255,1281,138,True,True,0,0,0.0
+841,મુસાફરી સમજાવો,gujarati,out_of_scope,out_of_scope,True,0.816786,1280,141,True,True,0,0,0.0
+842,ఆఫీస్ గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.838129,1280,146,True,True,0,0,0.0
+843,സംഗീതം വിശദീകരിക്കൂ,malayalam,out_of_scope,out_of_scope,True,0.896613,1284,146,True,True,0,0,0.0
+844,ಲೈಟ್ ಆಫ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.839153,1279,148,True,True,0,0,0.0
+845,ખોરાક સમજાવો,gujarati,out_of_scope,out_of_scope,True,0.780833,1279,147,True,True,0,0,0.0
+846,സിനിമകൾ വിശദീകരിക്കൂ,malayalam,out_of_scope,out_of_scope,True,0.842209,1283,142,True,True,0,0,0.0
+847,திரைப்படங்கள் ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,0.767209,1283,146,True,True,0,0,0.0
+848,"সুপ্রভাত, সবাই",bengali,greeting,greeting,True,0.789591,1280,138,True,True,0,0,0.0
+849,ಕಚೇರಿ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.809266,1281,142,True,True,0,0,0.0
+850,Check loyalty points for light,english,service,service,True,0.928758,1280,150,True,True,0,0,0.0
+851,"હેલો, બધા",gujarati,greeting,greeting,True,0.847406,1279,138,True,True,0,0,0.0
+852,புத்தகங்கள் ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,0.802158,1282,147,True,True,0,0,0.0
+853,"সুপ্রভাত, সহায়ক",bengali,greeting,greeting,True,0.848148,1281,137,True,True,0,0,0.0
+854,கூலர் க்கு ரிப்பேர் பதிவு செய்,tamil,service,service,True,1.049225,1283,143,True,True,0,0,0.0
+855,"नमस्कार, सर",hindi,greeting,greeting,True,0.713760,1278,138,True,True,0,0,0.0
+856,রাজনীতি সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.724057,1279,142,True,True,0,0,0.0
+857,కెమెరా కొత్త మోడళ్లను చూపించు,telugu,service,service,True,0.884704,1284,148,True,True,0,0,0.0
+858,కూలర్ కొత్త మోడళ్లను చూపించు,telugu,service,service,True,0.880885,1283,142,True,True,0,0,0.0
+859,Turn off the air fryer,english,device_control,device_control,True,0.714786,1280,156,True,True,0,0,0.0
+860,ಹಬ್ಬಗಳು ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.847979,1281,141,True,True,0,0,0.0
+861,"नमस्कार, मैडम",hindi,greeting,greeting,True,0.740489,1279,143,True,True,0,0,0.0
+862,"সুপ্রভাত, স্যার",bengali,greeting,greeting,True,0.756618,1280,138,True,True,0,0,0.0
+863,হিটার এর লয়্যালটি পয়েন্ট চেক করুন,bengali,service,service,True,0.810001,1286,145,True,True,0,0,0.0
+864,"હેલો, સહાયક",gujarati,greeting,greeting,True,0.681121,1280,138,True,True,0,0,0.0
+865,ক্যামেরা বন্ধ করুন,bengali,device_control,device_control,True,0.859292,1280,151,True,True,0,0,0.0
+866,"హలో, స్నేహితుడా",telugu,greeting,greeting,True,0.771075,1281,138,True,True,0,0,0.0
+867,"സുപ്രഭാതം, അണ്ണാ",malayalam,greeting,greeting,True,0.698868,1283,138,True,True,0,0,0.0
+868,பயணம் ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,0.848302,1282,141,True,True,0,0,0.0
+869,ప్యూరిఫయర్ కోసం రిపేర్ బుక్ చేయి,telugu,service,service,True,0.810768,1287,149,True,True,0,0,0.0
+870,આરોગ્ય સમજાવો,gujarati,out_of_scope,out_of_scope,True,0.830782,1280,141,True,True,0,0,0.0
+871,"ಶುಭೋದಯ, ಎಲ್ಲರೂ",kannada,greeting,greeting,True,0.642422,1281,138,True,True,0,0,0.0
+872,உணவு ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,0.983073,1282,147,True,True,0,0,0.0
+873,ನನ್ನ ಹೀಟರ್ ಅನ್ನು ನೋಂದಾಯಿಸಿ,kannada,service,service,True,0.745467,1282,148,True,True,0,0,0.0
+874,Tell me about science,english,out_of_scope,out_of_scope,True,0.713100,1279,142,True,True,0,0,0.0
+875,"नमस्कार, मित्र",hindi,greeting,greeting,True,0.846627,1278,138,True,True,0,0,0.0
+876,ഹീറ്റർ ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,0.700830,1280,151,True,True,0,0,0.0
+877,Show AMC plans for camera,english,service,service,True,0.871358,1280,144,True,True,0,0,0.0
+878,"সুপ্রভাত, ম্যাডাম",bengali,greeting,greeting,True,0.804647,1282,138,True,True,0,0,0.0
+879,"സുപ്രഭാതം, ചേച്ചി",malayalam,greeting,greeting,True,0.869250,1282,138,True,True,0,0,0.0
+880,ફ્રિજ ઓન કરો,gujarati,device_control,device_control,True,4.188065,1280,151,True,True,1,1,0.0
+881,പുസ്തകങ്ങൾ വിശദീകരിക്കൂ,malayalam,out_of_scope,out_of_scope,True,0.805518,1284,146,True,True,0,0,0.0
+882,"હેલો, સર",gujarati,greeting,greeting,True,0.741508,1279,138,True,True,0,0,0.0
+883,લોક ના નવા મોડેલ બતાવો,gujarati,service,service,True,0.852580,1283,142,True,True,0,0,0.0
+884,আমার হিটার রেজিস্টার করুন,bengali,service,service,True,0.660793,1281,143,True,True,0,0,0.0
+885,"नमस्कार, भाई",hindi,greeting,greeting,True,0.633876,1278,138,True,True,0,0,0.0
+886,വാഷിംഗ് മെഷീൻ ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,65.114667,1283,151,True,True,10,10,0.0
+887,संगीत समझाओ,hindi,out_of_scope,out_of_scope,True,0.790944,1279,147,True,True,0,0,0.0
+888,ರಾಜಕೀಯ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.659098,1280,146,True,True,0,0,0.0
+889,ಲಾಕ್ ಆಫ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.851549,1278,148,True,True,0,0,0.0
+890,Tell me about weather,english,out_of_scope,out_of_scope,True,0.688232,1279,147,True,True,0,0,0.0
+891,ಇತಿಹಾಸ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.685332,1280,146,True,True,0,0,0.0
+892,ஆரோக்கியம் ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,0.706811,1283,142,True,True,0,0,0.0
+893,Explain cricket,english,out_of_scope,out_of_scope,True,1.249647,1277,142,True,True,0,0,0.0
+894,Explain music,english,out_of_scope,out_of_scope,True,0.784179,1277,141,True,True,0,0,0.0
+895,Turn off the geyser,english,device_control,device_control,True,0.885887,1280,147,True,True,0,0,0.0
+896,আমার ওয়াশিং মেশিন রেজিস্টার করুন,bengali,service,service,True,0.670407,1282,144,True,True,0,0,0.0
+897,Show AMC plans for cooler,english,service,service,True,0.810254,1280,144,True,True,0,0,0.0
+898,"காலை வணக்கம், நண்பரே",tamil,greeting,greeting,True,0.792642,1281,143,True,True,0,0,0.0
+899,কুলার বন্ধ করুন,bengali,device_control,device_control,True,3.670827,1279,151,True,True,1,1,0.0
+900,குடும்பம் ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,0.862945,1281,146,True,True,0,0,0.0
+901,ক্যামেরা এর নতুন মডেল দেখান,bengali,service,service,True,0.860425,1283,143,True,True,0,0,0.0
+902,ವಿಜ್ಞಾನ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,3.206349,1279,142,True,True,1,1,0.0
+903,फ्रिज ke AMC प्लान दिखाओ,hindi,service,service,True,0.739146,1282,142,True,True,0,0,0.0
+904,Turn off the camera,english,device_control,device_control,True,0.734046,1279,151,True,True,0,0,0.0
+905,কুলার এর নতুন মডেল দেখান,bengali,service,service,True,0.731023,1282,142,True,True,0,0,0.0
+906,Show new cooler models,english,service,service,True,0.753978,1279,148,True,True,0,0,0.0
+907,എന്റെ ലോക്ക് രജിസ്റ്റർ ചെയ്യുക,malayalam,service,service,True,0.949171,1281,143,True,True,0,0,0.0
+908,कैमरा के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.992349,1285,148,True,True,0,0,0.0
+909,கூலர் ஐ ஆஃப் செய்,tamil,device_control,device_control,True,0.698845,1281,155,True,True,0,0,0.0
+910,ಕೂಲರ್ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.715001,1282,147,True,True,0,0,0.0
+911,"সুপ্রভাত, সহকর্মী",bengali,greeting,greeting,True,0.834240,1281,138,True,True,0,0,0.0
+912,ಹವಾಮಾನ ವಿವರಿಸಿ,kannada,out_of_scope,out_of_scope,True,0.746806,1280,147,True,True,0,0,0.0
+913,"সুপ্রভাত, পড়শি",bengali,greeting,greeting,True,0.793154,1281,143,True,True,0,0,0.0
+914,മൈക്രോവേവ് ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,0.891024,1282,155,True,True,0,0,0.0
+915,Explain movies,english,out_of_scope,out_of_scope,True,0.722127,1277,147,True,True,0,0,0.0
+916,लाइट ke AMC प्लान दिखाओ,hindi,service,service,True,0.803490,1281,142,True,True,0,0,0.0
+917,प्लग बंद करो,hindi,device_control,device_control,True,0.904517,1279,153,True,True,0,0,0.0
+918,"హలో, అన్నా",telugu,greeting,greeting,True,0.832884,1280,138,True,True,0,0,0.0
+919,Book a repair for air fryer,english,service,service,True,2.353831,1281,144,True,True,0,0,0.0
+920,"नमस्कार, बहन",hindi,greeting,greeting,True,0.716586,1278,143,True,True,0,0,0.0
+921,"ಶುಭೋದಯ, ಸಹಾಯಕ",kannada,greeting,greeting,True,0.832923,1281,138,True,True,0,0,0.0
+922,ইতিহাস সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.829341,1279,147,True,True,0,0,0.0
+923,ಕ್ರಿಕೆಟ್ ಬಗ್ಗೆ ಮಾಹಿತಿ ನೀಡಿ,kannada,out_of_scope,out_of_scope,True,0.808167,1281,142,True,True,0,0,0.0
+924,പ്ലഗ് ഓഫ് ചെയ്യുക,malayalam,device_control,device_control,True,0.973950,1279,153,True,True,0,0,0.0
+925,"സുപ്രഭാതം, സഹപ്രവർത്തകാ",malayalam,greeting,greeting,True,0.802450,1285,142,True,True,0,0,0.0
+926,"காலை வணக்கம், அணி",tamil,greeting,greeting,True,0.794153,1280,137,True,True,0,0,0.0
+927,कूलर के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.822658,1284,146,True,True,0,0,0.0
+928,യാത്ര വിശദീകരിക്കൂ,malayalam,out_of_scope,out_of_scope,True,0.775742,1281,147,True,True,0,0,0.0
+929,"সুপ্রভাত, অতিথি",bengali,greeting,greeting,True,1.404548,1280,138,True,True,0,0,0.0
+930,"സുപ്രഭാതം, അധ്യാപകനേ",malayalam,greeting,greeting,True,0.892828,1284,137,True,True,0,0,0.0
+931,"সুপ্রভাত, সঙ্গী",bengali,greeting,greeting,True,0.666386,1280,138,True,True,0,0,0.0
+932,પરિવાર સમજાવો,gujarati,out_of_scope,out_of_scope,True,0.942735,1279,147,True,True,0,0,0.0
+933,ગીઝર ના નવા મોડેલ બતાવો,gujarati,service,service,True,0.848914,1283,150,True,True,0,0,0.0
+934,हीटर के लॉयल्टी पॉइंट्स चेक करो,hindi,service,service,True,0.923783,1284,151,True,True,0,0,0.0
+935,"সুপ্রভাত, শিক্ষক",bengali,greeting,greeting,True,0.716569,1280,138,True,True,0,0,0.0
+936,ಲೈಟ್ ಗೆ ರಿಪೇರಿ ಬುಕ್ ಮಾಡಿ,kannada,service,service,True,0.754211,1285,150,True,True,0,0,0.0
+937,"Hi, friend",english,greeting,greeting,True,0.756145,1278,138,True,True,0,0,0.0
+938,பள்ளி ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,0.704753,1281,146,True,True,0,0,0.0
+939,Turn off the cooler,english,device_control,device_control,True,0.923359,1279,151,True,True,0,0,0.0
+940,పండుగలు గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.874819,1281,147,True,True,0,0,0.0
+941,বিজ্ঞান সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.731856,1278,147,True,True,0,0,0.0
+942,হিটার বন্ধ করুন,bengali,device_control,device_control,True,7.149725,1279,146,True,True,2,2,0.0
+943,ഫ്രിഡ്ജ്യ്ക്ക് amc പദ്ധതികൾ കാണിക്കുക,malayalam,service,service,True,0.842290,1287,148,True,True,0,0,0.0
+944,"সুপ্রভাত, ম্যানেজার",bengali,greeting,greeting,True,0.779931,1280,138,True,True,0,0,0.0
+945,"હેલો, મેડમ",gujarati,greeting,greeting,True,0.646845,1280,138,True,True,0,0,0.0
+946,લાઇટ ઓન કરો,gujarati,device_control,device_control,True,0.801370,1279,150,True,True,0,0,0.0
+947,"नमस्कार, साथी",hindi,greeting,greeting,True,0.854840,1278,142,True,True,0,0,0.0
+948,"नमस्कार, गुरुजी",hindi,greeting,greeting,True,0.715380,1279,105,True,True,0,0,0.0
+949,ഭക്ഷണം വിശദീകരിക്കൂ,malayalam,out_of_scope,out_of_scope,True,0.750659,1283,141,True,True,0,0,0.0
+950,प्यूरीफायर बंद करो,hindi,device_control,device_control,True,4.146149,1282,151,True,True,1,1,0.0
+951,ലൈറ്റ്യുടെ പുതിയ മോഡലുകൾ കാണിക്കുക,malayalam,service,service,True,0.842871,1284,147,True,True,0,0,0.0
+952,"హలో, అక్కా",telugu,greeting,greeting,True,0.734178,1280,138,True,True,0,0,0.0
+953,Check loyalty points for air fryer,english,service,service,True,0.834499,1281,146,True,True,0,0,0.0
+954,ലോക്ക്യുടെ പുതിയ മോഡലുകൾ കാണിക്കുക,malayalam,service,service,True,1.648336,1283,147,True,True,0,0,0.0
+955,ಸಂಗೀತ ಬಗ್ಗೆ ಮಾಹಿತಿ ನೀಡಿ,kannada,out_of_scope,out_of_scope,True,0.800938,1280,146,True,True,0,0,0.0
+956,లైట్ కోసం లాయల్టీ పాయింట్లు చెక్ చేయి,telugu,service,service,True,0.775246,1287,150,True,True,0,0,0.0
+957,లైట్ amc ప్లాన్‌లు చూపించు,telugu,service,service,True,3.371380,1284,144,True,True,1,1,0.0
+958,আবহাওয়া সম্পর্কে বলুন,bengali,out_of_scope,out_of_scope,True,0.977649,1280,146,True,True,0,0,0.0
+959,"હેલો, સાથી",gujarati,greeting,greeting,True,1.034471,1279,138,True,True,0,0,0.0
+960,"காலை வணக்கம், அனைவரும்",tamil,greeting,greeting,True,0.747009,1280,138,True,True,0,0,0.0
+961,"সুপ্রভাত, ভাই",bengali,greeting,greeting,True,0.688832,1280,143,True,True,0,0,0.0
+962,బల్బ్ ఆఫ్ చేయి,telugu,device_control,device_control,True,0.693724,1281,150,True,True,0,0,0.0
+963,बल्ब बंद करो,hindi,device_control,device_control,True,0.812761,1280,150,True,True,0,0,0.0
+964,"नमस्कार, प्रबंधक",hindi,greeting,greeting,True,0.727566,1278,138,True,True,0,0,0.0
+965,రాజకీయాలు గురించి చెప్పు,telugu,out_of_scope,out_of_scope,True,0.686600,1280,146,True,True,0,0,0.0
+966,Turn off the heater,english,device_control,device_control,True,0.795676,1279,155,True,True,0,0,0.0
+967,ஹீட்டர் ஐ ஆஃப் செய்,tamil,device_control,device_control,True,0.808709,1281,150,True,True,0,0,0.0
+968,ಗೀಸರ್ ಆಫ್ ಮಾಡಿ,kannada,device_control,device_control,True,0.879692,1280,156,True,True,0,0,0.0
+969,அலுவலகம் ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,3.151223,1284,142,True,True,1,1,0.0
+970,Register my fan,english,service,service,True,0.768935,1278,143,True,True,0,0,0.0
+971,લોક ઓન કરો,gujarati,device_control,device_control,True,4.027144,1279,151,True,True,1,1,0.0
+972,ಲಾಕ್ ಗೆ amc ಯೋಜನೆಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,1.048654,1283,154,True,True,0,0,0.0
+973,"Hi, team",english,greeting,greeting,True,0.657442,1278,143,True,True,0,0,0.0
+974,ആരോഗ്യം വിശദീകരിക്കൂ,malayalam,out_of_scope,out_of_scope,True,0.668545,1284,147,True,True,0,0,0.0
+975,"Hi, everyone",english,greeting,greeting,True,0.641886,1278,138,True,True,0,0,0.0
+976,"नमस्कार, मेहमान",hindi,greeting,greeting,True,0.813842,1278,138,True,True,0,0,0.0
+977,एसी ऑन करो,hindi,device_control,device_control,True,1.562855,1279,155,True,True,0,0,0.0
+978,फ़िल्में समझाओ,hindi,out_of_scope,out_of_scope,True,0.863570,1280,142,True,True,0,0,0.0
+979,ওয়াশিং মেশিন বন্ধ করুন,bengali,device_control,device_control,True,0.893756,1280,152,True,True,0,0,0.0
+980,"ಶುಭೋದಯ, ಸರ್",kannada,greeting,greeting,True,0.638179,1281,138,True,True,0,0,0.0
+981,"Hi, assistant",english,greeting,greeting,True,0.678473,1278,104,True,True,0,0,0.0
+982,શાળા સમજાવો,gujarati,out_of_scope,out_of_scope,True,0.877377,1278,147,True,True,0,0,0.0
+983,കുടുംബം വിശദീകരിക്കൂ,malayalam,out_of_scope,out_of_scope,True,0.721076,1282,146,True,True,0,0,0.0
+984,"नमस्कार, पड़ोसी",hindi,greeting,greeting,True,0.787788,1278,138,True,True,0,0,0.0
+985,"नमस्कार, साथियों",hindi,greeting,greeting,True,0.738931,1278,142,True,True,0,0,0.0
+986,"హలో, సహచరా",telugu,greeting,greeting,True,1.469436,1281,138,True,True,0,0,0.0
+987,ক্রিকেট ব্যাখ্যা করুন,bengali,out_of_scope,out_of_scope,True,0.788914,1280,142,True,True,0,0,0.0
+988,"সুপ্রভাত, বোন",bengali,greeting,greeting,True,0.741906,1280,138,True,True,0,0,0.0
+989,Turn off the washing machine,english,device_control,device_control,True,0.783581,1280,152,True,True,0,0,0.0
+990,నా కెమెరా ను రిజిస్టర్ చేయి,telugu,service,service,True,8.872015,1284,148,True,True,2,2,0.0
+991,"హలో, అధ్యాపకుడా",telugu,greeting,greeting,True,0.682436,1282,138,True,True,0,0,0.0
+992,মাইক্রোওয়েভ বন্ধ করুন,bengali,device_control,device_control,True,0.734369,1282,151,True,True,0,0,0.0
+993,கேமரா க்கு லாயல்டி பாயிண்ட்ஸ் பார்க்கவும்,tamil,service,service,True,0.731453,1290,150,True,True,0,0,0.0
+994,திருவிழாக்கள் ஐ விளக்குங்கள்,tamil,out_of_scope,out_of_scope,True,0.734530,1283,141,True,True,0,0,0.0
+995,पंखा के लिए मरम्मत बुक करो,hindi,service,service,True,3.732678,1282,148,True,True,1,1,0.0
+996,ಹೀಟರ್ ಹೊಸ ಮಾದರಿಗಳನ್ನು ತೋರಿಸಿ,kannada,service,service,True,0.863628,1282,145,True,True,0,0,0.0
+997,किताबें समझाओ,hindi,out_of_scope,out_of_scope,True,0.725442,1280,147,True,True,0,0,0.0
+998,ഫ്രിഡ്ജ്യ്ക്ക് റിപെയർ ബുക്ക് ചെയ്യുക,malayalam,service,service,True,0.862262,1287,152,True,True,0,0,0.0
+999,സ്കൂൾ വിശദീകരിക്കൂ,malayalam,out_of_scope,out_of_scope,True,0.675272,1283,147,True,True,0,0,0.0
+1000,Turn off the microwave,english,device_control,device_control,True,0.749512,1279,150,True,True,0,0,0.0
